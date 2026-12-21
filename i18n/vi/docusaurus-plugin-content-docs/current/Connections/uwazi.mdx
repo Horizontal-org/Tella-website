@@ -5,7 +5,7 @@ description: Kết nối máy chủ Uwazi có sẵn dành cho các tổ chức m
 slug: /uwazi
 ---
 
-import {Tip, Danger, Info} from '@site/src/components/Admonitions';
+import {Note, Tip, Danger, Info} from '@site/src/components/Admonitions';
 
 # Uwazi
 
@@ -20,14 +20,14 @@ Tương tự như các kết nối khác ([Tella Web](/tella-web), [Google Drive
 4. Đảm bảo rằng các tổ chức có thể lưu giữ thông tin quan trọng ngay cả trong trường hợp thiết bị bị thu giữ hoặc bị phá hủy, và có thể sắp xếp dữ liệu cho quá trình nghiên cứu, vận động hoặc giải trình trách nhiệm.
 
 <Danger>
-Even though data is encrypted (SSL) when transferred to Uwazi, anyone with access to your Uwazi account or to the server can view the files.
+:::danger Even though data is transferred to the server securely (SSL), anyone with access to the Uwazi account can view the files. If you need encrypted file transfers, explore [Nearby Sharing]{1}. :::
 </Danger>
 
-### Kiểm tra Uwazi {/* #testing-uwazi */}
+### Testing Uwazi {/* #testing-uwazi */}
 
 Bạn có thể thử nghiệm Uwazi bằng cách sử dụng [phiên bản Demo này](https://demo.uwazi.io/).
 
-### Khi nào nên sử dụng Uwazi {/* #when-to-use-uwazi */}
+### When to use Uwazi {/* #when-to-use-uwazi */}
 
 Chúng tôi khuyến nghị sử dụng Uwazi cho các tổ chức cần người dùng tại hiện trường thu thập dữ liệu một cách có cấu trúc thông qua các biểu mẫu.
 
@@ -45,25 +45,25 @@ Here there are some pointers on Uwazi may be particularly suitable to your use c
 - You work in a collaborative environment with multiple users and different profiles.
 - You need to preserve information in a secure way over the long term.
 
-Bạn có thể tìm hiểu thêm về Uwazi trên [Tài liệu chính thức của Uwazi](https://uwazi.readthedocs.io/en/latest/). HURIDOCS là một đối tác thân thiết của Horizontal, vì vậy nếu bạn có thắc mắc về Uwazi hoặc muốn chúng tôi kết nối bạn với nhóm HURIDOCS, [liên hệ với chúng tôi](contact-us).
+Bạn có thể tìm hiểu thêm về Uwazi trên [Tài liệu chính thức của Uwazi](https://docs.uwazi.io/). HURIDOCS là một đối tác thân thiết của Horizontal, vì vậy nếu bạn có thắc mắc về Uwazi hoặc muốn chúng tôi kết nối bạn với nhóm HURIDOCS, [liên hệ với chúng tôi](contact-us).
 
 <Tip>
 If you need help figuring out if Uwazi is best for your use-case, [read our guide](/for-organizations) or [contact us](/contact-us)!
 </Tip>
 
-## Cài đặt Uwazi trên máy chủ {/* #configure-uwazi-on-a-server */}
+## Configure Uwazi on a server {/* #configure-uwazi-on-a-server */}
 
 
 The HURIDOCS team offers 2 alternatives on how to set up your uwazi server:
 
-1. Self-hosted: Share this [comprehensive administrator guide](https://uwazi.readthedocs.io/en/latest/sysadmin-docs/index.html) with your system's administrator for step-by-step instructions on how to install Uwazi on your server, configure backups, and set up advanced features.
+1. Self-hosted: Share this [comprehensive administrator guide](https://uwazi.readthedocs.io/en/latest/sysadmin-docs/index.html) or the [uwazi code README](https://github.com/huridocs/uwazi#installation-guide) with your system's administrator for step-by-step instructions on how to install Uwazi on your server, configure backups, and set up advanced features.
 2. Hosted by HURIDOCS: HURIDOCS offer hosting packages as a service. Free hosting services (up to a storage limit) and a trial version of Uwazi are available for human rights organizations. [Reach out to HURIDOCS](https://huridocs.org/services/) for more details about the service.
 
-## Mô hình hóa dữ liệu của bạn {/* #model-your-data */}
+## Model Your Data {/* #model-your-data */}
 
 Một bộ sưu tập Uwazi bao gồm các Thực thể. Mỗi thực thể có các Thuộc tính là các ô thông tin mà người dùng Tella sẽ điền vào để thu thập dữ liệu. Các Thực thể có thể chứa Tài liệu Chính và/hoặc Tệp Hỗ trợ và một số thuộc tính được định nghĩa bởi các quản trị viên trên máy chủ Uwazi khi họ tạo Mẫu. Một Mẫu là một biểu mẫu trống có thể được điền nhiều lần khi cần; khi một Mẫu được điền, nó trở thành một Thực thể.
 
-[Bạn có thể đọc tại đây](https://uwazi.readthedocs.io/en/latest/admin-docs/building-info-architecture.html#understanding-properties) về các thuộc tính có sẵn trên máy chủ Uwazi cũng như cách lập mô hình dữ liệu và tạo mẫu của bạn. Hiện tại, chúng tôi chỉ hỗ trợ các thuộc tính và chức năng được người dùng Uwazi đánh dấu là ưu tiên cao. Nếu bạn cần thuộc tính khác, [liên hệ với chúng tôi](/contact-us).
+[Bạn có thể đọc tại đây](https://docs.uwazi.io/docs/reference/property-types/) về các thuộc tính có sẵn trên máy chủ Uwazi cũng như cách lập mô hình dữ liệu và tạo mẫu của bạn. Hiện tại, chúng tôi chỉ hỗ trợ các thuộc tính và chức năng được người dùng Uwazi đánh dấu là ưu tiên cao. Nếu bạn cần thuộc tính khác, [liên hệ với chúng tôi](/contact-us).
 
 <Info>
 If Tella users download a template that has properties that are not supported in Tella, those properties won't be shown in the app. Even those some properties will not be visible, users will still be able to submit the entities, and admins will be able to access these entities, including all the properties that were filled. However, if some of those fields were required, Tella will show an error and save the submission in the Outbox tab. Templates will need to be refreshed to be submitted after an admin has made the required fixes in the template configuration.
@@ -85,13 +85,13 @@ If Tella users download a template that has properties that are not supported in
 | Văn bản Đa định dạng                                  | ✔️                | ✔️            | ✔️                     |
 | Phạm vi Ngày đơn và Nhiều ngày                        | ✔️                | Không         | ✔️                     |
 | Đính kèm Phương tiện (Hình ảnh, Video, hoặc Âm thanh) | ✔️                | ✔️            | ✔️                     |
-| Định vị địa lý                                        | ✔️                | Không         | ✔️                     |
+| Định vị địa lý                                        | ✔️                | ✔️            | ✔️                     |
 | ID Đã được tạo                                        | ✔️                | Không         | ✔️                     |
 
 
-## Chuẩn bị Người Dùng Tại Hiện Trường để Bắt Đầu Nộp Dữ Liệu {/* #get-people-on-the-ground-ready-to-start-submitting-data */}
+## Get People on the Ground Ready to Start Submitting Data {/* #get-people-on-the-ground-ready-to-start-submitting-data */}
 
-### Kết nối với Máy chủ {/* #connect-to-the-server */}
+### Kết nối với máy chủ {/* #connect-to-the-server */}
 
 Để kết nối với máy chủ Uwazi:
 
@@ -104,11 +104,15 @@ If Tella users download a template that has properties that are not supported in
 * Nếu máy chủ yêu cầu xác thực hai yếu tố, hãy nhập mã dùng một lần.
 * Chọn **Ngôn ngữ** mà bạn muốn hiển thị các mẫu.
 
+<Note>
+To submit to whitelisted templates using **Public Access**, make sure the **Allow captcha bypass** option is turned on in the Uwazi collection settings (it is off by default). Otherwise, the CAPTCHA will block submissions from Tella. [Learn more in Uwazi's documentation](https://docs.uwazi.io/docs/reference/collection-settings/#forms-and-email-configuration).
+</Note>
+
 <Info>
 You can watch [this video](/video-tutorials#uwazi) on how to connect to an Uwazi server from the Tella.
 </Info>
 
-### Gửi Thông Tin Của Bạn {/* #send-your-information */}
+### Send Your Information {/* #send-your-information */}
 
 Khi bạn kết nối thành công với một phiên bản Uwazi, bạn sẽ thấy một thẻ mới với nhãn "Uwazi" trong phần **Kết nối** trên màn hình chính của Tella.
 
@@ -117,7 +121,7 @@ Khi bạn kết nối thành công với một phiên bản Uwazi, bạn sẽ th
 Sau đó quay lại màn hình chính Uwazi và nhấn vào mẫu bạn muốn sử dụng để tạo một thực thể.
 
 
-#### Các Phương Thức Nộp Dữ Liệu Khác {/* #data-submission-alternatives */}
+#### Data Submission Alternatives {/* #data-submission-alternatives */}
 
 | **Tính năng**                        | **Chi tiết**                                                                                                        | **Tella Android** | **Tella iOS** |
 | ------------------------------------ | ------------------------------------------------------------------------------------------------------------------- | ----------------- | ------------- |
