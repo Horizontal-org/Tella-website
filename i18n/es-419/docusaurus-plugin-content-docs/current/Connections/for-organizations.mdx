@@ -28,7 +28,7 @@ Actualmente, Tella puede ser conectada a los siguientes tipos de servidores:
 Estas son llamadas [Conexiones](/features#connecting-to-servers) en Tella.
 
 <Danger>
-For now, any file you submit to a connection may be stored unencrypted on that server or drive (this depends on the configuration of the server or drive and is unrelated to Tella). This means that anyone with permission to access the content of that server or drive may be able to view those files. While the connection used to submit files is secured via HTTPS, the files themselves must be decrypted to be accessed outside of the Tella vault.
+:::danger For now, any files you submit to a connection might stored unencrypted on that server or drive (that depends on the server configuration). This means that anyone with permission to access the content of that server or drive may be able to view those files. While the connection used to submit files is secured via HTTPS, the files themselves must be decrypted to be accessed outside of the Tella vault.
 
 We strongly recommend reviewing and understanding the permission model of each connection you use, in order to determine which option is safest and most appropriate for your specific use case.
 </Danger>
@@ -36,7 +36,7 @@ We strongly recommend reviewing and understanding the permission model of each c
 
 
 
-## Seleccionando el tipo de servidor adecuado {/* #selecting-the-right-type-of-server */}
+## Selecting the right type of server {/* #selecting-the-right-type-of-server */}
 
 El siguiente es un gráfico básico, no exhaustivo para ayudar a determinar cuales tipos de servidores se adaptan mejor a diferentes necesidades. Este es un buen punto de inicio, pero también puedes ver [este video](/video-tutorials#connections-full-video) donde presentamos cada tipo de servidor. Si necesitas ayuda para decidir o te gustaría solicitar una nueva Conexión (una integración a un nuevo tipo de servidor), [contáctanos](/contact-us).
 
@@ -99,7 +99,7 @@ En nuestra [página de conexión del servidor Open Data Kit](/odk) explicamos c�
 
 
 <Note>
-The ODK connection is [not available on Tella iOS](/features).
+:::info La conexión ODK no está disponible para Tella iOS. :::
 </Note>
 
 <Button label="Continue reading about the Open Data Kit connection " link="/odk"/>
@@ -130,7 +130,7 @@ Al igual que todas las Conexiones en Tella, los usuarios pueden usar la mayor pa
 ### Dropbox {/* #dropbox */}
 Users can sign-in directly to their Dropbox account from within Tella and upload files to a folder in their account. In the "Applications" folder in the user's Dropbox account, a new folder "Tella" will automatically be created. Each Report uploaded from Tella will create a new subfolder inside the "Tella" folder.
 
-As for all Connections in Tella, users can use most of the Dropbox connection offline through the Draft, Outbox and Submit Later tabs.
+Al igual que todas las Conexiones en Tella, los usuarios pueden usar la mayor parte de la conexión de Google Drive sin conexión a través de las pestañas Borrador, Bandeja de Salida y Enviar Luego.
 
 <Button label="Continue reading about the Dropbox connection " link="/dropbox"/>
 
