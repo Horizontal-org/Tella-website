@@ -32,10 +32,10 @@ The Google Drive connection may not work on [Huawei devices released after May 2
 </Note>
 
 <Danger>
-Even though data is encrypted (SSL) when transferred to your Google Drive account, anyone with access to the Drive account can view the files.
+:::danger Even though data is transferred to the server securely (SSL), anyone with access to the Google Drive account can view the files. If you need encrypted file transfers, explore [Nearby Sharing]{1}. :::
 </Danger>
 
-## Cuándo Usar Google Drive {/* #when-to-use-google-drive */}
+## When to Use Google Drive {/* #when-to-use-google-drive */}
 
 La conexión a Google Drive puede ser particularmente adecuada para:
 - Organizaciones que ya utilizan Google Drive.
@@ -48,7 +48,7 @@ If you need help figuring out if Google Drive is best for your use-case, [read o
 </Tip>
 
 
-## Conectate a Google Drive {/* #connect-to-google-drive */}
+## Connect to Google Drive {/* #connect-to-google-drive */}
 
 Para conectarse a Google Drive:
 
@@ -58,7 +58,7 @@ Para conectarse a Google Drive:
 * Da permisos a Tella para modificar tu Google Drive (necesitamos este permiso para poder subir archivos a tu disco y crear carpetas en tu nombre).
 * Elige un nombre para la carpeta donde se guardaran todos tus envíos de Tella.
 
-## Administra la conexión a Google Drive {/* #manage-the-google-drive-connection */}
+## Manage the Google Drive connection {/* #manage-the-google-drive-connection */}
 
 * En **Configuración ⚙️** > **Conexiones** > **Google Drive** > ⫶ puedes:
   - Eliminar la conexión
@@ -66,7 +66,7 @@ Para conectarse a Google Drive:
 Por ahora, no es posible iniciar sesión en múltiples cuentas de Google a la vez. Si deseas iniciar sesión en tu Google Drive utilizando un email diferente, elimina tu conexión a Google Drive y crea una nueva.
 
 
-## Enviar a Google Drive {/* #submit-to-google-drive */}
+## Submit to Google Drive {/* #submit-to-google-drive */}
 
 * Una vez conectada(o), una tarjeta de "Google Drive" aparecerá en la sección "Conexiones" de la pantalla de inicio. Toca sobre esta tarjeta para empezar a enviar a Google Drive.
 * La pantalla de principal de Google Drive permite la navegación entre las pestañas Borradores, Bandeja de Salida y Enviados.
@@ -81,11 +81,11 @@ Por ahora, no es posible iniciar sesión en múltiples cuentas de Google a la ve
     * Si el envío falla debido a problemas de conectividad, el informe se va a la pestaña "Bandeja de Salida".
     * Si el informe es enviado correctamente, se va a la pestaña "Enviados" y se creará una nueva carpeta en Google Drive con el título que seleccionaste y la descripción que introdujiste. Todos los adjuntos serán añadidos a la carpeta.
 
-## Borradores de Informes {/* #draft-reports */}
+## Draft Reports {/* #draft-reports */}
 
 A Draft report is a report that was created and saved but not yet submitted. Drafts reports are useful to save work in progress that can be editted later on. It allows users to create reports offline or over a long period of time before finalizing and sending them. This is especially useful in low-connectivity areas or when a user needs to gather information in multiple stages.
 
-Reports in the Draft tab can be edited.
+If you need a fully offline way to share files with others, consider exploring [Nearby Sharing](/nearby-sharing).
 
 * En la pantalla "Nuevo informe", toca el botón "Guardar borrador" para guardar el informe como un borrador.
     * Se mostrará un mensaje de confirmación, y puedes continuar trabajando en el informe o salir y regresar más tarde.
@@ -93,7 +93,7 @@ Reports in the Draft tab can be edited.
 * En la pestaña Borradores, puedes ver y administrar los borradores de informes. Abre un borrador de informe para continuar trabajando y enviarlo.
 * Puedes eliminar un borrador de informe tocando en los tres puntos > **Eliminar** o entrando al informe o tocando el botón Eliminar.
 
-#### Enviar un Informe a Google Drive {/* #submit-a-report-to-google-drive */}
+#### Submit a Report to Google Drive {/* #submit-a-report-to-google-drive */}
 
 * En un informe, toca "Enviar" para iniciar el envío del informe.
 * Se te redireccionará a una pantalla de resumen mostrando el progreso de subida de cada archivo adjunto.
@@ -102,15 +102,15 @@ Reports in the Draft tab can be edited.
 * Salir de un informe no afecta el estado de subida. Si el informe se está subiendo activamente, el proceso continúa.
 
 <Info>
-After a report has been uploaded to Google Drive, it is not possible to delete it on Google Drive from the Tella mobile app. Deleting a submitted report will only delete the local version of it, not the report on the server.
+:::info Después de que un informe ha sido subido a Google Drive, no es posible eliminarlo de Google Drive desde la app móvil de Tella. Eliminar un informe enviado solo eliminará la versión local del mismo, no el informe en el servidor. :::
 </Info>
 
 <Info>
-Deleting a report in the middle of submission will cancel the upload of the files that haven’t been uploaded yet, but submitted files and partially submitted files that are already on Google Drive won’t be deleted.
+:::info Eliminar un informe en medio de un envío cancelará la subida de los archivos que no hayan subido aún, pero los archivos enviados y archivos parcialmente enviados que ya estén en Google Drive no serán eliminados. :::
 </Info>
 
 
-#### Bandeja de Salida {/* #outbox */}
+#### Outbox {/* #outbox */}
 
 La Bandeja de Salida contiene informes que han sido guardados para enviar. Esto podría ser:
 
@@ -129,13 +129,13 @@ If you need a fully offline way to share files with others, consider exploring [
 </Tip>
 
 
-#### Informes Enviados {/* #submitted-reports */}
+#### Submitted Reports {/* #submitted-reports */}
 
 - La pestaña Enviados muestra informes que han sido enviados exitosamente al Google Drive.
 - En la pestaña Enviados, puedes ver y revisar los informes enviados.
 
 <Info>
-If the internet connection is interrupted, reports will go to the outbox tab and you will need to manually resume the submission.
+:::info Si la conexión a internet es interrumpida, los informes irán a la pestaña Bandeja de Salida y tendrás que reanudar el envío manualmente. :::
 </Info>
 
 
