@@ -13,7 +13,7 @@ import {Tip, Danger, Info} from '@site/src/components/Admonitions';
 
 Tella allows users to sign in to their Nextcloud account directly from Tella and upload files directly to it.
 
-Similarly to other server connections (like [Tella Web](/tella-web), [Google Drive](/g-drive), [Dropbox](/dropbox), [Uwazi](/uwazi) or [Open Data Kit](/odk)), connecting to a Nextcloud server enhances the security of data collected on Tella by:
+အခြားဆာဗာချိတ်ဆက်မှု ([Tella ဝဘ်](/tella-web) သို့မဟုတ် [Uwazi](/g-drive)) ကဲ့သို့ပင် ODK ဆာဗာသို့ ချိတ်ဆက်ခြင်းသည် Tella တွင် စုဆောင်းထားသော ဒေတာလုံခြုံရေးကို တိုးမြှင့်ပေးသည်-
 
 1. အသုံးပြုသူများအား Tella ၏ ကုဒ်ဝှက်ထားသော ကွန်တိန်နာအတွင်း ဒေတာ တိုက်ရိုက်စုဆောင်းခွင့်ပြုခြင်း။
 2. Ensuring that data is sent directly from Tella to Nextcloud, without needing to install the Nextcloud app on the device or sending the data through a third-party app.
@@ -23,7 +23,7 @@ Similarly to other server connections (like [Tella Web](/tella-web), [Google Dri
 Submissions to Nextcloud take the form of "reports" which include a title, a text description, and files like photos, videos and audio recordings.
 
 <Danger>
-Even though data is encrypted (SSL) when transferred to your Nextcloud account, anyone with access to the Nextcloud account or server can view the files.
+:::danger Even though data is transferred to the server securely (SSL), anyone with access to the Nexctloud account can view the files. If you need encrypted file transfers, explore [Nearby Sharing]{1}. :::
 </Danger>
 
 ## When to Use Nextcloud {/* #when-to-use-Nextcloud */}
@@ -43,12 +43,12 @@ For now, we don't support two-factor authentication (2FA) for Nextcloud connecti
 </Tip>
 
 
-## Connect to Nextcloud {/* #connect-to-Nextcloud */}
+## Go to Nextcloud {/* #connect-to-Nextcloud */}
 
 In order to connect to Nextcloud:
 
 * ရရှိနိုင်သော ဆာဗာအမျိုးအစားများ စာရင်းမှ "Uwazi" ကို ရွေးချယ်ပါ။
-* Select "Nextcloud" from the list of available server types.
+* ရရှိနိုင်သော ဆာဗာအမျိုးအစားများ စာရင်းမှ "Tella ဝဘ်" ကို ရွေးချယ်ပါ။
 * Type the URL of your Nextcloud server.
 * Enter your Nextcloud username and password.
 * Choose a name for the folder where all your Tella submissions will be saved.
@@ -64,15 +64,15 @@ For the moment it is not possible to sign in to multiple Nextcloud accounts at t
 ## Submit to Nextcloud {/* #submit-to-Nextcloud */}
 
 * Once connected, a "Nextcloud" card will appear in the "Connections" section of the homescreen. Tap on this card to start submitting to Nextcloud.
-* The main Nextcloud screen allows navigation between the Drafts, Outbox, and Submitted tabs.
-* Tap the "New report" button at the bottom of the screen to create a new report to Nextcloud.
+* ပင်မအစီရင်ခံစာ စခရင်သည် မူကြမ်းများ၊ အထွက်ပုံးနှင့် တင်သွင်းပြီး တဘ်များအကြား ရွေ့လျားမှုကို ခွင့်ပြုသည်။
+* အစီရင်ခံစာအသစ်တစ်ခု ဖန်တီးရန် စခရင်အောက်ခြေရှိ "အစီရင်ခံစာအသစ်" ခလုတ်ကို နှိပ်ပါ။
     * On the "New report" screen you can fill in the report's details, including title, description, and optional attachments of photos, videos and audio recordings.
 * "အစီရင်ခံစာအသစ်" စခရင်မှ မထွက်ဘဲ အစီရင်ခံစာကို မူကြမ်းအဖြစ် သိမ်းဆည်းရန် "မူကြမ်း သိမ်းဆည်းရန်" (စခရင်၏ ညာဘက်အပေါ်ရှိ) ခလုတ်ကို အသုံးပြုပါ။
     * မူကြမ်းအဖြစ် သိမ်းဆည်းနိုင်ရန် အနည်းဆုံး အစီရင်ခံစာ ခေါင်းစဉ်ကို ထည့်သွင်းရန် လိုအပ်သည်။
     * မူကြမ်းကို သိမ်းဆည်းထားကြောင်း အတည်ပြုရန် စခရင်တွင် မက်ဆေ့ဂျ်တစ်ခု ပေါ်လာပါမည်။
 * "နောက်မှတင်ပြရန်" ခလုတ်သည် အစီရင်ခံစာကို ကိုယ်တိုင်တင်ပြရန်အတွက် အထွက်ပုံးသို့ သိမ်းဆည်းပေးသည်။
     * ဒေတာစုဆောင်းသူများသည် အင်တာနက်အသုံးပြုခွင့်မရှိသည့်အခါ သို့မဟုတ် ချိတ်ဆက်မှုမတည်ငြိမ်သည့်အခါ အထွက်ပုံးတက်ဘ်ကို မကြာခဏ အသုံးပြုသည်။
-* The “Submit” button sends the report to the Nextcloud immediately.
+* "တင်သွင်းရန်" ခလုတ်သည် အစီရင်ခံစာကို Tella Web ပရောဂျက်ထံ ချက်ချင်း ပေးပို့သည်။
     * ချိတ်ဆက်မှုဆိုင်ရာ ပြဿနာများကြောင့် တင်ပြမှု ပျက်ကွက်ပါက အစီရင်ခံစာသည် "အထွက်ပုံး တဘ်" သို့ ရောက်သွားပါမည်။
     * If the report is submitted correctly, it goes to the “Submitted” tab and a new folder will be created in Nextcloud with the title you selected. All attachments will be added to the folder and the description will be added as a text file inside the folder.
 
@@ -80,7 +80,7 @@ For the moment it is not possible to sign in to multiple Nextcloud accounts at t
 On Android, [a known Nextcloud issue](https://help.Nextcloud.com/t/cant-upload-files-langer-than-20-mb-using-Nextcloud-android-app/196434) prevents files larger than 20MB from being submitted to a Nextcloud server. For that reason, Tella users cannot attach files larger than 20MB to Reports uploaded to a Nextcloud connection. We are monitoring the status of this issue and will remove Tella's file-size restriction as soon as it is solved by Nextcloud.
 </Info>
 
-## မူကြမ်း အစီရင်ခံစာများ {/* #draft-reports */}
+## Draft Reports {/* #draft-reports */}
 
 A Draft report is a report that was created and saved but not yet submitted. Drafts reports are useful to save work in progress that can be editted later on. It allows users to create reports offline or over a long period of time before finalizing and sending them. This is especially useful in low-connectivity areas or when a user needs to gather information in multiple stages.
 
@@ -90,7 +90,7 @@ Reports in the Draft tab can be edited.
     * အတည်ပြုမက်ဆေ့ဂျ်တစ်ခု ပြသမည်ဖြစ်ပြီး သင်သည် အစီရင်ခံစာကို ဆက်လက်လုပ်ဆောင်နိုင်သည် သို့မဟုတ် ထွက်၍ နောက်မှပြန်လာနိုင်သည်။
 * အစီရင်ခံစာကို မသိမ်းဆည်းဘဲ ထွက်ရန် ကြိုးစားပါက မသိမ်းဆည်းဘဲ ထွက်လိုခြင်း ရှိ၊ မရှိ အတည်ပြုရန် မေးမြန်းပါမည်။
 * မူကြမ်းတဘ်တွင် သင်သည် အစီရင်ခံစာမူကြမ်းများကို ကြည့်ရှုစီမံနိုင်သည်။ ၎င်းကို ဆက်လက်လုပ်ဆောင်ရန် အစီရင်ခံစာမူကြမ်းကို ဖွင့်ပြီး အဆင်သင့်ဖြစ်သည့်အခါ တင်ပြပါ။
-* You can delete a draft report by tapping on **⫶** > **Delete** or by entering the report and tapping the Delete button.
+* အစက်သုံးစက် > **ဖျက်ရန်** ကို နှိပ်ခြင်းဖြင့်ဖြစ်စေ၊ အစီရင်ခံစာကိုဖွင့်ပြီး ဖျက်မည် ခလုတ်ကို နှိပ်ခြင်းဖြင့်ဖြစ်စေ အစီရင်ခံစာမူကြမ်းကို ဖျက်နိုင်သည်။
 
 #### Submit a Report to Nextcloud {/* #submit-a-report-to-Nextcloud */}
 
@@ -101,15 +101,15 @@ Reports in the Draft tab can be edited.
 * အစီရင်ခံစာမှ ထွက်ခြင်းသည် ၎င်း၏ အပ်လုဒ်အခြေအနေအပေါ် သက်ရောက်မှုမရှိပါ။ အစီရင်ခံစာကို လောလောဆယ် အပ်လုဒ်လုပ်နေပါက လုပ်ငန်းစဉ်ကို ဆက်လက်လုပ်ဆောင်ပါမည်။
 
 <Info>
-After a report has been uploaded to Nexcoud, it is not possible to delete it on Nextcloud from the Tella mobile app. Deleting a submitted report will only delete the local version of it, not the report on the server.
+:::info အစီရင်ခံစာတစ်ခုကို Tella ဝဘ်သို့ အပ်လုဒ်လုပ်ပြီးသည်နှင့် ၎င်းကို Tella မိုဘိုင်းအက်ပ်မှ ဝဘ်သို့ သွား၍ ဖျက်မရပါ။ တင်သွင်းပြီးသော အစီရင်ခံစာကို ဖျက်ခြင်းသည် ဆာဗာပေါ်ရှိ အစီရင်ခံစာမဟုတ်ဘဲ အသုံးပြုသူ စက်အတွင်းရှိ မိတ္တူကိုသာ ဖျက်ပစ်ပါမည်။ :::
 </Info>
 
 <Info>
-Deleting a report in the middle of submission will cancel the upload of the files that haven’t been uploaded yet, but submitted files and partially submitted files that are already on Nextcloud won’t be deleted.
+:::info အစီရင်ခံစာကို တင်သွင်းနေချိန်တွင် ဖျက်ပါက အပ်လုဒ်မလုပ်ရသေးသော မည်သည့်ဖိုင်ကိုမဆို အပ်လုဒ်လုပ်ခြင်း ရပ်သွားပါမည်။ သို့သော် Tella ဝဘ်သို့ တင်သွင်းပြီးသော သို့မဟုတ် တစ်စိတ်တစ်ပိုင်း တင်သွင်းထားသော ဖိုင်များကို ဖျက်မည်မဟုတ်ပါ။ :::
 </Info>
 
 
-#### အထွက်ပုံး {/* #outbox */}
+#### Outbox {/* #outbox */}
 The Outbox tab contains reports that are finalized and have been saved for later submission. Reports in the Outbox are ready to be submitted once the device reconnects to the internet or when the user chooses to manually send them.
 
 Reports in the Outbox tab cannot be edited.
@@ -127,13 +127,13 @@ If you need to share files with others without an internet connection, check out
 </Tip>
 
 
-#### တင်သွင်းထားသော အစီရင်ခံစာများ {/* #submitted-reports */}
+#### Submitted Reports {/* #submitted-reports */}
 
-- The Submitted tab displays reports that have been successfully submitted to the Nextcloud server.
+- အင်တာနက်ချိတ်ဆက်မှု မကောင်းခြင်း သို့မဟုတ် အခြားအကြောင်းများကြောင့် တင်သွင်းမှု ပြတ်တောက်ပါက Tella သည် အစီရင်ခံစာကို အထွက်ပုံးတဘ်သို့ ပေးပို့မည်ဖြစ်ပြီး အင်တာနက်ချိတ်ဆက်မှု တည်ငြိမ်သွားသည်နှင့် အပ်လုဒ် အလိုအလျောက် လုပ်ဆောင်ပါမည်။
 - တင်သွင်းပြီးသော အစီရင်ခံစာများကို တင်သွင်းပြီး တက်ဘ်တွင် ကြည့်ရှုစစ်ဆေးနိုင်ပါသည်။
 
 <Info>
-If the internet connection is interrupted, reports will go to the "Outbox" tab and you will need to manually resume the submission.
+:::info အင်တာနက်ချိတ်ဆက်မှု ပြတ်တောက်သွားပါက အစီရင်ခံစာများကို အထွက်ပုံးတဘ်သို့ ရွှေ့မည်ဖြစ်ပြီး တင်သွင်းမှုလုပ်ငန်းစဉ်ကို ကိုယ်တိုင် ပြန်လည်စတင်ရပါမည်။ :::
 </Info>
 
 
