@@ -13,7 +13,7 @@ import {Note, Tip, Danger, Info} from '@site/src/components/Admonitions';
 
 Tella allows users to sign into their Dropbox account directly from Tella and upload files directly to it.
 
-Da mesma forma para todas as outras conexões de servidor([Tella Web](/tella-web), [Google Drive](/g-drive), [Nextcloud](/nextcloud), [Dropbox](/uwazi), and [Open Data Kit](/odk)), conectando para Uwazi aumenta a segurança dos dados coletados Tella por:
+Similarly to other server connections (like [Tella Web](/tella-web), [Google Drive](/g-drive), [Nextcloud](/nextcloud), [Uwazi](/uwazi) or [Open Data Kit](/odk)), connecting to a Dropbox server enhances the security of data collected on Tella by:
 
 1. Permitir aos usuários coletar dados diretamente de dentro do contêiner criptografado do Tella.
 2. Ensuring that data is sent directly from Tella to Dropbox, without needing to install the Dropbox app on the device or sending the data through a third-party app.
@@ -23,11 +23,11 @@ Da mesma forma para todas as outras conexões de servidor([Tella Web](/tella-web
 Submissions to Dropbox take the form of "reports" which include a title, a text description, and files like photos, videos and audio recordings.
 
 <Danger>
-:::danger Even though data is transferred to the server securely (SSL), anyone with access to the Dropbox account can view the files. If you need encrypted file transfers, explore [Nearby Sharing]{1}. :::
+Even though data is encrypted (SSL) when transferred to your Dropbox account, anyone with access to the Dropbox account can view the files.
 </Danger>
 
 <Note>
-Users can sign-in directly to their Google account from within Tella and upload files to a folder in their Drive account. Each "report" uploaded will create a new folder in the user's Google Drive.
+The Dropbox connection is not available in Tella Android FOSS, because it uses closed-sourced libraries.
 </Note>
 
 ## When to Use Dropbox {/* #when-to-use-dropbox */}
@@ -47,8 +47,8 @@ If you need help figuring out if Dropbox is best for your use-case, [check out t
 
 In order to connect to Dropbox:
 
-* Navegue para: ** Configurações ⚙️** > **Conexões** > **+**
-* Selecione "Uwazi" da lista de tipos de servidores disponíveis.
+* Navegue para: **Configurações ⚙️** > **Conexões** > **+**
+* Select "Dropbox" from the list of available server types.
 * A new page will automatically open in your phone's web browser and direct you to Dropbox.
 * Login your Dropbox account in your web browser.
 * Grant Tella permissions to modify your Dropbox account (we need this permission to be able to upload files to your drive and create folders on your behalf).
@@ -56,7 +56,7 @@ In order to connect to Dropbox:
 ## Manage the Dropbox connection {/* #manage-the-dropbox-connection */}
 
 * In **Settings ⚙️** > **Connections** > **Dropbox** > **⫶** you can:
-  - Delete connections
+  - Delete the connection
 
 For the moment it is not possible to sign into multiple Dropbox accounts at the same time. If you want to sign-in with another account, delete your Dropbox connection and create a new one.
 
@@ -64,9 +64,9 @@ For the moment it is not possible to sign into multiple Dropbox accounts at the 
 ## Submit to Dropbox {/* #submit-to-dropbox */}
 
 * Once connected, a "Dropbox" card will appear in the "Connections" section of the homescreen. Tap on this card to start submitting to Dropbox.
-* A tela principal de relatórios permite a navegação entre as abas Rascunhos, Caixa de Saída e Submetidos.
-* Toque no botão "Novo relatório" na parte inferior da tela para criar um novo relatório.
-    * Na tela "Novo relatório", você pode preencher os detalhes do relatório, incluindo título, descrição e anexos opcionais de fotos, vídeos, documentos em PDF e arquivos de áudio.
+* A tela principal do Dropbox permite a navegação entre as abas Rascunhos, Caixa de Saída e Submetidos.
+* Toque no botão "Novo relatório" na parte inferior da tela para criar um novo relatório no Dropbox.
+    * On the "New report" screen you can fill in the report's details, including title, description, and optional attachments of photos, videos and audio recordings.
 * Use o botão "Salvar rascunho" 💾 (na parte superior direita da tela) para salvar o relatório sem deixar a tela de "Novo relatório".
     * Para ser capaz de salvar como um rascunho, você precisa ao menos inserir o título do relatório.
     * Uma mensagem será exibida na tela para confirmar que o rascunho foi salvo.
@@ -76,7 +76,7 @@ For the moment it is not possible to sign into multiple Dropbox accounts at the 
     * Caso a submissão falhe devido a problemas de conectividade, o relatório irá para a aba “Caixa de Saída”.
     * If the report is submitted correctly, it goes to the “Submitted” tab and a new folder (named after the report title you typed in) will be created in Dropbox under **Applications** >> **Tella**. All attachments will be added to the folder and the description will be added as a text file inside the folder.
 
-## Draft Reports {/* #draft-reports */}
+## Rascunhos de Relatórios {/* #draft-reports */}
 
 A Draft report is a report that was created and saved but not yet submitted. Drafts reports are useful to save work in progress that can be editted later on. It allows users to create reports offline or over a long period of time before finalizing and sending them. This is especially useful in low-connectivity areas or when a user needs to gather information in multiple stages.
 
@@ -97,17 +97,17 @@ Reports in the Draft tab can be edited.
 * Sair de um relatório não afeta o status do carregamento. Se o relatório está ativamente sendo carregado, o processo continua.
 
 <Info>
-:::info Após um relatório ser carregado no Tella Web, não é possível excluí-lo no Tella Web por meio do aplicativo Tella em dispositivos móveis. Excluir um relatório submetido somente irá excluir a versão local dele, não o relatório no servidor. :::
+After a report has been uploaded to Dropbox, it is not possible to delete it on Dropbox from the Tella mobile app. Deleting a submitted report will only delete the local version of it, not the report on the server.
 </Info>
 
 <Info>
-:::info Excluir um relatório durante a submissão cancelará o carregamento dos arquivos que ainda não foram carregados, mas os arquivos submetidos e os parcialmente submetidos que já estão no Tella Web não serão excluídos. :::
+Deleting a report in the middle of submission will cancel the upload of the files that haven’t been uploaded yet, but submitted files and partially submitted files that are already on Dropbox won’t be deleted.
 </Info>
 
 
-#### Outbox {/* #outbox */}
+#### Caixa de Saída {/* #outbox */}
 
-A Caixa de Saída contém relatórios salvos para submissão. Reports in the Outbox are ready to be submitted once the device reconnects to the internet or when the user chooses to manually send them.
+The Outbox tab contains reports that are finalized and have been saved for later submission. Reports in the Outbox are ready to be submitted once the device reconnects to the internet or when the user chooses to manually send them.
 
 Reports in the Outbox tab cannot be edited.
 
@@ -124,13 +124,13 @@ If you need a way of sharing files without an internet connection, consider expl
 </Tip>
 
 
-#### Submitted Reports {/* #submitted-reports */}
+#### Relatórios Submetidos {/* #submitted-reports */}
 
-- A aba Submetidos exibe relatórios submetidos com sucesso no servidor Tella Web.
-- Na aba Submetidos, você pode visualizar e revisar os relatórios submetidos.
+- The Submitted tab displays reports that have been successfully submitted to the Dropbox server.
+- In the Submitted tab, you can view and deleted the submitted reports.
 
 <Info>
-:::info Caso a conexão com a internet seja interrompida, os relatórios irão para a aba caixa de saída e você precisará retomar a submissão manualmente. :::
+Caso a conexão com a internet seja interrompida, os relatórios irão para a aba caixa de saída e você precisará retomar a submissão manualmente.
 </Info>
 
 
