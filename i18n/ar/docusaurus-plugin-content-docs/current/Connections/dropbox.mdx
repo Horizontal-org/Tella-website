@@ -13,7 +13,7 @@ import {Note, Tip, Danger, Info} from '@site/src/components/Admonitions';
 
 Tella allows users to sign into their Dropbox account directly from Tella and upload files directly to it.
 
-كما هو الشأن بالنسبة لجميع اتصالات الخادم الأخرى ([Tella Web](/tella-web) و[Google Drive](/g-drive) و[Nextcloud](/nextcloud) و[Dropbox](/uwazi) و[Open Data Kit](/odk))، يعزِّز الاتصال بـ Uwazi أمن البيانات التي تُجمَع على Tella من خلال:
+Similarly to other server connections (like [Tella Web](/tella-web), [Google Drive](/g-drive), [Nextcloud](/nextcloud), [Uwazi](/uwazi) or [Open Data Kit](/odk)), connecting to a Dropbox server enhances the security of data collected on Tella by:
 
 1. السماح للمستخدمين بجمع البيانات مباشرة داخل حاوية Tella المُعمّاة.
 2. Ensuring that data is sent directly from Tella to Dropbox, without needing to install the Dropbox app on the device or sending the data through a third-party app.
@@ -23,7 +23,7 @@ Tella allows users to sign into their Dropbox account directly from Tella and up
 Submissions to Dropbox take the form of "reports" which include a title, a text description, and files like photos, videos and audio recordings.
 
 <Danger>
-:::danger Even though data is transferred to the server securely (SSL), anyone with access to the Dropbox account can view the files. If you need encrypted file transfers, explore [Nearby Sharing]{1}. :::
+Even though data is encrypted (SSL) when transferred to your Dropbox account, anyone with access to the Dropbox account can view the files.
 </Danger>
 
 <Note>
@@ -47,8 +47,8 @@ If you need help figuring out if Dropbox is best for your use-case, [check out t
 
 In order to connect to Dropbox:
 
+* ‫انتقل إلى **الإعدادات ⚙️** > **الخوادم** > **+**
 * حدد "Dropbox" من قائمة أنواع الخوادم المتاحة.
-* حدد "Uwazi" من قائمة أنواع الخوادم المتاحة.
 * A new page will automatically open in your phone's web browser and direct you to Dropbox.
 * Login your Dropbox account in your web browser.
 * Grant Tella permissions to modify your Dropbox account (we need this permission to be able to upload files to your drive and create folders on your behalf).
@@ -56,7 +56,7 @@ In order to connect to Dropbox:
 ## Manage the Dropbox connection {/* #manage-the-dropbox-connection */}
 
 * In **Settings ⚙️** > **Connections** > **Dropbox** > **⫶** you can:
-  - Delete connections
+  - Delete the connection
 
 For the moment it is not possible to sign into multiple Dropbox accounts at the same time. If you want to sign-in with another account, delete your Dropbox connection and create a new one.
 
@@ -64,9 +64,9 @@ For the moment it is not possible to sign into multiple Dropbox accounts at the 
 ## Submit to Dropbox {/* #submit-to-dropbox */}
 
 * Once connected, a "Dropbox" card will appear in the "Connections" section of the homescreen. Tap on this card to start submitting to Dropbox.
-* تسمح الشاشة الرئيسية للتقارير بالتنقل بين ألسنة المُسوَّدات والبريد الصادر ولسان المُرسَل.
-* المس زر "تقرير جديد" في أسفل الشاشة لإنشاء تقرير جديد.
-    * في شاشة "تقرير جديد" يمكنك ملء تفاصيل التقرير، بما في ذلك العنوان والوصف والمرفقات الاختيارية من الصور والفيديوهات وملفات PDF والتسجيلات الصوتية.
+* تسمح الشاشة الرئيسية لـ Dropbox بالتنقل بين ألسنة المُسوَّدات والبريد الصادر ولسان المُرسَل.
+* المس زر "تقرير جديد" في أسفل الشاشة لإنشاء تقرير جديد على Dropbox.
+    * On the "New report" screen you can fill in the report's details, including title, description, and optional attachments of photos, videos and audio recordings.
 * استخدم زر "حفظ المُسوَّدة" (في أعلى يمين الشاشة) لحفظ التقرير كمُسوَّدة دون مغادرة شاشة "تقرير جديد".
     * لكي تتمكن من الحفظ كمُسوَّدة، ستحتاج على الأقل إلى إدخال عنوان للتقرير.
     * ستظهر رسالة على الشاشة لتأكيد حفظ المُسوَّدة.
@@ -76,7 +76,7 @@ For the moment it is not possible to sign into multiple Dropbox accounts at the 
     * إذا فشل الإرسال بسبب مشاكل في الاتصال، يذهب التقرير إلى لسان "البريد الصادر".
     * If the report is submitted correctly, it goes to the “Submitted” tab and a new folder (named after the report title you typed in) will be created in Dropbox under **Applications** >> **Tella**. All attachments will be added to the folder and the description will be added as a text file inside the folder.
 
-## Draft Reports {/* #draft-reports */}
+## مُسوَّدات التقارير {/* #draft-reports */}
 
 A Draft report is a report that was created and saved but not yet submitted. Drafts reports are useful to save work in progress that can be editted later on. It allows users to create reports offline or over a long period of time before finalizing and sending them. This is especially useful in low-connectivity areas or when a user needs to gather information in multiple stages.
 
@@ -97,17 +97,17 @@ Reports in the Draft tab can be edited.
 * لا يؤثر الخروج من التقرير على حالة التحميل. إذا كان يتم تحميل التقرير بنشاط، ستستمر العملية.
 
 <Info>
-:::info بعد تحميل التقرير نحو Tella Web، فلا يمكن حذفه من Tella Web باستخدام تطبيق Tella المحمول. إن حذف التقرير المُرسَل سيؤدي فقط إلى حذف النسخة المحلية منه، وليس التقرير على الخادم. :::
+After a report has been uploaded to Dropbox, it is not possible to delete it on Dropbox from the Tella mobile app. Deleting a submitted report will only delete the local version of it, not the report on the server.
 </Info>
 
 <Info>
-:::info إن حذف التقرير خلال عملية الإرسال سيؤدي إلى إلغاء تحميل الملفات التي لم يتم تحميلها بعد، لكن لن يتم حذف الملفات المُرسَلة والملفات المُرسَلة جزئيا التي وصلت بالفعل إلى Tella Web. :::
+Deleting a report in the middle of submission will cancel the upload of the files that haven’t been uploaded yet, but submitted files and partially submitted files that are already on Dropbox won’t be deleted.
 </Info>
 
 
-#### علبة الصادر {/* #outbox */}
+#### البريد الصادر {/* #outbox */}
 
-يحتوي البريد الصادر على التقارير التي تم حفظها للإرسال. قد يكون ذلك بسبب:
+The Outbox tab contains reports that are finalized and have been saved for later submission. Reports in the Outbox are ready to be submitted once the device reconnects to the internet or when the user chooses to manually send them.
 
 Reports in the Outbox tab cannot be edited.
 
@@ -124,13 +124,13 @@ If you need a way of sharing files without an internet connection, consider expl
 </Tip>
 
 
-#### Submitted Reports {/* #submitted-reports */}
+#### التقارير المُرسَلة {/* #submitted-reports */}
 
-- يعرض لسان المُرسَل التقارير التي تم إرسالها بنجاح إلى خادم Tella Web.
-- في علامة لسان المُرسَل، يمكنك عرض ومراجعة التقارير المُرسَلة.
+- The Submitted tab displays reports that have been successfully submitted to the Dropbox server.
+- In the Submitted tab, you can view and deleted the submitted reports.
 
 <Info>
-:::info إذا انقطع الاتصال بالانترنت، ستنتقل التقارير إلى لسان البريد الصادر وستحتاج إلى استئناف الإرسال يدويا. :::
+إذا انقطع الاتصال بالانترنت، ستنتقل التقارير إلى لسان البريد الصادر وستحتاج إلى استئناف الإرسال يدويا.
 </Info>
 
 
