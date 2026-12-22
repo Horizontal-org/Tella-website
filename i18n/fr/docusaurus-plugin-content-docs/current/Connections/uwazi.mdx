@@ -14,20 +14,20 @@ import {Note, Tip, Danger, Info} from '@site/src/components/Admonitions';
 Uwazi permet aux organisations d'agréger, dans un système central, les données collectées par leurs membres ou partenaires. Les utilisateurs et utilisatrices de Tella se connectent à l'instance Uwazi de leur organisation, téléchargent des formulaires (appelés modèles), remplissent les modèles autant de fois que nécessaire (même s'ils n'ont pas de connexion internet), et téléchargent les données. Les organisations peuvent alors conserver, organiser et publier leurs données directement à partir d'Uwazi.
 
 De la même manière que toute autre connexion au serveur comme([Tella Web](/tella-web), [Google Drive](/g-drive), [Nextcloud](/nextcloud), [Dropbox](/dropbox) et [Open Data Kit](/odk)), la connexion à Uwazi améliore la sécurité des données collectées sur Tella en :
-1. Permettant aux utilisateurs et utilisatrices de collecter des données directement dans le conteneur chiffré de Tella.
+1. Permettant aux utilisateurs et utilisatrices de collecter des données directement dans le conteneur crypté de Tella.
 2. Garantissant que les données sont envoyées directement de Tella à Uwazi, sans recours à un outil ou une application tiers.
 3. Permettant aux utilisateurs et utilisatrices de sauvegarder leurs données sur un serveur externe, pour réduire le risque que leurs données soient découvertes sur leur appareil mobile.
 4. Assurant que les organisations peuvent conserver les informations importantes même en cas de saisie ou de destruction d'appareils, et les organiser à des fins de recherche, de plaidoyer ou de processus de responsabilisation.
 
 <Danger>
-:::danger Even though data is transferred to the server securely (SSL), anyone with access to the Uwazi account can view the files. If you need encrypted file transfers, explore [Nearby Sharing]{1}. :::
+Even though data is encrypted (SSL) when transferred to Uwazi, anyone with access to your Uwazi account or to the server can view the files.
 </Danger>
 
-### Testing Uwazi {/* #testing-uwazi */}
+### Tester Uwazi {/* #testing-uwazi */}
 
 Vous pouvez tester Uwazi en utilisant [cette version de démonstration](https://demo.uwazi.io/).
 
-### When to use Uwazi {/* #when-to-use-uwazi */}
+### Quand utiliser Uwazi {/* #when-to-use-uwazi */}
 
 Nous recommandons Uwazi aux organisations qui ont besoin d'utilisateurs et utilisatrices sur le terrain pour recueillir des données de manière structurée via des formulaires.
 
@@ -51,7 +51,7 @@ Vous pouvez en savoir plus sur Uwazi sur [la documentation officielle d'Uwazi](h
 If you need help figuring out if Uwazi is best for your use-case, [read our guide](/for-organizations) or [contact us](/contact-us)!
 </Tip>
 
-## Configure Uwazi on a server {/* #configure-uwazi-on-a-server */}
+## Configurer Uwazi sur un serveur {/* #configure-uwazi-on-a-server */}
 
 
 L'équipe HURIDOCS propose 2 alternatives pour configurer votre serveur uwazi:
@@ -59,7 +59,7 @@ L'équipe HURIDOCS propose 2 alternatives pour configurer votre serveur uwazi:
 1. Self-hosted: Share this [comprehensive administrator guide](https://uwazi.readthedocs.io/en/latest/sysadmin-docs/index.html) or the [uwazi code README](https://github.com/huridocs/uwazi#installation-guide) with your system's administrator for step-by-step instructions on how to install Uwazi on your server, configure backups, and set up advanced features.
 2. Hébergé par HURIDOCS : HURIDOCS propose des forfaits d'hébergement en tant que service. Des services d'hébergement gratuits (jusqu'à une certaine limite de stockage) et une version d'essai d'Uwazi sont disponibles pour les organisations de défense des droits de l'homme. [Contactez HURIDOCS](https://huridocs.org/services/) pour plus de détails sur le service.
 
-## Model Your Data {/* #model-your-data */}
+## Modélisez vos données {/* #model-your-data */}
 
 Une collection Uwazi est composée d'entités. Une entité possède des propriétés qui sont les champs que les utilisateurs de Tella rempliront pour collecter des données. Les entités peuvent contenir des documents principaux et/ou des fichiers de support et certaines propriétés définies par les administrateurs sur le serveur Uwazi lorsqu'ils créent des modèles. Un modèle est un formulaire vide qui peut être rempli autant de fois que nécessaire ; une fois qu'un modèle est rempli, il devient une entité.
 
@@ -112,7 +112,7 @@ To submit to whitelisted templates using **Public Access**, make sure the **Allo
 You can watch [this video](/video-tutorials#uwazi) on how to connect to an Uwazi server from the Tella.
 </Info>
 
-### Send Your Information {/* #send-your-information */}
+### Envoyez vos informations {/* #send-your-information */}
 
 Après que vous vous soyez connecté avec succès à une instance Uwazi, vous verrez apparaître dans les sections **Connexions** de l'écran d'accueil de Tella une nouvelle carte intitulée "Uwazi".
 
@@ -121,7 +121,7 @@ Pour télécharger un modèle, appuyez sur le bouton **+** en bas de l'écran. V
 Revenez ensuite à l'écran principal d'Uwazi et appuyez sur le modèle que vous souhaitez utiliser pour créer une entité.
 
 
-#### Data Submission Alternatives {/* #data-submission-alternatives */}
+#### Alternatives à la soumission de données {/* #data-submission-alternatives */}
 
 | **Fonctionnalité**                                                   | **Détails**                                                                                                                        | **Tella Android** | **Tella iOS** |
 | -------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- | ----------------- | ------------- |
