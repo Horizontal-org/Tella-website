@@ -17,7 +17,7 @@ Todas as funcionalidades a seguir estão disponíveis para todos os usuários no
 <FeaturesTable/>
 
 
-## App lock {/* #app-lock */}
+## Bloqueio do aplicativo {/* #app-lock */}
 
 Ao instalar o Tella, o usuário tem de selecionar um bloqueio 🔒 para criptografar e decifrar o conteúdo do aplicativo.
 
@@ -28,10 +28,10 @@ Ao instalar o Tella, o usuário tem de selecionar um bloqueio 🔒 para criptogr
 Sem esse bloqueio, não é possível abrir o Tella.
 
 <Danger>
-:::danger Se o usuário perder o bloqueio, não é possível recuperar acesso ao Tella e aos arquivos armazenados dentro do aplicativo. O usuário tem de desinstalar e reinstalar o Tella e todos os arquivos serão perdidos. 🔒🔑🚪 :::
+If the user loses their lock, it is not possible to regain access to Tella and the files stored inside the app. The user has to uninstall and reinstall Tella, and all files will be lost. We recommend users saving their locks somewhere safe, like a password manager.🔒🔑🚪
 </Danger>
 
-<Tip title="Tutoriais em Vídeo">
+<Tip title="Video tutorial 🎥">
 Learn more about Tella Locks in our [video tutorial](/video-tutorials#tella-locks)
 </Tip>
 
@@ -78,7 +78,7 @@ You can [continue reading about Server Connections and how organizations use Tel
 
 
 
-## [Configuração do tempo limite de bloqueio]{1} {/* #lock-timeout-configuration */}
+## Configuração do tempo limite de bloqueio {/* #lock-timeout-configuration */}
 
 Por padrão, o Tella bloqueará imediatamente todas as vezes que o usuário sair do aplicativo ou sua tela do telefone desligar. Se quiser modificar essa configuração, você pode fazê-lo entrando em
 
@@ -87,24 +87,24 @@ Configurações ⚙️ > Segurança > Tempo Limite de Bloqueio.
 As opções disponíveis são 1 minuto, 5 minutos, 30 minutos e 1 hora. ⏱️
 
 <Info>
-:::info Por favor, use essa funcionalidade com cuidado, pois enquanto o Tella está desbloqueado, os dados ficam desprotegidos e qualquer pessoa que entrar no Tella será capaz de ver todas as informações nele. :::
+Por favor, use essa funcionalidade com cuidado, pois enquanto o Tella está desbloqueado, os dados ficam desprotegidos e qualquer pessoa que entrar no Tella será capaz de ver todas as informações nele.
 </Info>
 
 <Info>
-:::info Enquanto a câmera ou o gravador de áudio estiverem abertos, o Tella não bloqueará :::
+Enquanto a câmera ou o gravador de áudio estiverem abertos, o Tella não bloqueará
 </Info>
 
-<Tip title="Tutoriais em Vídeo">
+<Tip title="Video tutorial 🎥">
 Learn more about Tella Additional Security Features in our [video tutorial](/video-tutorials#additional-security-features)
 </Tip>
 
 
 
-## [Modo silencioso da câmera]{1} {/* #camera-silent-mode */}
+## Modo silencioso da câmera {/* #camera-silent-mode */}
 
 Por padrão, o Tella tem o modo silencioso da câmera desabilitado. Entrando em **Configurações ⚙️** > **Segurança** > **Modo silencioso da câmera**, é possível desativar o som do obturador da câmera para chamar menos atenção ao tirar fotos. 📷🔇
 
-<Tip title="Tutoriais em Vídeo">
+<Tip title="Video tutorial 🎥">
 Learn more about Tella Additional Security Features in our [video tutorial](/video-tutorials#additional-security-features)
 </Tip>
 
@@ -120,7 +120,7 @@ No iOS, a segurança de tela somente bloqueia gravações dentro do Tella e bloq
 Learn more about Tella Additional Security Features in our [video tutorial](/video-tutorials#additional-security-features)
 </Tip>
 
-## [Restrição de tentativas de desbloqueio]{1} {/* #restrict-unlocking-attempts */}
+## Restrição de tentativas de desbloqueio {/* #restrict-unlocking-attempts */}
 Entrando em **Configurações ⚙️** > **Segurança** > **Excluir após Falha no Desbloqueio**, o usuário pode decidir quantas tentativas falhas de desbloqueio são permitidas antes de todo o conteúdo dentro do Tella ser excluído.
 
 Por padrão, essa configuração está desativada, ou seja, as tentativas de desbloqueio não são restritas e os dados não serão excluídos. O usuário pode escolher restringir as tentativas de desbloqueio para 5, 10 ou 20. Se escolher qualquer uma das opções, ele também pode selecionar tanto exibir um indicador visual na tela de desbloqueio 3 tentativas antes do número especificado (faltam 3 tentativas, faltam 2 tentativas, etc.) como exibir nenhum indicador visual.
@@ -132,21 +132,21 @@ The Restrict unlocking attempts feature cannot be enabled if Calculator camoufla
 </Info>
 
 <Danger>
-:::danger Mesmo que essa configuração de segurança previna tentativas de desbloqueio do Tella por força bruta, ela deve ser usada com cautela, pois não há maneira de restaurar o conteúdo do Tella uma vez que o número máximo de falhas nas tentativas de desbloqueio for atingido. :::
+Mesmo que essa configuração de segurança previna tentativas de desbloqueio do Tella por força bruta, ela deve ser usada com cautela, pois não há maneira de restaurar o conteúdo do Tella uma vez que o número máximo de falhas nas tentativas de desbloqueio for atingido.
 </Danger>
 
-## Editar Mídia {/* #edit-media */}
+## Edição de Mídia {/* #edit-media */}
 We are in the process of adding the ability to edit media files directly within Tella's encrypted container, so users don't longer need to export their files outside Tella for editing those.
 
-| **Media Type** | **Funcionalidade** | **Tella para Android** | **Tella para iOS** | **Tella para iOS** |
-| -------------- | ------------------ | ---------------------- | ------------------ | ------------------ |
-| Imagem         | Crop               | ✔️                     | ✔️                 | ✔️                 |
-| Imagem         | Taxa               | ✔️                     | ✔️                 | ✔️                 |
-| Imagem         | Flip               | ✔️                     | Ainda não          | ✔️                 |
-| Imagem         | Auto-zoom          | ✔️                     | ✔️                 | ✔️                 |
-| Vídeo          | Trim               | Ainda não              | ✔️                 | Ainda não          |
-| Vídeo          | Taxa               | Ainda não              | ✔️                 | Ainda não          |
-| Áudio          | Trim               | Ainda não              | ✔️                 | Ainda não          |
+| **Media Type** | **Funcionalidade** | **Tella para Android** | **Tella para iOS** | **Tella FOSS** |
+| -------------- | ------------------ | ---------------------- | ------------------ | -------------- |
+| Imagem         | Crop               | ✔️                     | ✔️                 | ✔️             |
+| Imagem         | Rotate             | ✔️                     | ✔️                 | ✔️             |
+| Imagem         | Flip               | ✔️                     | Ainda não          | ✔️             |
+| Imagem         | Auto-zoom          | ✔️                     | ✔️                 | ✔️             |
+| Vídeo          | Trim               | Ainda não              | ✔️                 | Ainda não      |
+| Vídeo          | Rotate             | Ainda não              | ✔️                 | Ainda não      |
+| Áudio          | Trim               | Ainda não              | ✔️                 | Ainda não      |
 
 Users can edit a picture by going to **More** > **Edit** from the **Images** folder or by tapping the **Edit** button on the top right while viewing image you have on Tella.
 - **Rotate**: Use the Rotate button at the bottom of the screen to rotate the image counter-clock wise.
@@ -177,11 +177,11 @@ Ao instalar o aplicativo, o usuário decide qual método de bloqueio gostaria de
 Mesmo que o dispositivo esteja ligado a um computador e todos os dados do dispositivo forem extraídos para serem analisados, todo o conteúdo e os dados do Tella vão parecer sem sentido e serão inúteis. Desbloquear o aplicativo pela inserção do bloqueio correto é a única forma de decifrar e, portanto, ler o conteúdo armazenado no Tella.
 
 <Danger>
-:::danger Se o bloqueio do usuário for muito fraco, um adversário pode ser capaz de adivinhá-lo e abrir o aplicativo no telefone; ou os dados poderiam ser extraídos e um computador poderia descobrir a chave de criptografia por força bruta e decifrar os dados. :::
+Se o bloqueio do usuário for muito fraco, um adversário pode ser capaz de adivinhá-lo e abrir o aplicativo no telefone; ou os dados poderiam ser extraídos e um computador poderia descobrir a chave de criptografia por força bruta e decifrar os dados.
 </Danger>
 
 <Danger>
-:::danger Se o usuário esquecer seu bloqueio, não há como ganhar acesso ao aplicativo e recuperar o conteúdo :::
+Se o usuário esquecer seu bloqueio, não há como ganhar acesso ao aplicativo e recuperar o conteúdo
 </Danger>
 
 <Tip title="video tutorial 🎥">
@@ -192,7 +192,7 @@ Learn more about Locks and Encryption in our [video tutorial](/video-tutorials#t
 Technnical details about encryption can be found on the [Security and Privacy](/security-and-privacy) section.
 </Info>
 
-## Gerenciamento de arquivos: {/* #file-management */}
+## Gerenciamento de arquivos {/* #file-management */}
 
 O Tella permite aos usuários gerenciar arquivos e pastas de maneira similar à que eles fariam em um computador. Todos os arquivos são **criptografados e somente acessíveis dentro do Tella**. 📂📝
 
@@ -207,7 +207,7 @@ No Tella, usuários podem:
 * Importar arquivos de seus dispositivos. Os arquivos são automaticamente criptografados quando importados para o Tella.
 
 <Danger>
-:::danger Importar os arquivos do sistema de arquivo do dispositivo para o Tella cria uma cópia dos arquivos dentro do Tella. O Tella perguntará se você deseja manter ou excluir o arquivo original do seu telefone quando realizar a importação. Se você escolher manter o arquivo original, ele estará presente no dispositivo, fora do Tella e sem criptografia. 🔒 :::
+Importar os arquivos do sistema de arquivo do dispositivo para o Tella cria uma cópia dos arquivos dentro do Tella. O Tella perguntará se você deseja manter ou excluir o arquivo original do seu telefone quando realizar a importação. Se você escolher manter o arquivo original, ele estará presente no dispositivo, fora do Tella e sem criptografia. 🔒
 </Danger>
 
 ## Feedback {/* #feedback */}
@@ -228,11 +228,11 @@ No banco de dados do servidor de feedback, nós somente armazenamos uma cópia d
 
 
 <Info>
-:::info A única informação que receberemos é o conteúdo que os usuários adicionam especificamente no formulário de feedback. Se usuários estiverem solicitando suporte ou desejarem que façamos acompanhamento, eles deverão fornecer uma maneira segura para entrarmos em contato. :::
+A única informação que receberemos é o conteúdo que os usuários adicionam especificamente no formulário de feedback. Se usuários estiverem solicitando suporte ou desejarem que façamos acompanhamento, eles deverão fornecer uma maneira segura para entrarmos em contato.
 </Info>
 
 
-## [Importação de arquivos do dispositivo]{1} {/* #import-files-from-device */}
+## Importação de arquivos do dispositivo {/* #import-files-from-device */}
 
 O usuário pode importar arquivos para dentro do Tella para mantê-los seguros pela funcionalidade importar. Eles podem importar arquivos indo no botão **Adicionar ( + )** seja em Todos os arquivos, Imagens, Vídeo, Áudio ou Documentos, a depender do tipo de arquivo que desejem importar e então para **Importar de dispositivo** 📥 Uma caixa de diálogo aparecerá perguntando ao usuário se deseja manter ou excluir o arquivo original da memória de seu telefone. Os arquivos importados serão mantidos seguros no Tella.
 
@@ -241,7 +241,7 @@ O usuário pode importar arquivos para dentro do Tella para mantê-los seguros p
 Learn more about [Collecting Evidence](video-tutorials#collecting-evidence) and [Sharing data](/video-tutorials#sharing-data-with-other-apps) in our video tutorials.
 </Tip>
 
-## Preserve metadata  when importing {/* #preserve-metadata-when-importing */}
+## Preservação de metadados ao importar {/* #preserve-metadata-when-importing */}
 
 Em **Configurações** > **Segurança**, os usuários tem a opção de preservar ou excluir os metadados do arquivo ao importar Fotos e Vídeos para o Tella. Metadados EXIF de arquivos podem incluir dados sobre quando o arquivo foi criado, configurações da câmera ou localização do dispositivo.
 
@@ -250,7 +250,7 @@ On iOS, this setting also applies to photos and videos taken with the Tella came
 ## Privacy preserving analytics (opt-in) {/* #privacy-preserving-analytics */}
 Android users can opt-in to share analytics to improve Tella. All information is anonymous, agregated and can never be linked to individual usres. For technical information about what system do we use and what metrics to we collect, visit the [Analytics section of the Security and Privacy page](/security-and-privacy#analytics).
 
-## [Abertura de arquivos no Tella]{1} {/* #open-files-in-tella */}
+## Abertura de arquivos no Tella {/* #open-files-in-tella */}
 Any type of file can be imported into Tella and stored encrypted. The following file types can also be opened inside Tella: 📱📄
 
 | Type      | Android                                  | iOS                                                              |
@@ -278,7 +278,7 @@ No Tella para Android, é possível camuflar o Tella de duas maneiras:
 Neste momento, devido a restrições na App Store da Apple, o Tella para iOS não dá suporte às configurações de camuflagem disponíveis no Tella para Android.
 
 <Danger>
-:::danger O nome "Tella" e seu ícone permanecerão visíveis nas configurações do Android. Isso significa que a camuflagem não protegerá contra um indivíduo _ativamente_ procurando pelo Tella no telefone ou conduzindo uma análise em profundidade do dispositivo. 🔒👀 :::
+O nome "Tella" e seu ícone permanecerão visíveis nas configurações do Android. Isso significa que a camuflagem não protegerá contra um indivíduo _ativamente_ procurando pelo Tella no telefone ou conduzindo uma análise em profundidade do dispositivo. 🔒👀
 </Danger>
 
 <Info>
@@ -290,7 +290,7 @@ Learn more about [Camouflaging Tella](/video-tutorials#camouflaging-tella) in ou
 </Tip>
 
 
-## [Personalização da tela inicial]{1} {/* #homescreen-customization */}
+## Personalização da tela inicial {/* #homescreen-customization */}
 
 Por padrão, a tela inicial do Tella organiza os arquivos por tipo: 📷 imagens, 🎥 vídeos, 🎧 áudio, 📄 documentos, e outros arquivos. Além disso, ela contém uma seção Todos os arquivos na qual todos os arquivos podem ser acessados. Para mais informações, veja a seção Gerenciamento de Arquivos.
 
@@ -303,7 +303,7 @@ Por conveniência e facilidade de acesso, também é possível personalizar a te
 Essa configuração pode ser encontrada em **Configurações** > **Geral**.
 
 
-## Excluir Rápido {/* #quick-delete */}
+## Exclusão rápida {/* #quick-delete */}
 
 Um botão de Exclusão rápida permite aos usuários, em apenas alguns segundos, excluir dados sensíveis dentro do Tella. A Exclusão rápida pode ser configurada em **Configurações** > **Segurança** > **Exclusão rápida**, onde o usuário pode escolher habilitar um botão deslizante na tela inicial para excluir rapidamente informações do Tella em situações de emergência. Se habilitado, o usuário pode escolher exatamente o que será deletado quando a funcionalidade for usada. As opções disponíveis são:
 
@@ -312,20 +312,20 @@ Um botão de Exclusão rápida permite aos usuários, em apenas alguns segundos,
 * Excluir o Tella: exclui o aplicativo e todos os dados contidos nele. Essa ação aciona uma mensagem que pergunta se o usuário também deseja desinstalar o Tella ❌.
 
 <Info title="Delete Tella">
-:::info Excluir o Tella A opção Excluir o Tella pode não estar disponível em alguns telefones Android devido a limitações técnicas. Estamos trabalhando em uma solução para esse problema. Para o iOS não é possível excluir um aplicativo programaticamente. :::
+A opção Excluir o Tella pode não estar disponível em alguns telefones Android devido a limitações técnicas. Estamos trabalhando em uma solução para esse problema. Para o iOS não é possível excluir um aplicativo programaticamente.
 </Info>
 
 <Warning>
 Before triggering Quick Delete, consider [backing up you files](/features#backup-files) outside of Tella, to avoid loosing them.
 </Warning>
 
-## [Saída rápida]{1} {/* #quick-exit */}
+## Saída rápida {/* #quick-exit */}
 
 Ao clicar no botão saída na tela inicial do Tella no canto superior direito, usuários do Android podem fechar rapidamente o aplicativo em caso de emergência. Embora ter o tempo limite de bloqueio configurado para “imediatamente” signifique que o aplicativo já será bloqueado quando o usuário sair, o uso do botão Saída rápida adiciona uma camada extra de segurança e garantia que o aplicativo será completamente fechado e bloqueado 🔒
 
 No iOS, não é possível encerrar um aplicativo de dentro do aplicativo em si. Tocar no botão de saída rápida, em vez disso, bloqueia o aplicativo.
 
-## [Modo de verificação]{1} {/* #verification-mode */}
+## Modo de verificação {/* #verification-mode */}
 
 When activated, every time a user takes a photo or a video, or records audio, Tella automatically captures verification information (file metadata). This verification information can be used to corroborate evidence, cross-check with other facts known about the event or about the area where it was captured.
 
@@ -335,7 +335,7 @@ To turn it on, go to **Settings ⚙️ > General > Verification mode**. Tella wi
 Verification information can identify the user and their device (for example their location, IP addresses or device ID). Only share it if doing so will not put you or others at risk.
 </Warning>
 
-### Compartilhe informações de verificação {/* #viewing-verification-information */}
+### Viewing verification information {/* #viewing-verification-information */}
 
 To see the verification information of a file, open the file's options menu (⋮), either from a folder or while viewing the file, and select **Verification information**. While viewing the file, it can also be opened by tapping the verification information button (🛡️) in the top bar. This option is only available for files that have verification information.
 
@@ -351,17 +351,17 @@ Verification information is stored as a CSV file, with one column per field. It 
 
 **File** 📂
 
-| Field                     | What it means                                                                                       | Where it comes from                                                       |
-| ------------------------- | --------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
-| Nome do arquivo           | The name of the file.                                                                               | Tella                                                                     |
-| Size                      | The size of the file.                                                                               | Tella                                                                     |
-| Format                    | The format of the file (for example, JPEG or MP4).                                                  | Tella                                                                     |
-| Created                   | The date and time when the file was first created on the device.                                    | Tella                                                                     |
-| Last modified             | The date and time the file was last modified on the device.                                         | Tella                                                                     |
-| Resolution                | The exact number of pixels that make up the image or video, for example `1920 x 1080px`.            | Read by Tella from the file.                                              |
-| Folder                    | Where the file is located in the Tella directory, for example `All files &gt; Evidence &gt; March`. | Tella's folder structure.                                                 |
-| File hash                 | A unique number generated from the content of the file (a SHA-256 hash).                            | Calculated by Tella from the original, unencrypted file when it is saved. |
-| Verification info created | The date and time when the verification information was created on the device.                      | Tella                                                                     |
+| Field                     | What it means                                                                                 | Where it comes from                                                       |
+| ------------------------- | --------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| Nome do arquivo           | The name of the file.                                                                         | Tella.                                                                    |
+| Size                      | The size of the file.                                                                         | Tella.                                                                    |
+| Format                    | The format of the file (for example, JPEG or MP4).                                            | Tella.                                                                    |
+| Created                   | The date and time when the file was first created on the device.                              | Tella.                                                                    |
+| Last modified             | The date and time the file was last modified on the device.                                   | Tella.                                                                    |
+| Resolution                | The exact number of pixels that make up the image or video, for example `1920 x 1080px`.      | Read by Tella from the file.                                              |
+| Folder                    | Where the file is located in the Tella directory, for example `All files > Evidence > March`. | Tella's folder structure.                                                 |
+| File hash                 | A unique number generated from the content of the file (a SHA-256 hash).                      | Calculated by Tella from the original, unencrypted file when it is saved. |
+| Verification info created | The date and time when the verification information was created on the device.                | Tella.                                                                    |
 
 **Device** 📱
 
@@ -415,10 +415,10 @@ On the Verification information screen, fields without a value show **Not Availa
 </Info>
 
 <Info title="Contate-nos">
-:::info Contate-nos Se você precisa de ajuda para entender melhor o Modo de Verificação, sinta-se à vontade para entrar em contato conosco 😊 :::
+Se você precisa de ajuda para entender melhor o Modo de Verificação, sinta-se à vontade para [entrar em contato conosco](/contact-us) 😊
 </Info>
 
-## Connected to server {/* #connecting-to-servers */}
+## Conexão a servidores {/* #connecting-to-servers */}
 
 Usuários podem coletar dados diretamente no Tella, guardar os dados protegidos dentro do aplicativo e conectar a um servidor para enviar seguramente os dados para um servidor. Essa funcionalidade é frequentemente usada por organizações que centralizam os dados coletados por voluntários ou ativistas em seus locais de atuação. Essas pessoas coletam informações usando o Tella em seus telefones e então as enviam para suas organizações. Implantações anteriores do Tella nas quais usuários em seus locais de atuação coletavam dados e os enviavam para um servidor de uma organização variaram de 1 a 2.000 usuários. 📲 📡
 
@@ -427,13 +427,13 @@ Atualmente, os servidores que podem ser conectados ao Tella são:
 * [Open Data Kit (ODK)](/odk)
 * [Uwazi](/uwazi)
 * [Tella Web](/tella-web)
-* Google Drive
+* [Google Drive](/g-drive)
 * [Nextcloud](/nextcloud)
 * [Dropbox](/dropbox)
 
 You can [read more about servers and how organizations have been using this feature here](/for-organizations).
 
-<Tip title="Tutoriais em Vídeo">
+<Tip title="Video tutorial 🎥">
 Learn more about [Connecting to Servers](/video-tutorials#server-connections) in our video tutorials.
 </Tip>
 
@@ -457,11 +457,11 @@ If any of the selected files has [verification information](#verification-mode),
 Tella will share the files unencrypted and the history of exchanged files might be visible on the app you used. We recommend using disappearing messages or deleting the messages after the other person receives them when using messaging apps (for example WhatsApp or Signal).
 </Danger>
 
-## [Câmera (fotos e vídeos)]{1} {/* #camera-photos-and-videos */}
+## Câmera (fotos e vídeos) {/* #camera-photos-and-videos */}
 
 O Tella oferece uma câmera embutida pela qual você pode capturar fotos e vídeos. Todas as mídias coletadas dentro do Tella não estarão disponíveis fora dele, pois todos os arquivos são criptografados assim que são capturados. Arquivos apenas são acessíveis dentro do Tella pelo uso do bloqueio para abrir o aplicativo. Fotos e vídeos não aparecerão na galeria do telefone. No Tella, fotos e vídeos receberão um nome padrão, mas os usuários podem renomeá-los usando o botão Renomear. Os arquivos também podem ser organizados em pastas. 📷
 
-The camera offers the possibility to change the [resolution of videos](/features#select-video-resolution) before recording in order to save space: the lower the resolution, the less space the video takes, but also the lower the quality of the video. 🎥 💾
+A câmera oferece a possibilidade de modificar a [resolução dos vídeos](/features#select-video-resolution) antes da gravação, de modo a economizar espaço: quanto mais baixa for a resolução, menos espaço o vídeo ocupa, mas também menor é a qualidade do vídeo. 🎥 💾
 
 The camera also offers the following options:
 - **Flash**: choose between on, off, or auto.
@@ -470,7 +470,7 @@ The camera also offers the following options:
 - **Zoom**: pinch to zoom in or out before taking a photo or recording a video. You can also use the zoom presets (.5x, 1x and 2x, depending on the device's lenses) or the zoom dial, with at least 5x zoom on supported devices. The zoom level is kept when switching between photo and video.
 - **Switch camera**: switch between the front and back cameras.
 
-## [Seleção da resolução de vídeo]{1} {/* #select-video-resolution */}
+## Seleção da resolução de vídeo {/* #select-video-resolution */}
 Você pode facilmente escolher a resolução de vídeo desejada no Tella ao acessar a tela de gravação de vídeo e tocar no botão Configurações. As opções disponíveis incluem:
 - Resolução mais alta possível
 - Resolução alta (1080p)
@@ -482,14 +482,14 @@ A resolução do vídeo se refere ao número de pixels em cada quadro do vídeo.
 É importante notar que a seleção da resolução do vídeo é atualmente suportado apenas em dispositivos Android.
 
 
-## [Gravação de Áudio]{1} {/* #audio-recorder */}
+## Gravação de Áudio {/* #audio-recorder */}
 
 O Tella possui um gravador de áudio embutido. Todos os áudios gravados dentro do Tella não estarão disponíveis fora dele, pois todos os arquivos são criptografados assim que são capturados. Arquivos de áudio apenas são acessíveis dentro do Tella pelo uso do bloqueio para abrir o aplicativo. Gravações não aparecerão no aplicativo de Gravação de Voz do dispositivo ou no sistema de arquivos. No Tella, arquivos de áudio receberão um nome padrão, mas os usuários podem renomeá-los usando o botão Renomear. As gravações de áudio também podem ser organizadas em pastas. 🎤 🎧
 
 O gravador de áudio permite aos usuários pausar a gravação e reiniciá-la conforme necessário, guardando toda a informação no mesmo arquivo. Usuários vêem quanto espaço há disponível no dispositivo ao gravar, para garantir que faltará espaço durante a gravação. 📈 💾
 
 
-## [Coleta de dados offline]{1} {/* #offline-data-collection */}
+## Coleta de dados offline {/* #offline-data-collection */}
 
 Uma vez que o Tella é instalado e configurado no telefone, ele não precisa de uma conexão com a internet para coletar dados. 📲 Uma conexão com a internet é necessária somente para compartilhar arquivos por meio de outros aplicativos ou de Conexões. 🌐 Se os usuários possuem um servidor conectado, assim que os formulários ou templates são baixados para o telefone, todos os dados coletados serão armazenados na aba caixa de saída e eles podem carregá-los no servidor no momento em que conectarem à internet. 📩
 
