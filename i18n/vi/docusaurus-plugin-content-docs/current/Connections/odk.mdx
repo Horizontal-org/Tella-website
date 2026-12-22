@@ -7,13 +7,13 @@ slug: /odk
 
 import {Tip, Danger, Info} from '@site/src/components/Admonitions';
 
-# Bộ Công cụ Dữ liệu mở (ODK)
+# Open Data Kit (ODK)
 
 [Bộ Công cụ Dữ liệu mở (ODK)](https://getodk.org/) là một tiêu chuẩn mở được sử dụng để tạo các biểu mẫu tùy chỉnh và thu thập dữ liệu.
 
 Máy chủ của Bộ Công cụ Dữ liệu mở cho phép các tổ chức tổng hợp dữ liệu được thu thập bởi các thành viên hoặc đối tác của họ vào một kho lưu trữ trung tâm. Người dùng Tella kết nối với phiên bản ODK của tổ chức mình, điền vào biểu mẫu bao nhiêu lần tùy ý (ngay cả khi họ không có kết nối Internet) và tải dữ liệu lên. Các tổ chức có thể tải dữ liệu từ máy chủ xuống hoặc phân tích dữ liệu trực tiếp trên máy chủ, tùy thuộc vào việc thiết lập máy chủ mà họ đã chọn.
 
-Tương tự như bất kỳ kết nối máy chủ nào khác (như [Tella Web](/tella-web) hoặc [Uwazi](/g-drive)), việc kết nối với máy chủ ODK sẽ tăng cường tính bảo mật của dữ liệu được thu thập trên Tella bằng cách:
+Similarly to any other server connection (like [Tella Web](/tella-web), [Google Drive](/g-drive), [Dropbox](/dropbox), [Nextcloud](/nextcloud) or [Uwazi](/uwazi)), connecting to the ODK server enhances the security of data collected on Tella by:
 
 1. Cho phép người dùng thu thập dữ liệu trực tiếp trong kho lưu trữ được mã hóa của Tella.
 2. Đảm bảo rằng dữ liệu được gửi trực tiếp từ Tella đến máy chủ ODK mà không cần dựa vào công cụ hoặc ứng dụng của bên thứ ba.
@@ -48,7 +48,7 @@ ODK và KoboToolbox được sử dụng rộng rãi, có tài liệu hướng d
 If you need help figuring out if ODK is best for your use-case, [read our guide](/for-organizations) or [contact us](/contact-us)!
 </Tip>
 
-## Mô hình dữ liệu của bạn {/* #model-your-data */}
+## Mô hình hóa dữ liệu của bạn {/* #model-your-data */}
 
 KoboToolbox cung cấp hướng dẫn chi tiết về cách tạo dự án và thêm câu hỏi vào biểu mẫu của bạn cũng như cách triển khai chúng để người dùng tại thực địa có thể sử dụng [tại đây](https://support.kobotoolbox.org/overview_of_creating_a_project.html).
 
@@ -57,13 +57,13 @@ KoboToolbox cung cấp hướng dẫn chi tiết về cách tạo dự án và t
 Trong tài liệu này, chúng tôi tập trung vào cách thu thập dữ liệu bằng Tella. Có những ứng dụng di động thay thế có thể sử dụng để thu thập dữ liệu trên ODK, bao gồm cả ứng dụng ODK Collect Android. Bạn có thể so sánh các lựa chọn thay thế này [tại đây](/faq#how-is-tella-different-from-other-documentation-apps).
 
 <Info>
-The ODK connection is not available for Tella iOS.
+Kết nối ODK không có sẵn cho Tella iOS.
 </Info>
 
 ### Kết nối với Máy chủ ODK {/* #connect-to-an-odk-server */}
 Sau khi tạo và triển khai Biểu mẫu bằng bất kỳ máy chủ nào tương thích với ODK, trong Tella, hãy vào **Cài đặt** > **Kết nối** > **+** > **Bộ Công cụ Dữ liệu mở (ODK)**. Điền vào các thông tin sau:
 - **Tên máy chủ**: Một cái tên mô tả cho máy chủ của bạn trong Tella. Tên mà bạn lựa chọn chỉ hiển thị trong ứng dụng và không ảnh hưởng đến kết nối ODK.
-- **URL máy chủ**: URL máy chủ của bạn. Ví dụ, `kc.kobotoolbox.org` nếu bạn đang sử dụng máy chủ công cộng KoboToolbox.
+- **Server URL**: Your server URL. For example, `kc.kobotoolbox.org` if you are using the KoboToolbox public server. If your server requires user authentication, tap the **Advanced** button and enter your **Username** and **Password**. Your server's administrator should provide all this information to you.
 
 ### Điền biểu mẫu {/* #fill-forms */}
 

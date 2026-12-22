@@ -1,7 +1,7 @@
 ---
 id: tella-web
-title: Tella Web 
-description: A funcionalidade Relatórios empodera usuários a carregar fotos, vídeos, PDFs e gravações de áudio para o servidor Tella Web de sua organização de forma conveniente
+title: Tella Web
+description: The Reports feature empowers users to conveniently send reports, with a title, a description and attached photos, videos, audio recordings or documents, to their organization's Tella Web server
 slug: /tella-web
 ---
 
@@ -9,9 +9,9 @@ import {Tip, Warning, Danger, Info} from '@site/src/components/Admonitions';
 
 # Conexão com o Tella Web
 
-O Tella Web é uma ferramenta de código aberto que permite a indivíduos e organizações centralizar e gerenciar relatórios enviados por usuários do Tella, incluídos fotos, vídeos e arquivos de áudio.
+Tella Web is an open-source tool that enables individuals and organizations to centralize and manage reports sent by Tella users. Each report has a title and a description, and can include attached photos, videos, audio recordings and documents such as PDFs.
 
-O Tella Web desenvolvido internamente pela nossa equipe na Horizontal, a mesma responsável por desenvolver os aplicativos para dispositivos móveis do Tella. É uma solução amigável ao usuário para realizar backup de arquivos de mídia para um servidor remoto de uma maneira segura e privativa. Using a Tella Web server also allows users to pull data (guides, instructions, important messages etc) from the server directly to their Tella
+Tella Web is developed internally by our team at Horizontal, the same team responsible for developing Tella's mobile apps. It is a user-friendly solution for backing up media files to a remote server in a safe and private manner. Using a Tella Web server also allows users to pull [resources](#pull-resources-from-your-space) (guides, instructions, important messages, etc.) from the server directly into their Tella app.
 
 Podemos fornecer suporte para a instalação, a configuração e a manutenção da instância Tella Web caso você não conte com alguém na sua organização que possa fazê-lo.
 
@@ -21,13 +21,13 @@ Similarly to all other connections([Uwazi](/uwazi), [Google Drive](/g-drive), [N
 3. Permitir aos usuários realizar backup de seus dados em um servidor remoto, para diminuir o risco de os dados serem descobertos em seus dispositivos móveis.
 4. Assegurar que as organizações possam preservar informações importantes, mesmo no caso de apreensão ou destruição de dispositivo, e possam organizá-las para uso em processos de pesquisa, advocacia pública ou processos de responsabilização.
 
-O Tella Web é uma ótima opção para coletar "relatórios" de usuários. Os Relatórios podem incluir fotos, vídeos, gravações de áudio, documentos em PDF e texto. Organizations can also upload PDFs to each Tella Web project and users can access these resources directly from their Tella vault.
+Tella Web is a great option to collect "reports" from users. Reports include a title and a description, and can include attached photos, videos, audio recordings and documents such as PDFs. Organizations can also upload PDFs to each Tella Web project and users can access these resources directly from their Tella vault.
 
 A configuração do Tella Web envolve três etapas, os quais são minuciosamente discutidos nesta seção:
 
 * **Instalar o Tella Web**: esta etapa envolve instalar o servidor Tella Web e configurar o nome do domínio para assegurar seu funcionamento adequado.
 * **Configurar seu(s) projeto(s) no seu servidor**: Nesta etapa, administradores decidem como se organizar para coletar dados, criar "projetos" e definir papéis e permissões para seus usuários.
-* **Preparar as pessoas nos locais de atuação para começar a submeter relatórios.**: Usuários instalam o Tella no seu dispositivo Android ou iPhone. Eles, então, conectam-se ao projeto do Tella Web e iniciam a coleta de informações.
+* **Get people on the ground ready to start submitting reports**: Users install Tella on their device (Tella Android, Tella iOS or [Tella FOSS](/faq#is-tella-available-on-f-droid)). They then connect to the Tella Web project and start collecting information.
 
 <Danger>
 Even though data is encrypted (SSL) when transferred to Tella Web, anyone with access to your Tella Web account or to the server can view the files.
@@ -49,7 +49,7 @@ If you need help figuring out if Tella Web is best for your use-case, [read our 
 
 Esta etapa consiste em instalar e configurar o Tella Web no servidor que a sua organização irá utilizar. Ela precisa ser completada pela pessoa que será responsável pela administração do sistema (um desenvolvedor ou um administrador de sistemas). Instruções técnicas podem ser encontradas em [nosso Github](https://github.com/Horizontal-org/tellaweb).
 
-You can check Tella Web release notes [here](https://github.com/Horizontal-org/tellaweb/releases).
+You can check what's new in each version of Tella Web in our [release notes](/releases). Server administrators can find the technical release notes and update instructions on [GitHub](https://github.com/Horizontal-org/tellaweb/releases).
 
 
 <Info>
@@ -78,9 +78,9 @@ Take a look at [this video tutorial](/video-tutorials#connections-full-video) fo
 Admins of the Tella Web space can enable or disable system-wide settings depending on their own risk assessment and privacy consideration:
 - [Opt-in to share analytics with Tella team](/security-and-privacy#analytics).
 - Login suspeito detectado:
-    - If enabled Tella Web will record location for each login IP and approximate location based on IP. If the user is connecting from an unusual location Tella Web will block the login attempt to prevent any unauthorized sing-in and send an email to the user to confirm if was a legitimate login attempt.
+    - If enabled Tella Web will record location for each login IP and approximate location based on IP. If the user is connecting from an unusual location Tella Web will block the login attempt to prevent any unauthorized sign-in and send an email to the user to confirm if was a legitimate login attempt.
     - We use a [third party service](https://ipinfo.io/) to calculate the country of the IP.
-    - Tella Web requires an SMTP server to be properly configured and working for this feature to work.
+    - Tella Web requires an SMTP server to be properly configured and working for this feature to work. The connection to the SMTP server must be encrypted.
     - If disabled Tella Web won't store the IP, won't calculate location nor ping any third party service.
 - Comentário:
     - When enabled, Tella Web shows a feedback box that allow users to send an anonymous note to the Tella team on any feedback request or bug reports that they might find. It doesn't contain any information about the user or the Tella Web instance.
@@ -89,9 +89,9 @@ Admins of the Tella Web space can enable or disable system-wide settings dependi
 
 #### Backup your space {/* #backup-your-space */}
 
-Admins of the Tella Web instance can export all data out of Tella Web by generating a backup. Backups can be used to port the data to another location, including a computer, a USB flash drive, an external disk or a remote server. The action to generate the backup runs in the background and, if triggered, an email notification will be sent to the person who generated the backup when it is ready to download. However, all backups are accessible in the Admin Center to all users with admin access.
+Admins of the Tella Web instance can export all data out of Tella Web by generating a backup. Backups can be used to port the data to another location, including a computer, a USB flash drive, an external disk or a remote server. The action to generate the backup runs in the background and, if triggered, an email notification will be sent to the person who generated the backup when it is ready to download. However, all backups are accessible in the Admin Center to all users with admin access. Before generating a backup, the Admin Center shows how much storage space is available on the server.
 
-The backup is a full export everything in the space: including all Projects, Reports, Users and Resources, plus all metadata. The export is a zip file including a collection of CSVs and folders with with the uploaded media. For now, there is no way to import the backup back into a Tella Web instance from the Admin Center, but each backup includes a .sql file that advanced users can use to import the data to the database directly.
+The backup is a full export of everything in the space: including all Projects, Reports, Users and Resources, plus all metadata. The export is a zip file including a collection of CSVs and folders with the uploaded media. For now, there is no way to import the backup back into a Tella Web instance from the Admin Center, but each backup includes a .sql file that advanced users can use to import the data to the database directly.
 
 <Warning>
 The information included in the backup is highly sensitive, it not only contains all the data (unencrypted) but also information about the Tella Web users. Please proceed with caution when generating the backup.
@@ -151,13 +151,13 @@ Uma vez confirmada, o projeto e todos os relatórios associados a ele serão exc
 A URL do projeto é automaticamente gerada quando ele é criado. Para editar a URL, dirija-se à seção "Geral" na tela de "Configurações do projeto" e modifique-a adequadamente. Esta URL é a que reportadores usarão para conectar ao projeto por meio de seus aplicativos.
 
 <Info>
-The URL that you'll need to send to the users should look like this `https://your-domain.com/p/your-project-name`
+A URL de você enviará aos usuários deve parecer com esta: `https://seu-dominio.com/p/nome-do-seu-projeto`
 </Info>
 
 
 ### Gerenciando usuários {/* #managing-users */}
 
-### Entendendo os papéis dos usuários {/* #understanding-user-roles */}
+#### Entendendo os papéis dos usuários {/* #understanding-user-roles */}
 Usuários são uma parte importante do uso do Tella Web. Há diferentes papéis disponíveis para os usuários:
 - Reportador: este é um usuário que pode conectar-se ao projeto Tella Web por um aplicativo móvel do Tella e carregar relatórios. Um reportador precisa estar alocado em um projeto para ser capaz de de carregar relatórios.
 - Observador: este é um usuário que, além de carregar relatórios a partir do Tella, pode também fazer login no Tella Web para visualizar (mas não editar ou excluir) relatórios. Um observador precisa ser alocado em um projeto específico para obter acesso.
@@ -202,16 +202,26 @@ No campo de senha, um medidor de segurança da senha ajuda administradores a cri
 Na seção "Gerenciar acesso" da tela "Configurações do projeto", administradores podem alocar os usuários existentes no projeto. Clique no campo "Adicionar usuários". Um menu suspenso exibirá todos os usuários do servidor. Role a lista ou digite para procurar por um usuário pelo nome de usuário. Após selecionar os usuários para adicionar ao projeto, clique no botão "Adicionar" para salvar as mudanças e conceder acesso ao projeto.
 
 <Info>
-The full list of users who can submit reports to the project includes the users listed on this section plus all the server administrators.
+A lista completa de usuários que podem submeter relatórios para o projeto inclui os usuários listados nesta seção e todos os administradores
 </Info>
+
+#### Account security {/* #account-security */}
+
+Tella Web includes several protections for user accounts:
+- Two-factor authentication (2FA): each user can enable 2FA for their own account in the **Settings** screen. With 2FA enabled, logging in to Tella Web requires the password and a 6-digit code from an authentication app.
+    - To enable 2FA, enter your password, scan the QR code with your authentication app (or enter the code manually in the app), and enter the 6-digit code that the app shows.
+    - Backup codes let you log in if you lose access to your authentication app. To see them, go to **Settings**, edit two-factor authentication and select "Show codes". You need to enter your password to see the codes. Keep them somewhere safe but accessible.
+    - To disable 2FA, go to **Settings**, edit two-factor authentication and select "Disable". You need to enter your password and a code from your authentication app or a backup code.
+- Login attempts limit: to protect accounts against password guessing, Tella Web allows up to 10 login attempts per minute, and up to 10 two-factor codes per minute for each account.
+- [Suspicious login detection](/tella-web#configure-spaces-settings): if enabled, Tella Web blocks logins from unusual locations and asks the user to confirm them by email.
 
 ### Managing resources {/* #managing-resources */}
 
-O Tella Web permite que as organizações disseminem com segurança recursos e materiais para seus usuários diretamente no contêiner criptografado do Tella. Os recursos podem ser usados para enviar instruções para coleta de dados, mensagens ou guias sobre como coletar dados.
+Tella Web allows organizations to securely disseminate resources and materials to their users directly within Tella’s encrypted container. Resources can be used to submit instructions for data collection, messages or guides on how to collect data.
 
 #### Creating resources to the space {/* #creating-resources-to-the-space */}
 
-Admins can create resources to the space by navigating to the **Resources** left hand sidebar. For the moment resources can be created by uploading PDFs. We recommend keeping those smaller than 20MB to make sure users can download those even if internet is slow.
+Admins can create resources to the space by navigating to the **Resources** left hand sidebar. For the moment resources can be created by uploading PDF files of up to 20 MB. Files must be valid PDFs. Keeping resources small helps users download them even if their internet connection is slow.
 
 Resources are shared within the space. Keep in mind that resources are only available to users after adding those to specific projects.
 
@@ -222,7 +232,7 @@ On the same screen, space admins can manage resources. The following options are
 - Delete a resource from the space.
 
 <Info>
-If your organization need other type of Resources or if you experience problems with the format or size limits please [contact us](/contact-us).
+If your organization needs other types of Resources or if you experience problems with the format or size limits please [contact us](/contact-us).
 </Info>
 
 #### Adding resources to projects {/* #adding-resources-to-projects */}
@@ -233,7 +243,7 @@ Admins and editors can add resources available on the space to projects they hav
 
 Para adicionar recursos a projetos, toque em **Adicionar recursos** botão e procure recursos disponíveis pelo nome. Um ou muitos recursos podem ser adicionados para o projeto ao mesmo tempo.
 
-All users that connects to this project from their Tella apps will see a Resources card available and they can download this Resource to their encrypted container.
+All users that connect to this project from their Tella apps will see a Resources card available and they can download this Resource to their encrypted container.
 
 Tella Web não mantém rastreio de informações sobre recursos de transferências.
 
@@ -242,13 +252,7 @@ Tella Web não mantém rastreio de informações sobre recursos de transferênci
 
 ## Prepare as pessoas nos locais de atuação para começar a submeter relatórios {/* #get-people-on-the-ground-ready-to-start-submitting-reports */}
 
-
-As etapas destacadas abaixo se aplicam tanto às versões do aplicativo Tella para Android quanto para iOS. A funcionalidade de reportar está disponível:
-
-* no Tella para Android v2.1.0 (152) e posteriores
-* no Tella para iOS v1.1.0 (43) e posteriores
-
-Relatórios ainda não estão disponíveis no [Tella-FOSS](/faq#is-tella-available-on-f-droid).
+The steps outlined below apply to Tella Android, Tella FOSS and Tella iOS.
 
 <Info>
 You can watch [this video](/video-tutorials#tella-web) on how to configure and use Reports in Tella.
@@ -259,12 +263,12 @@ You can watch [this video](/video-tutorials#tella-web) on how to configure and u
 
 Para conectar-se a um servidor Tella Web:
 
-* Navegue para: ** Configurações ⚙️** > **Conexões** > **+**
+* Navegue para: **Configurações ⚙️** > **Conexões** > **+**
 * Selecione "Tella Web" da lista de tipos de servidores disponíveis.
 * Insira as informações de login (geradas e fornecidas pelos administradores)
     * A URL do projeto Tella Web. A URL deve parecer com esta: `https://seu-dominio.com/p/nome-do-seu-projeto`
+    * Choose if you'd like to show or hide the server url from Settings. This option cannot be modified once set.
     * Seu Usuário e Senha
-    * Your Username and Password
 * Habilite ou desabilite funcionalidades avançadas com base em suas necessidades: [auto-reportar](#auto-report), [auto-excluir](#auto-delete) and [submissão em plano de fundo](#background-submission).
 
 #### Manage Tella Web Projects {/* #manage-tella-web-projects */}
@@ -301,7 +305,7 @@ Once you disconnect from a Tella Web project all associated resources will be re
 
 #### Rascunhos de Relatórios {/* #draft-reports */}
 
-A Draft report is a report that was created and saved but not yet submitted. Drafts reports are useful to save work in progress that can be editted later on. It allows users to create reports offline or over a long period of time before finalizing and sending them. This is especially useful in low-connectivity areas or when a user needs to gather information in multiple stages.
+A Draft report is a report that was created and saved but not yet submitted. Draft reports are useful to save work in progress that can be edited later on. It allows users to create reports offline or over a long period of time before finalizing and sending them. This is especially useful in low-connectivity areas or when a user needs to gather information in multiple stages.
 
 Reports in the Draft tab can be edited.
 
@@ -320,17 +324,17 @@ Reports in the Draft tab can be edited.
 * Sair de um relatório não afeta o status do carregamento. Se o relatório está ativamente sendo carregado, o processo continua.
 
 <Info>
-After a report has been uploaded to Tella Web, it is not possible to delete it on Tella Web from the Tella mobile app. Deleting a submitted report will only delete the local version of it, not the report on the server.
+Após um relatório ser carregado no Tella Web, não é possível excluí-lo no Tella Web por meio do aplicativo Tella em dispositivos móveis. Excluir um relatório submetido somente irá excluir a versão local dele, não o relatório no servidor.
 </Info>
 
 <Info>
-Deleting a report in the middle of submission will cancel the upload of the files that haven’t been uploaded yet, but submitted files and partially submitted files that are already on Tella Web won’t be deleted.
+Excluir um relatório durante a submissão cancelará o carregamento dos arquivos que ainda não foram carregados, mas os arquivos submetidos e os parcialmente submetidos que já estão no Tella Web não serão excluídos.
 </Info>
 
 
 #### Caixa de Saída {/* #outbox */}
 
-A Caixa de Saída contém relatórios salvos para submissão. Reports in the Outbox are ready to be submitted once the device reconnects to the internet or when the user chooses to manually send them.
+The Outbox tab contains reports that are finalized and have been saved for later submission. Depending on your [advanced features](#advanced-features) settings, reports in the Outbox are submitted automatically once the device reconnects to the internet, or when the user chooses to manually send them.
 
 Reports in the Outbox tab cannot be edited.
 
@@ -353,7 +357,7 @@ If you need to share files with others without an internet connection, check out
 - Na aba Submetidos, você pode visualizar e revisar os relatórios submetidos.
 
 <Info>
-If the internet connection is interrupted, reports will go to the outbox tab and you will need to manually resume the submission.
+If the internet connection is interrupted, reports will go to the Outbox tab. Depending on your [advanced features](#advanced-features) settings, Tella will either resume the submission automatically once the connection is restored, or you will need to resume it manually from the Outbox.
 </Info>
 
 
@@ -366,7 +370,7 @@ Se o auto-reportar estiver habilitado, o Tella criará e submeterá relatórios 
 A funcionalidade Auto-reportar pode ser habilitada pela tela Editar conexões.
 
 <Info>
-auto-report can only be enabled for one project at a time
+Auto-report can only be enabled for one project at a time.
 </Info>
 
 #### Auto-excluir {/* #auto-delete */}

@@ -87,7 +87,7 @@ Configuración ⚙️ > Seguridad > Tiempo para Bloqueo.
 Las opciones disponibles son 1 minuto, 5 minutos, 30 minutos y 1 hora. ⏱️
 
 <Info>
-Por favor usa esta función cuidadosamente ya que si Tella está desbloqueada los datos estarían desprotegidos y cualquiera que entre a Tella podría ver toda la información allí. 
+Por favor usa esta función cuidadosamente ya que si Tella está desbloqueada los datos estarían desprotegidos y cualquiera que entre a Tella podría ver toda la información allí.
 </Info>
 
 <Info>
@@ -143,7 +143,7 @@ Estamos en proceso de añadir la habilidad de editar archivos multimedia directa
 | Imagen              | Recortar    | ✔️                | ✔️            | ✔️             |
 | Imagen              | Rotar       | ✔️                | ✔️            | ✔️             |
 | Imagen              | Voltear     | ✔️                | Aún no        | ✔️             |
-| Imagen              | Auto-zoom   | ✔️                | Aún no        | ✔️             |
+| Imagen              | Auto-zoom   | ✔️                | ✔️            | ✔️             |
 | Video               | Recortar    | Aún no            | ✔️            | Aún no         |
 | Video               | Rotar       | Aún no            | ✔️            | Aún no         |
 | Audio               | Recortar    | Aún no            | ✔️            | Aún no         |
@@ -203,6 +203,7 @@ En Tella, la(o)s usuaria(o)s pueden:
     - Crear carpetas y subcarpetas.
     - Mover archivos a carpetas y de una carpeta a otra.
 * Exportar archivos a sus dispositivos. Una vez guardados en su dispositivo fuera de Tella, los archivos ya no están cifrados y pueden ser accedidos por cualquiera que busque en el dispositivo.
+* Save the [verification information](#saving-and-sharing-verification-information) of a file as a CSV file, stored in the same folder as the original file.
 * Importar archivos desde sus dispositivos. Los archivos se cifran automáticamente cuando son importados a Tella.
 
 <Danger>
@@ -244,11 +245,28 @@ Learn more about [Collecting Evidence](video-tutorials#collecting-evidence) and 
 
 En **Configuración** > **Seguridad** la(o)s usuaria(o)s tienen la opción de Conservar o eliminar los metadatos de los archivos al importar Fotos y Videos a Tella. Los metadatos EXIF de los archivos pueden incluir datos sobre cuándo el archivo fue creado, configuración de la cámara o ubicación del dispositivo.
 
+On iOS, this setting also applies to photos and videos taken with the Tella camera: their location is only saved if Preserve metadata is turned on.
+
 ## Analíticas preservando la privacidad (opt-in) {/* #privacy-preserving-analytics */}
 Los usuarios de Android pueden optar por compartir analíticas para mejorar Tella. Toda la información es anónima, agregada y nunca puede ser vinculada a usuaria(o)s individuales. Para información técnica sobre que sistemas utilizamos y qué métricas recopilamos, visita la [sección de Analíticas de la página de Seguridad y Privacidad](/security-and-privacy#analytics).
 
 ## Abrir archivos en Tella {/* #open-files-in-tella */}
-Imágenes, videos, PDF y audios pueden ser visualizados dentro de Tella. 📱📄
+Any type of file can be imported into Tella and stored encrypted. The following file types can also be opened inside Tella: 📱📄
+
+| Type      | Android                                  | iOS                                                              |
+| --------- | ---------------------------------------- | ---------------------------------------------------------------- |
+| Images    | JPG, PNG, GIF, BMP, WEBP                 | JPG, PNG, GIF, HEIC                                              |
+| Videos    | MP4, MOV, M4V, 3GP, MKV, WEBM, AVI, MPEG | MP4, MOV                                                         |
+| Audio     | MP3, M4A, AAC, WAV, AMR, FLAC, OGG       | MP3, M4A, WAV                                                    |
+| Documents | PDF                                      | PDF, Word, Excel, PowerPoint, Pages, Numbers, Keynote, text, CSV |
+
+<Info>
+On iOS, Tella uses the viewers built into iOS, so other formats supported by iOS may also open. Whether a video or audio file plays can also depend on how it was encoded and on the device.
+</Info>
+
+<Warning>
+For file types that cannot be opened in Tella, your device may automatically prompt you to open the files in a third-party app. Opening it with a third-party app may save the file outside of Tella's encrypted container and undermine Tella's protection of the file.
+</Warning>
 
 ## Camuflaje {/* #camouflage */}
 
@@ -309,43 +327,96 @@ En iOS, no es posible cerrar una app desde dentro de la propia app. Tocar el bot
 
 ## Modo de Verificación {/* #verification-mode */}
 
-En las configuraciones de Tella, la(o)s usuaria(o)s pueden activar el "Modo de Verificación" ✅
+When activated, every time a user takes a photo or a video, or records audio, Tella automatically captures verification information (file metadata). This verification information can be used to corroborate evidence, cross-check with other facts known about the event or about the area where it was captured.
 
-Cuando está activado, cada vez que una(o) usuaria(o) toma una foto o un video, o graba audio, Tella automáticamente captura información de verificación (metadatos de archivo). Esta información de verificación puede ser usada para corroborar evidencia, contrastar con otros hechos conocidos sobre el evento o sobre el área donde fue capturada. La información de verificación será incluida como un archivo separado al guardar el archivo en el dispositivo o al compartirlo a través de apps de terceras partes. El formato de archivo es .CSV con la información de metadatos incluida en columnas. Este archivo se puede abrir con cualquier app de hoja de cálculo (como Excel, Google Spreedsheets, u OpenOffice).
+To turn it on, go to **Settings ⚙️ > General > Verification mode**. Tella will ask for permission to access the device's location. Verification information is only collected for files captured with Tella's camera and audio recorder while verification mode is on. It is not collected for files imported from the device.
 
-<Info title="Contáctanos">
-If you need help to better understand Verification Mode, feel free to contact us 😊
+<Warning>
+Verification information can identify the user and their device (for example their location, IP addresses or device ID). Only share it if doing so will not put you or others at risk.
+</Warning>
+
+### Viewing verification information {/* #viewing-verification-information */}
+
+To see the verification information of a file, open the file's options menu (⋮), either from a folder or while viewing the file, and select **Verification information**. While viewing the file, it can also be opened by tapping the verification information button (🛡️) in the top bar. This option is only available for files that have verification information.
+
+
+### Saving and sharing verification information {/* #saving-and-sharing-verification-information */}
+
+Verification information is stored as a CSV file, with one column per field. It can be opened with any spreadsheet app (like Excel, Google Sheets or LibreOffice). The CSV file has the same name as the original file (for example, `photo.jpg` → `photo.csv`).
+
+- **Save it inside Tella**: on the Verification information screen, tap **Save as CSV**. The CSV is saved, encrypted, in the same folder as the original file, and can be attached to reports and connections like any other file. The CSV stays linked to the original file: if the original file is deleted, its CSV is deleted too.
+- **Share it or export it to the device**: when sharing or exporting files that have verification information, Tella asks whether to include it. Choose **Share files + verification information** to include the CSV, or **Share files only** to leave it out. When exporting to the device with verification information, Tella also saves the CSV inside Tella, if it wasn't saved before.
+
+### What information is collected {/* #what-information-is-collected */}
+
+**File** 📂
+
+| Field                     | What it means                                                                                 | Where it comes from                                                       |
+| ------------------------- | --------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| File name                 | The name of the file.                                                                         | Tella.                                                                    |
+| Size                      | The size of the file.                                                                         | Tella.                                                                    |
+| Format                    | The format of the file (for example, JPEG or MP4).                                            | Tella.                                                                    |
+| Created                   | The date and time when the file was first created on the device.                              | Tella.                                                                    |
+| Last modified             | The date and time the file was last modified on the device.                                   | Tella.                                                                    |
+| Resolution                | The exact number of pixels that make up the image or video, for example `1920 x 1080px`.      | Read by Tella from the file.                                              |
+| Folder                    | Where the file is located in the Tella directory, for example `All files > Evidence > March`. | Tella's folder structure.                                                 |
+| File hash                 | A unique number generated from the content of the file (a SHA-256 hash).                      | Calculated by Tella from the original, unencrypted file when it is saved. |
+| Verification info created | The date and time when the verification information was created on the device.                | Tella.                                                                    |
+
+**Device** 📱
+
+| Field             | What it means                                                                                                                                              | Where it comes from                                                                                                         |
+| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| Manufacturer      | The name of the device manufacturer.                                                                                                                       | Android system information.                                                                                                 |
+| Model             | The exact model of the device, including the manufacturer's name.                                                                                          | Android system information.                                                                                                 |
+| Device ID         | A unique identifier of the device. It stays the same if Tella is deleted and reinstalled, and it is different for Tella and Tella FOSS on the same device. | Provided by Android (Android ID).                                                                                           |
+| Screen size       | The size of the screen's diagonal, in inches.                                                                                                              | Calculated from the screen's resolution and pixel density, so it may differ slightly from the manufacturer's specification. |
+| Wi-Fi MAC address | A unique identifier for the device's Wi-Fi connector.                                                                                                      | Android. On recent Android versions apps can no longer access this value, so this field can be empty.                       |
+| Language          | The language used by Tella: the language selected in Tella's settings or, if none was selected, the language of the device.                                | Tella and Android language settings.                                                                                        |
+| Region            | The country or region the device is set to, as a country code.                                                                                             | Android region settings.                                                                                                    |
+
+**Network** 📶
+
+Permissions: Cell info requires location permission (precise or approximate). Wi-Fi info requires precise location permission and location turned on. Without them, these fields are not available.
+
+| Field                       | What it means                                                                                                                                                                                          | Where it comes from               |
+| --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------- |
+| Connection status           | Whether the device was connected to the internet.                                                                                                                                                      | Android connectivity information. |
+| Connected to                | Whether the device was connected through Wi-Fi or a cellular network (mobile data).                                                                                                                    | Android connectivity information. |
+| Mobile network type         | If the device was connected through mobile data, the type of mobile network (for example, LTE or 3G).                                                                                                  | Android telephony information.    |
+| IPv4 address / IPv6 address | The IP addresses assigned to the device's network connections. These are usually local addresses (for example, assigned by the Wi-Fi router or a VPN), not the public IP address seen on the internet. | The device's network interfaces.  |
+| Nearby cell towers          | The identifiers (country code, network code and cell ID) of the cell towers detected by the device.                                                                                                    | Android telephony information.    |
+| Nearby Wi-Fi networks       | The names of the Wi-Fi networks detected near the device.                                                                                                                                              | A Wi-Fi scan made by Tella.       |
+
+**Location** 📍
+
+Permissions: requires precise location permission and location turned on. Without them, these fields are not available.
+
+| Field                | What it means                                                                                              | Where it comes from        |
+| -------------------- | ---------------------------------------------------------------------------------------------------------- | -------------------------- |
+| Location provider    | How the location was obtained: GPS (satellites) or network (Wi-Fi and cell towers, usually less accurate). | Android location services. |
+| Latitude / Longitude | The coordinates of the device, in degrees.                                                                 | Android location services. |
+| Altitude             | The altitude of the device, in meters.                                                                     | Android location services. |
+| Accuracy             | The estimated accuracy of the location, in meters. The smaller the number, the more precise the location.  | Android location services. |
+| Speed                | The speed at which the device was moving, in meters per second.                                            | Android location services. |
+| Location recorded at | The date and time the location was measured.                                                               | Android location services. |
+
+**Environment** 🌡️
+
+| Field               | What it means                                                               | Where it comes from              |
+| ------------------- | --------------------------------------------------------------------------- | -------------------------------- |
+| Ambient temperature | The temperature around the device.                                          | The device's temperature sensor. |
+| Light level         | The amount of light around the device detected by its light sensor, in lux. | The device's light sensor.       |
+
+<Info>
+Some fields may not be available depending on the device, the permissions that you have chosen to give Tella, the device settings and the location circumstances. For example, the location may not be available indoors, and many devices don't have a temperature sensor.
+
+On the Verification information screen, fields without a value show **Not Available**. In the CSV, they are left empty, and if there is no location, cell or Wi-Fi information, those columns are not included.
 </Info>
 
-Debajo una lista de cada pieza de metadatos capturada por Tella:
-
-**Información sobre el archivo**
-
-* Ruta de archivo: donde el archivo está ubicado en el directorio de Tella 📂
-* Hash de archivo: un número único para identificar el archivo 🔍
-* Archivo modificado: la fecha y la hora en la que el archivo fue modificado por última vez en el dispositivo 📅
-
-**Información sobre el dispositivo**
-
-* Fabricante: el nombre del fabricante del dispositivo📱
-* Hardware: el modelo exacto del dispositivo 💻
-* ID del Dispositivo: un número único que identifica el dispositivo Android 🆔
-* Tamaño de pantalla: el tamaño exacto de la pantalla del dispositivo 📏
-* Idioma: el idioma al que está establecido el sistema operativo del dispositivo 🌐
-* Localidad: la región geográfica en la que está configurado el dispositivo 🌍
-* Estado de la conexión: si el dispositivo está conectado o desconectado del internet 📶
-* Tipo de red: si el dispositivo está conectado a internet, especifica si el dispositivo está conectado a una red WiFi o a una red celular 📲
-* MAC del Wi-Fi: un identificador único para el conector del dispositivo Wi-Fi 🔍
-* IPv4: una dirección única que identifica la conexión a internet del dispositivo 🔗
-* IPv6: un identificador más reciente para la conexión a internet de un dispositivo 🔗
-
-**Información sobre el entorno donde se capturó el archivo**
-
-* Ubicación: la ubicación exacta del dispositivo, incluyendo las coordenadas de latitud y longitud, altitud en metros, la precisión de la medida en metros y la hora 🌍
-* Proveedor de ubicación: cómo es determinada la ubicación del dispositivo📍
-* Velocidad de ubicación: la velocidad a la cual el dispositivo está viajando 🚀
-* Información celular: los números identificadores de todas las torres celulares a las que está conectado el dispositivo 📡
-* Información de Wi-Fi: el nombre de todas las redes WiFi en la cercanía del dispositivo 🔍
+<Info title="Contáctanos">
+If you need help to better understand Verification Mode, feel free to [contact us](/contact-us) 😊
+</Info>
 
 ## Conectarse a servidores {/* #connecting-to-servers */}
 
@@ -380,6 +451,8 @@ This feature is available on Tella Android, Tella iOS, and Tella Desktop.
 ## Share button {/* #share-button */}
 To share information with other apps, users can select the file or files they want to share and press the Share button. Tella will prompt the list of available apps on the phone and users can choose the app they want to share the file(s) with.
 
+If any of the selected files has [verification information](#verification-mode), Tella asks whether to include it as a CSV file or to share only the files.
+
 <Danger>
 Tella will share the files unencrypted and the history of exchanged files might be visible on the app you used. We recommend using disappearing messages or deleting the messages after the other person receives them when using messaging apps (for example WhatsApp or Signal).
 </Danger>
@@ -388,10 +461,14 @@ Tella will share the files unencrypted and the history of exchanged files might 
 
 Tella ofrece una cámara integrada donde puedes tomar fotos y videos. Todos los medios recopilados dentro de Tella no estarán disponibles fuera de esta, ya que todos archivos son cifrados tan pronto son capturados. Los archivos solo pueden ser accedidos dentro de Tella, usando el método de bloqueo para abrir la app. Las fotos y videos no aparecerán en la Galería del teléfono. En Tella, las fotos y videos tendrán un nombre por defecto, pero la(o)s usuaria(o)s pueden renombrarlos usando el botón de Renombrar. Los archivos también pueden ser organizados en carpetas. 📷
 
-La cámara ofrece la posibilidad de cambiar la resolución de los videos antes de grabar para ahorrar espacio: mientras más baja la resolución, menor es el espacio ocupado por el video, pero también más baja la calidad del video. 🎥 💾
+The camera offers the possibility to change the [resolution of videos](/features#select-video-resolution) before recording in order to save space: the lower the resolution, the less space the video takes, but also the lower the quality of the video. 🎥 💾
 
-En [Tella-FOSS](/faq#is-tella-available-on-f-droid), donde usamos la biblioteca CameraX completamente de código abierto, faltan algunas de las funciones de la Cámara (zoom, girar cámara, habilitar flash, habilitar cuadrícula, cambiar resolución de video).
-
+The camera also offers the following options:
+- **Flash**: choose between on, off, or auto.
+- **Grid**: shows a grid overlay to help frame and align photos and videos.
+- **Aspect**: choose the photo aspect ratio: 3:4, 9:16, 1:1 or Full.
+- **Zoom**: pinch to zoom in or out before taking a photo or recording a video. You can also use the zoom presets (.5x, 1x and 2x, depending on the device's lenses) or the zoom dial, with at least 5x zoom on supported devices. The zoom level is kept when switching between photo and video.
+- **Switch camera**: switch between the front and back cameras.
 
 ## Seleccionar resolución de video {/* #select-video-resolution */}
 Puedes elegir fácilmente tu resolución de video deseada en Tella accediendo a la pantalla de grabación de video y tocando en el botón de Configuración. Las opciones disponibles incluyen:

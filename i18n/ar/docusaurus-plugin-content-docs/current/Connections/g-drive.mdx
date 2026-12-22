@@ -16,7 +16,7 @@ Similarly to other server connections (like [Tella Web](/tella-web), [Uwazi](/uw
 
 1. السماح للمستخدمين بجمع البيانات مباشرة داخل حاوية Tella المُعمّاة.
 2. Ensuring that data is sent directly from Tella to Google Drive, without needing to install the Google Drive app on the device or sending the data through a third-party app.
-3. Allowing users to back up their data on a remote location, to lower the risk that data is discovered on their mobile device.
+3. السماح للمستخدمين بالنسخ الاحتياطي لبياناتهم على خادم بعيد، لتقليل خطر اكتشاف البيانات على جهازهم المحمول
 4. التأكد من أن المنظمات يمكنها الحفاظ على المعلومات المهمة حتى في حالة مصادرة الجهاز أو عند تدميره، والتأكد من أنه يمكن تنظيم تلك المعلومات للبحث أو للمناصرة أو لإجراءات المساءلة.
 
 The Google Drive connection is a an option to collect photos, videos and audios from users in the ground, when there is no technical capacity to install a self-hosted server(like [Tella Web server](/tella-web)) and there is no risk on using a commercial tool like Google.
@@ -52,8 +52,8 @@ If you need help figuring out if Google Drive is best for your use-case, [read o
 
 In order to connect to a Google Drive:
 
+* ‫انتقل إلى **الإعدادات ⚙️** > **الخوادم** > **+**
 * حدد "Google Drive" من قائمة أنواع الخوادم المتاحة.
-* Select "Google Drive" from the list of available server types.
 * Login to your Google account using the Google login flow on the web view.
 * Grant Tella permissions to modify your Google Drive (we need this permission to be able to upload files to your drive and create folders in your behalf).
 * Choose a name for the folder where all your Tella submissions will be saved.
@@ -69,8 +69,8 @@ For now, it is not possible to sign in to multiple Google accounts at the same t
 ## Submit to Google Drive {/* #submit-to-google-drive */}
 
 * Once connected, a "Google Drive" card will appear in the "Connections" section of the homescreen. Tap on this card to start submitting to Google Drive.
-* The main Google Drive screen allows navigation between the Drafts, Outbox, and Submitted tabs.
-* Tap the "New report" button at the bottom of the screen to create a new report to Google Drive.
+* تسمح الشاشة الرئيسية لـ Google Drive بالتنقل بين ألسنة المُسوَّدات والبريد الصادر ولسان المُرسَل.
+* المس زر "تقرير جديد" في أسفل الشاشة لإنشاء تقرير جديد على Google Drive.
     * On the "New report" screen you can fill in the report's details, including title, description, and optional attachments of photos, videos and audio recordings.
 * استخدم زر "حفظ المُسوَّدة" (في أعلى يمين الشاشة) لحفظ التقرير كمُسوَّدة دون مغادرة شاشة "تقرير جديد".
     * لكي تتمكن من الحفظ كمُسوَّدة، ستحتاج على الأقل إلى إدخال عنوان للتقرير.
@@ -112,7 +112,7 @@ Deleting a report in the middle of submission will cancel the upload of the file
 
 #### البريد الصادر {/* #outbox */}
 
-يحتوي البريد الصادر على التقارير التي تم حفظها للإرسال. قد يكون ذلك بسبب:
+The Outbox tab contains reports that are finalized and have been saved for later submission. Reports in the Outbox are ready to be submitted once the device reconnects to the internet or when the user chooses to manually send them.
 
 Reports in the Outbox tab cannot be edited.
 
@@ -135,7 +135,7 @@ If you need a fully offline way to share files with others, consider exploring [
 - في علامة لسان المُرسَل، يمكنك عرض ومراجعة التقارير المُرسَلة.
 
 <Info>
-If the internet connection is interrupted, reports will go to the outbox tab and you will need to manually resume the submission.
+إذا انقطع الاتصال بالانترنت، ستنتقل التقارير إلى لسان البريد الصادر وستحتاج إلى استئناف الإرسال يدويا.
 </Info>
 
 

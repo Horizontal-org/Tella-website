@@ -5,7 +5,7 @@ description: La connexion au serveur Uwazi est proposée aux organisations qui s
 slug: /uwazi
 ---
 
-import {Tip, Danger, Info} from '@site/src/components/Admonitions';
+import {Note, Tip, Danger, Info} from '@site/src/components/Admonitions';
 
 # Uwazi Connection
 
@@ -45,7 +45,7 @@ Voici quelques conseils sur Uwazi qui peuvent être particulièrement adaptés �
 - Vous travaillez dans un environnement collaboratif avec plusieurs utilisateurs et profils différents.
 - Vous devez conserver les informations de manière sécurisée sur le long terme.
 
-Vous pouvez en savoir plus sur Uwazi sur [la documentation officielle d'Uwazi](https://uwazi.readthedocs.io/en/latest/). HURIDOCS sont des amis d'Horizontal, donc si vous avez des questions sur Uwazi ou si vous voulez que nous vous mettions en contact avec l'équipe d'HURIDOCS, [contactez-nous](contact-us).
+Vous pouvez en savoir plus sur Uwazi sur [la documentation officielle d'Uwazi](https://docs.uwazi.io/). HURIDOCS sont des amis d'Horizontal, donc si vous avez des questions sur Uwazi ou si vous voulez que nous vous mettions en contact avec l'équipe d'HURIDOCS, [contactez-nous](contact-us).
 
 <Tip>
 If you need help figuring out if Uwazi is best for your use-case, [read our guide](/for-organizations) or [contact us](/contact-us)!
@@ -56,14 +56,14 @@ If you need help figuring out if Uwazi is best for your use-case, [read our guid
 
 L'équipe HURIDOCS propose 2 alternatives pour configurer votre serveur uwazi:
 
-1. Auto-hébergé : partagez ce [guide d'administrateur complet](https://uwazi.readthedocs.io/en/latest/sysadmin-docs/index.html) avec l'administrateur de votre système pour obtenir des instructions étape par étape sur la façon d'installer Uwazi sur votre serveur, de configurer les sauvegardes et de configurer les fonctionnalités avancées.
+1. Self-hosted: Share this [comprehensive administrator guide](https://uwazi.readthedocs.io/en/latest/sysadmin-docs/index.html) or the [uwazi code README](https://github.com/huridocs/uwazi#installation-guide) with your system's administrator for step-by-step instructions on how to install Uwazi on your server, configure backups, and set up advanced features.
 2. Hébergé par HURIDOCS : HURIDOCS propose des forfaits d'hébergement en tant que service. Des services d'hébergement gratuits (jusqu'à une certaine limite de stockage) et une version d'essai d'Uwazi sont disponibles pour les organisations de défense des droits de l'homme. [Contactez HURIDOCS](https://huridocs.org/services/) pour plus de détails sur le service.
 
 ## Modélisez vos données {/* #model-your-data */}
 
 Une collection Uwazi est composée d'entités. Une entité possède des propriétés qui sont les champs que les utilisateurs de Tella rempliront pour collecter des données. Les entités peuvent contenir des documents principaux et/ou des fichiers de support et certaines propriétés définies par les administrateurs sur le serveur Uwazi lorsqu'ils créent des modèles. Un modèle est un formulaire vide qui peut être rempli autant de fois que nécessaire ; une fois qu'un modèle est rempli, il devient une entité.
 
-[Vous pouvez consulter ici](https://uwazi.readthedocs.io/en/latest/admin-docs/building-info-architecture.html#understanding-properties) les propriétés disponibles sur le serveur Uwazi et la manière de modéliser vos données et de créer vos modèles. Pour l'instant, nous ne supportons que les propriétés et les fonctionnalités signalées comme prioritaires par les utilisateurs et utilisatrices d'Uwazi. Si vous avez besoin d'autres propriétés, [contactez-nous](/contact-us).
+[Vous pouvez consulter ici](https://docs.uwazi.io/docs/reference/property-types/) les propriétés disponibles sur le serveur Uwazi et la manière de modéliser vos données et de créer vos modèles. Pour l'instant, nous ne supportons que les propriétés et les fonctionnalités signalées comme prioritaires par les utilisateurs et utilisatrices d'Uwazi. Si vous avez besoin d'autres propriétés, [contactez-nous](/contact-us).
 
 <Info>
 If Tella users download a template that has properties that are not supported in Tella, those properties won't be shown in the app. Even those some properties will not be visible, users will still be able to submit the entities, and admins will be able to access these entities, including all the properties that were filled. However, if some of those fields were required, Tella will show an error and save the submission in the Outbox tab. Templates will need to be refreshed to be submitted after an admin has made the required fixes in the template configuration.
@@ -85,13 +85,13 @@ If Tella users download a template that has properties that are not supported in
 | Texte riche                              | ✔️                | ✔️            | ✔️                     |
 | Plage de dates unique et multiple        | ✔️                | Non           | ✔️                     |
 | Joindre un média (image, vidéo ou audio) | ✔️                | ✔️            | ✔️                     |
-| Géolocalisation                          | ✔️                | Non           | ✔️                     |
+| Géolocalisation                          | ✔️                | ✔️            | ✔️                     |
 | ID généré                                | ✔️                | Non           | ✔️                     |
 
 
 ## Get People on the Ground Ready to Start Submitting Data {/* #get-people-on-the-ground-ready-to-start-submitting-data */}
 
-### Connect to the Server {/* #connect-to-the-server */}
+### Se connecter à un serveur {/* #connect-to-the-server */}
 
 Pour vous connecter à un serveur Uwazi:
 
@@ -103,6 +103,10 @@ Pour vous connecter à un serveur Uwazi:
     *  **Accès public:** si le serveur est configuré pour accepter les soumissions anonymes.
 * Si le serveur nécessite une authentification à deux facteurs, entrez le code à usage unique.
 * Choisissez la **Langue** dans laquelle vous souhaitez afficher les modèles.
+
+<Note>
+To submit to whitelisted templates using **Public Access**, make sure the **Allow captcha bypass** option is turned on in the Uwazi collection settings (it is off by default). Otherwise, the CAPTCHA will block submissions from Tella. [Learn more in Uwazi's documentation](https://docs.uwazi.io/docs/reference/collection-settings/#forms-and-email-configuration).
+</Note>
 
 <Info>
 You can watch [this video](/video-tutorials#uwazi) on how to connect to an Uwazi server from the Tella.

@@ -5,7 +5,7 @@ description: اتصال خادم Uwazi متاح للمنظمات التي تسع
 slug: /uwazi
 ---
 
-import {Tip, Danger, Info} from '@site/src/components/Admonitions';
+import {Note, Tip, Danger, Info} from '@site/src/components/Admonitions';
 
 # Uwazi
 
@@ -45,7 +45,7 @@ Even though data is encrypted (SSL) when transferred to Uwazi, anyone with acces
 - تعمل في بيئة تعاونية مع مستخدمين متعددين وملفات تعريف مختلفة.
 - تحتاج إلى الحفاظ على المعلومات بطريقة آمنة على المدى الطويل.
 
-يمكنك معرفة المزيد عن Uwazi في [التوثيقات الرسمية لـ Uwazi](https://uwazi.readthedocs.io/en/latest/). HURIDOCS صديق رائع لـ Horizontal، لذا إذا كانت لديك أسئلة حول Uwazi أو إذا رغبت منا أن نربطك مع فريق HURIDOCS، [اتصل بنا](contact-us).
+يمكنك معرفة المزيد عن Uwazi في [التوثيقات الرسمية لـ Uwazi](https://docs.uwazi.io/). HURIDOCS صديق رائع لـ Horizontal، لذا إذا كانت لديك أسئلة حول Uwazi أو إذا رغبت منا أن نربطك مع فريق HURIDOCS، [اتصل بنا](contact-us).
 
 <Tip>
 If you need help figuring out if Uwazi is best for your use-case, [read our guide](/for-organizations) or [contact us](/contact-us)!
@@ -56,14 +56,14 @@ If you need help figuring out if Uwazi is best for your use-case, [read our guid
 
 يقدم فريق HURIDOCS بديلين حول كيفية إعداد خادم uwazi الخاص بك:
 
-1. مستضاف ذاتيا: شارك هذا [الدليل الشامل للمسؤولين](https://uwazi.readthedocs.io/en/latest/sysadmin-docs/index.html) مع مسؤول النظام لديك للحصول على إرشادات خطوة بخطوة حول كيفية تثبيت Uwazi على الخادم الخاص بك وتهيئة النسخ الاحتياطية وإعداد الميزات المتقدمة.
+1. Self-hosted: Share this [comprehensive administrator guide](https://uwazi.readthedocs.io/en/latest/sysadmin-docs/index.html) or the [uwazi code README](https://github.com/huridocs/uwazi#installation-guide) with your system's administrator for step-by-step instructions on how to install Uwazi on your server, configure backups, and set up advanced features.
 2. مستضاف من قبل HURIDOCS: تقدم HURIDOCS حزم استضافة كخدمة. تتوفر خدمات استضافة مجانية (إلى حد معين من التخزين) وإصدار تجريبي من Uwazi لمنظمات حقوق الإنسان. [تواصل مع HURIDOCS](https://huridocs.org/services/) لمزيد من التفاصيل حول الخدمة.
 
 ## نمذجة بياناتك {/* #model-your-data */}
 
 تتكون المجموعة في Uwazi من الكيانات. لدى الكيان خصائص وهي الحقول التي سيملأها مستخدمو Tella لجمع البيانات. قد تحتوي الكيانات على المستندات الأساسية والملفات الداعمة مع بعض الخصائص التي يحددها المسؤولون على خادم Uwazi عندما ينشؤون القوالب. القالب هو استمارة فارغة يمكن ملؤها عدة مرات حسب الحاجة؛ بمجرد ملء القالب، يصبح كيانا.
 
-[يمكنك الاطلاع هنا](https://uwazi.readthedocs.io/en/latest/admin-docs/building-info-architecture.html#understanding-properties) على الخصائص المتوفرة على خادم Uwazi وعن كيفية نمذجة بياناتك وإنشاء قوالبك. إننا في الوقت الحالي ندعم فقط الخصائص والوظائف التي تم تمييز كونها ذات أولوية عالية من قبل مستخدمي Uwazi. إذا كنت بحاجة إلى خصائص أخرى، [اتصل بنا](/contact-us).
+[يمكنك الاطلاع هنا](https://docs.uwazi.io/docs/reference/property-types/) على الخصائص المتوفرة على خادم Uwazi وعن كيفية نمذجة بياناتك وإنشاء قوالبك. إننا في الوقت الحالي ندعم فقط الخصائص والوظائف التي تم تمييز كونها ذات أولوية عالية من قبل مستخدمي Uwazi. إذا كنت بحاجة إلى خصائص أخرى، [اتصل بنا](/contact-us).
 
 <Info>
 If Tella users download a template that has properties that are not supported in Tella, those properties won't be shown in the app. Even those some properties will not be visible, users will still be able to submit the entities, and admins will be able to access these entities, including all the properties that were filled. However, if some of those fields were required, Tella will show an error and save the submission in the Outbox tab. Templates will need to be refreshed to be submitted after an admin has made the required fixes in the template configuration.
@@ -85,13 +85,13 @@ If Tella users download a template that has properties that are not supported in
 | نص مُنسَّق                         | ✔️                 | ✔️             | ✔️                                                |
 | نطاق زمني واحد ومتعدد              | ✔️                 | لا             | ✔️                                                |
 | إرفاق وسائط (صورة أو فيديو أو صوت) | ✔️                 | ✔️             | ✔️                                                |
-| موقع جغرافي                        | ✔️                 | لا             | ✔️                                                |
+| موقع جغرافي                        | ✔️                 | ✔️             | ✔️                                                |
 | مُعرِّف مُولَّد                    | ✔️                 | لا             | ✔️                                                |
 
 
 ## Get People on the Ground Ready to Start Submitting Data {/* #get-people-on-the-ground-ready-to-start-submitting-data */}
 
-### Connect to the Server {/* #connect-to-the-server */}
+### الاتصال بالخادم {/* #connect-to-the-server */}
 
 للاتصال بخادم Uwazi:
 
@@ -103,6 +103,10 @@ If Tella users download a template that has properties that are not supported in
     *  **الوصول العمومي:** إذا تم تهيئة الخادم لقبول عمليات الإرسال المجهولة.
 * إذا كان الخادم يتطلب استيثاقا بعاملَين، فأدخِل الرمز ذو الاستخدام الواحد.
 * اختر **اللغة** التي تريد عرض الاستمارات بها.
+
+<Note>
+To submit to whitelisted templates using **Public Access**, make sure the **Allow captcha bypass** option is turned on in the Uwazi collection settings (it is off by default). Otherwise, the CAPTCHA will block submissions from Tella. [Learn more in Uwazi's documentation](https://docs.uwazi.io/docs/reference/collection-settings/#forms-and-email-configuration).
+</Note>
 
 <Info>
 You can watch [this video](/video-tutorials#uwazi) on how to connect to an Uwazi server from the Tella.
