@@ -3,7 +3,9 @@ id: features
 title: Các tính năng của Tella
 description: Mô tả chi tiết về các tính năng của Tella.
 slug: /features
+sidebar_position: 1
 ---
+
 import FeaturesTable from '.././_features-table.mdx';
 import ConnectionsTable from '.././_connections-table.mdx';
 import {Note, Tip, Warning, Danger, Info} from '@site/src/components/Admonitions';
@@ -15,7 +17,7 @@ Tất cả các tính năng sau đây đều có sẵn cho tất cả người d
 <FeaturesTable/>
 
 
-## App lock {/* #app-lock */}
+## Khóa ứng dụng {/* #app-lock */}
 
 Khi cài đặt Tella, người dùng phải chọn khóa 🔒 để mã hóa và giải mã nội dung bên trong ứng dụng.
 
@@ -26,10 +28,10 @@ Khi cài đặt Tella, người dùng phải chọn khóa 🔒 để mã hóa v�
 Không có khóa này sẽ không thể mở Tella.
 
 <Danger>
-:::danger Nếu người dùng quên mật khẩu, sẽ không thể vào lại được Tella và các tệp tin được lưu giữ trong ứng dụng. Người dùng phải gỡ cài đặt và cài đặt lại Tella, và tất cả các tệp tin sẽ bị mất. 🔒🔑🚪 :::
+If the user loses their lock, it is not possible to regain access to Tella and the files stored inside the app. The user has to uninstall and reinstall Tella, and all files will be lost. We recommend users saving their locks somewhere safe, like a password manager.🔒🔑🚪
 </Danger>
 
-<Tip title="Video Hướng dẫn">
+<Tip title="Video tutorial 🎥">
 Learn more about Tella Locks in our [video tutorial](/video-tutorials#tella-locks)
 </Tip>
 
@@ -76,7 +78,7 @@ You can [continue reading about Server Connections and how organizations use Tel
 
 
 
-## [Cài đặt thời gian tự động khóa]{1} {/* #lock-timeout-configuration */}
+## Cài đặt thời gian tự động khóa {/* #lock-timeout-configuration */}
 
 Theo cài đặt mặc định, Tella sẽ khóa ngay lập tức mỗi khi người dùng thoát khỏi ứng dụng hoặc khi màn hình điện thoại tắt. Nếu muốn thay đổi cài đặt này, người dùng có thể thực hiện bằng cách vào
 
@@ -85,24 +87,24 @@ Cài đặt ⚙️ > Bảo mật > Tự động khóa.
 Các tùy chọn có sẵn là 1 phút, 5 phút, 30 phút và 1 tiếng. ⏱️
 
 <Info>
-:::info Hãy sử dụng tính năng này một cách cẩn thận vì nếu Tella được mở khóa, thì dữ liệu sẽ không được bảo vệ và bất kỳ ai cũng có thể xem tất cả thông tin bên trong Tella. :::
+Hãy sử dụng tính năng này một cách cẩn thận vì nếu Tella được mở khóa, thì dữ liệu sẽ không được bảo vệ và bất kỳ ai cũng có thể xem tất cả thông tin bên trong Tella.
 </Info>
 
 <Info>
-:::info Khi camera hoặc máy ghi âm được mở, Tella sẽ không khóa :::
+Khi camera hoặc máy ghi âm được mở, Tella sẽ không khóa
 </Info>
 
-<Tip title="Video Hướng dẫn">
+<Tip title="Video tutorial 🎥">
 Learn more about Tella Additional Security Features in our [video tutorial](/video-tutorials#additional-security-features)
 </Tip>
 
 
 
-## Chế độ im lặng của máy ảnh {/* #camera-silent-mode */}
+## Chế độ tắt âm thanh camera {/* #camera-silent-mode */}
 
 Theo mặc định, Tella không bật chế độ im lặng của máy ảnh. Bạn có thể tắt âm thanh khi chụp hình để giảm sự chú ý bằng cách vào **Cài đặt ⚙️** > **Bảo mật** > **Chế độ im lặng của máy ảnh** 📷🔇
 
-<Tip title="Video Hướng dẫn">
+<Tip title="Video tutorial 🎥">
 Learn more about Tella Additional Security Features in our [video tutorial](/video-tutorials#additional-security-features)
 </Tip>
 
@@ -118,7 +120,7 @@ Trên iOS, bảo mật màn hình chỉ chặn việc ghi màn hình bên trong 
 Learn more about Tella Additional Security Features in our [video tutorial](/video-tutorials#additional-security-features)
 </Tip>
 
-## [Giới hạn số lần mở khóa]{1} {/* #restrict-unlocking-attempts */}
+## Giới hạn số lần mở khóa {/* #restrict-unlocking-attempts */}
 Bằng cách vào **Cài đặt ⚙️** > **Bảo mật** > **Xóa sau khi Mở khóa thất bại**, người dùng có thể quyết định số lần được phép mở khóa không thành trước khi tất cả dữ liệu trong Tella bị xóa.
 
 Theo mặc định, cài đặt này được Tắt, có nghĩa là không hạn chế số lần thử mở khóa và dữ liệu sẽ không bị xóa. Người dùng có thể chọn giới hạn số lần thử mở khóa ở 5, 10 hoặc 20. Nếu chọn một trong những tùy chọn này, người dùng cũng có thể chọn có hiển thị thông báo mở khóa hay không khi còn 3 lần thử trước số lần đã chỉ định (ví dụ còn lại 3 lần, còn 2 lần, v.v.), hoặc không hiển thị thông báo nào cả.
@@ -126,25 +128,25 @@ Theo mặc định, cài đặt này được Tắt, có nghĩa là không hạn
 Sau số lần thử mở khóa thất bại đã chỉ định, tất cả các tệp tin, kết nối và mọi thứ trong Tella sẽ bị xóa và người dùng sẽ quay lại trạng thái ứng dụng " vừa mới được cài đặt".
 
 <Info>
-:::danger Mặc dù cài đặt bảo mật này ngăn chặn các nỗ lực phá khóa để xâm nhập vào Tella, nhưng nó nên được sử dụng một cách thận trọng vì không có cách nào để khôi phục được nội dung của Tella một khi mở khóa thất bại số lần cho phép tối đa. :::
+The Restrict unlocking attempts feature cannot be enabled if Calculator camouflage is enabled.
 </Info>
 
 <Danger>
 While this security setting prevents brute force unlocking attempts to enter Tella, it should be used with caution, as there is no way to restore the content of Tella once the maximum number of failed unlocking attempts is reached.
 </Danger>
 
-## [Chỉnh sửa Phương tiện]{1} {/* #edit-media */}
+## Chỉnh sửa Phương tiện {/* #edit-media */}
 We are in the process of adding the ability to edit media files directly within Tella's encrypted container, so users don't longer need to export their files outside Tella for editing those.
 
-| **Media Type** | **Tính năng** | **Tella Android** | **Tella iOS** | Tella FOSS |
-| -------------- | ------------- | ----------------- | ------------- | ---------- |
-| Hình ảnh       | Crop          | ✔️                | ✔️            | ✔️         |
-| Hình ảnh       | Xoay          | ✔️                | ✔️            | ✔️         |
-| Hình ảnh       | Flip          | ✔️                | Chưa có       | ✔️         |
-| Hình ảnh       | Auto-zoom     | ✔️                | ✔️            | ✔️         |
-| Video          | Trim          | Chưa có           | ✔️            | Chưa có    |
-| Video          | Xoay          | Chưa có           | ✔️            | Chưa có    |
-| Âm thanh       | Trim          | Chưa có           | ✔️            | Chưa có    |
+| **Media Type** | **Tính năng** | **Tella Android** | **Tella iOS** | **Tella FOSS** |
+| -------------- | ------------- | ----------------- | ------------- | -------------- |
+| Hình ảnh       | Crop          | ✔️                | ✔️            | ✔️             |
+| Hình ảnh       | Xoay          | ✔️                | ✔️            | ✔️             |
+| Hình ảnh       | Flip          | ✔️                | Chưa có       | ✔️             |
+| Hình ảnh       | Auto-zoom     | ✔️                | ✔️            | ✔️             |
+| Video          | Trim          | Chưa có           | ✔️            | Chưa có        |
+| Video          | Xoay          | Chưa có           | ✔️            | Chưa có        |
+| Âm thanh       | Trim          | Chưa có           | ✔️            | Chưa có        |
 
 Users can edit a picture by going to **More** > **Edit** from the **Images** folder or by tapping the **Edit** button on the top right while viewing image you have on Tella.
 - **Rotate**: Use the Rotate button at the bottom of the screen to rotate the image counter-clock wise.
@@ -175,11 +177,11 @@ Khi cài đặt ứng dụng, người dùng sẽ quyết định phương pháp
 Ngay cả khi thiết bị được cắm vào máy tính và tất cả dữ liệu của thiết bị được trích xuất để phân tích, tất cả nội dung và dữ liệu của Tella sẽ trông như những ký tự vô nghĩa và vô dụng. Việc mở khóa ứng dụng bằng cách nhập đúng mật khẩu là cách duy nhất để giải mã và đọc nội dung được lưu trữ trong Tella.
 
 <Danger>
-:::danger Nếu mật khẩu của người dùng quá yếu, kẻ xâm nhập có thể đoán được nó và mở ứng dụng trên điện thoại; hoặc dữ liệu có thể được trích xuất và một máy tính có thể cưỡng phá được khóa mã hóa và giải mã dữ liệu. :::
+Nếu mật khẩu của người dùng quá yếu, kẻ xâm nhập có thể đoán được nó và mở ứng dụng trên điện thoại; hoặc dữ liệu có thể được trích xuất và một máy tính có thể cưỡng phá được khóa mã hóa và giải mã dữ liệu.
 </Danger>
 
 <Danger>
-:::danger Nếu người dùng quên mật khẩu của mình thì không có cách nào để truy cập vào ứng dụng và lấy lại nội dung của nó :::
+Nếu người dùng quên mật khẩu của mình thì không có cách nào để truy cập vào ứng dụng và lấy lại nội dung của nó
 </Danger>
 
 <Tip title="video tutorial 🎥">
@@ -190,25 +192,25 @@ Learn more about Locks and Encryption in our [video tutorial](/video-tutorials#t
 Technnical details about encryption can be found on the [Security and Privacy](/security-and-privacy) section.
 </Info>
 
-## Quản lý tệp tin: {/* #file-management */}
+## Quản lý tệp tin {/* #file-management */}
 
 Tella cho phép người dùng quản lý các tập tin và thư mục theo cách tương tự như trên máy tính. Tất cả các tệp tin và thư mục được **mã hóa và chỉ có thể truy cập được trong Tella**. 📂📝
 
 Trong Tella, người dùng có thể:
 
 * Lưu trữ bất kỳ tệp tin nào, bao gồm cả ảnh 📷, video 🎥, bản ghi âm 🎧, và tài liệu 📝.
-* Tạo thư mục và thư mục con.
-    - Create folders and subfolders.
-    - Move files into folders and from one folder to another.
-* Di chuyển tệp tin vào các thư mục và từ thư mục này sang thư mục khác.
-* Save the [verification information](#saving-and-sharing-verification-information) of a file as a CSV file, stored in the same folder as the original file.
+* In the All Files folder:
+    - Tạo thư mục và thư mục con.
+    - Di chuyển tệp tin vào các thư mục và từ thư mục này sang thư mục khác.
 * Xuất tập tin sang thiết bị. Sau khi được lưu trữ bên ngoài Tella, các tệp tin sẽ không còn được mã hóa và có thể bị bất kỳ ai tìm kiếm trên thiết bị truy cập được.
+* Save the [verification information](#saving-and-sharing-verification-information) of a file as a CSV file, stored in the same folder as the original file.
+* Import files from their device. Files are automatically encrypted when imported into Tella.
 
 <Danger>
-:::danger Việc nhập tài liệu từ hệ thống dữ liệu của thiết bị vào Tella sẽ tạo một bản sao của tệp tin đó vào Tella. Tella sẽ hỏi bạn muốn giữ hay xóa tệp tin gốc khỏi điện thoại khi nhập. Nếu bạn chọn giữ lại tệp tin gốc, chúng sẽ tồn tại trên thiết bị, nằm bên ngoài Tella và không được mã hóa. 🔒 :::
+Việc nhập tài liệu từ hệ thống dữ liệu của thiết bị vào Tella sẽ tạo một bản sao của tệp tin đó vào Tella. Tella sẽ hỏi bạn muốn giữ hay xóa tệp tin gốc khỏi điện thoại khi nhập. Nếu bạn chọn giữ lại tệp tin gốc, chúng sẽ tồn tại trên thiết bị, nằm bên ngoài Tella và không được mã hóa. 🔒
 </Danger>
 
-## Nhận xét {/* #feedback */}
+## Góp ý {/* #feedback */}
 
 Có nhiều lựa chọn để người dùng Tella [Liên hệ với đội ngũ Tella](/contact-us) để đề xuất cải tiến, báo cáo lỗi và sự cố, hoặc yêu cầu hỗ trợ. Trong Tella có 2 tùy chọn:
 
@@ -226,11 +228,11 @@ Trên cơ sở dữ liệu máy chủ Phản hồi, chúng tôi chỉ lưu trữ
 
 
 <Info>
-:::info Thông tin duy nhất mà chúng tôi sẽ nhận là nội dung cụ thể mà người dùng điền vào biểu mẫu phản hồi. Nếu người dùng đang yêu cầu hỗ trợ hoặc muốn chúng tôi liên hệ lại, họ nên cung cấp một phương thức an toàn để chúng tôi có thể liên hệ với họ. :::
+Thông tin duy nhất mà chúng tôi sẽ nhận là nội dung cụ thể mà người dùng điền vào biểu mẫu phản hồi. Nếu người dùng đang yêu cầu hỗ trợ hoặc muốn chúng tôi liên hệ lại, họ nên cung cấp một phương thức an toàn để chúng tôi có thể liên hệ với họ.
 </Info>
 
 
-## [Nhập tập tin từ thiết bị]{1} {/* #import-files-from-device */}
+## Nhập tệp tin từ thiết bị {/* #import-files-from-device */}
 
 Người dùng có thể nhập các tệp vào Tella để bảo mật chúng bằng cách sử dụng tính năng nhập. Họ có thể nhập tệp tin bằng cách vào nút **Thêm (+ )** ở mục Tất cả tệp, Hình ảnh, Video, Âm thanh hoặc Tài liệu tùy theo loại tệp họ muốn nhập và sau đó chọn **Nhập từ thiết bị** 📥. Một thông báo sẽ xuất hiện để hỏi người dùng xem họ muốn giữ hay xóa tệp tin gốc khỏi bộ nhớ điện thoại của mình. Các tệp tin đã nhập sẽ được bảo mật tại Tella.
 
@@ -239,7 +241,7 @@ Người dùng có thể nhập các tệp vào Tella để bảo mật chúng b
 Learn more about [Collecting Evidence](video-tutorials#collecting-evidence) and [Sharing data](/video-tutorials#sharing-data-with-other-apps) in our video tutorials.
 </Tip>
 
-## Giữ nguyên siêu dữ liệu khi nhập tệp. {/* #preserve-metadata-when-importing */}
+## Bảo toàn siêu dữ liệu khi nhập {/* #preserve-metadata-when-importing */}
 
 Trong **Cài đặt** > **Bảo mật**, người dùng có thể lựa chọn Bảo toàn hoặc xóa siêu dữ liệu của tệp tin khi nhập Ảnh và Video vào Tella. Siêu dữ liệu EXIF ​​của các tệp có thể bao gồm dữ liệu về thời điểm tạo tệp, cài đặt Máy ảnh hoặc vị trí của thiết bị.
 
@@ -248,7 +250,7 @@ On iOS, this setting also applies to photos and videos taken with the Tella came
 ## Privacy preserving analytics (opt-in) {/* #privacy-preserving-analytics */}
 Android users can opt-in to share analytics to improve Tella. All information is anonymous, agregated and can never be linked to individual users. For technical information about what system do we use and what metrics to we collect, visit the [Analytics section of the Security and Privacy page](/security-and-privacy#analytics).
 
-## Open files in Tella {/* #open-files-in-tella */}
+## Mở tập tin trong Tella {/* #open-files-in-tella */}
 Any type of file can be imported into Tella and stored encrypted. The following file types can also be opened inside Tella: 📱📄
 
 | Type      | Android                                  | iOS                                                              |
@@ -276,11 +278,11 @@ Trên Tella Android, có thể ngụy trang Tella theo hai cách:
 Ở thời điểm hiện tại, Tella trên hệ điều hành iOS không hỗ trợ những tính năng ngụy trang có sẵn như trên Android vì còn sự hạn chế trên kho ứng dụng của Apple.
 
 <Danger>
-:::danger Tên "Tella" và biểu tượng của nó sẽ vẫn hiển thị trong cài đặt Android. Điều này có nghĩa là việc ngụy trang sẽ không bảo vệ bạn khỏi một cá nhân _có chủ đích_ tìm kiếm Tella trên điện thoại hoặc tiến hành kiểm tra kỹ lưỡng thiết bị của bạn. 🔒👀 :::
+Tên "Tella" và biểu tượng của nó sẽ vẫn hiển thị trong cài đặt Android. Điều này có nghĩa là việc ngụy trang sẽ không bảo vệ bạn khỏi một cá nhân _có chủ đích_ tìm kiếm Tella trên điện thoại hoặc tiến hành kiểm tra kỹ lưỡng thiết bị của bạn. 🔒👀
 </Danger>
 
 <Info>
-:::tip Video tutorial 🎥 Tìm hiểu thêm về [Ngụy trang Tella]{1} trong video hướng dẫn của chúng tôi. :::
+The Calculator camouflage feature cannot be enabled if the Restrict unlock attempts feature is on.
 </Info>
 
 <Tip title="video tutorial 🎥">
@@ -288,7 +290,7 @@ Learn more about [Camouflaging Tella](/video-tutorials#camouflaging-tella) in ou
 </Tip>
 
 
-## [Tùy chỉnh màn hình chính]{1} {/* #homescreen-customization */}
+## Tùy chỉnh màn hình chính {/* #homescreen-customization */}
 
 Theo mặc định, màn hình chính của Tella sắp xếp các tệp theo loại: 📷 hình ảnh, 🎥 video, 🎧 âm thanh, 📄 tài liệu và các tệp tin khác. Nó cũng cung cấp mục Tất cả các tệp, nơi có thể truy cập tất cả các tệp. Để biết thêm thông tin, hãy xem phần Quản lý tệp tin.
 
@@ -305,19 +307,19 @@ Cấu hình này có thể được tìm thấy trong **Cài đặt** > **Cài �
 
 Nút Xóa Nhanh cho phép người dùng xóa dữ liệu nhạy cảm trong Tella chỉ trong tích tắc. Chức năng này có thể thiết lập ở phần**Cài đặt** > **Bảo mật** > **Xóa nhanh**, nơi người dùng có thể chọn bật nút trượt trên màn hình chính để xóa nhanh thông tin khỏi Tella trong những tình huống khẩn cấp. Nếu được kích hoạt, người dùng có thể chọn chính xác những gì sẽ bị xóa khi tính năng này được sử dụng. Các tùy chọn có sẵn là:
 
-* Xóa kho lưu trữ: Xóa toàn bộ dữ liệu lưu bên trong Tella 🗑️
-* Xóa bản nháp và biểu mẫu đã gửi: Xóa các bản nháp và biểu mẫu đã gửi trong tất cả các máy chủ được kết nối với Bộ Công cụ Dữ liệu mở (ODK) 📝
-* Xóa cài đặt máy chủ: Xóa tất cả các kết nối máy chủ và tất cả các biểu mẫu hoặc mẫu liên quan đến chúng 📋
+* Delete files: Deletes all files stored in Tella 🗑️ . This is the default option.
+* Delete Connections: Deletes all your connections, and all data asociated with them (including drafts, outbox and submitted reports). [Visit the For Organizations page](/for-organizations) to discover the available server connections 📝
+* Delete Tella: Deletes the app and all the data it contains. It triggers a message asking if the user wants to uninstall Tella as well ❌.
 
 <Info title="Xóa Tella">
-:::info Delete Tella Tùy chọn Xóa Tella có thể không khả dụng trên một số điện thoại Android do hạn chế về mặt kỹ thuật. Chúng tôi đang tìm cách khắc phục sự cố này. Còn đối với iOS, không thể xóa ứng dụng bằng các lệnh lập trình. :::
+Tùy chọn Xóa Tella có thể không khả dụng trên một số điện thoại Android do hạn chế về mặt kỹ thuật. Chúng tôi đang tìm cách khắc phục sự cố này. Còn đối với iOS, không thể xóa ứng dụng bằng các lệnh lập trình.
 </Info>
 
 <Warning>
 Before triggering Quick Delete, consider [backing up you files](/features#backup-files) outside of Tella, to avoid loosing them.
 </Warning>
 
-## chỉnh sửa nhanh {/* #quick-exit */}
+## Thoát nhanh {/* #quick-exit */}
 
 Bằng cách ấn vào nút thoát ở góc trên cùng bên phải màn hình chính của Tella, người dùng Android có thể nhanh chóng đóng và khóa ứng dụng trong trường hợp khẩn cấp. Khi cài đặt thời gian khóa tự động là “ngay lập tức", ứng dụng sẽ tự động khóa ngay khi người dùng thoát ra. Tuy nhiên, việc sử dụng nút Thoát nhanh sẽ tăng thêm một lớp bảo mật và đảm bảo việc ứng dụng sẽ đóng và khóa hoàn toàn 🔒
 
@@ -333,12 +335,12 @@ To turn it on, go to **Settings ⚙️ > General > Verification mode**. Tella wi
 Verification information can identify the user and their device (for example their location, IP addresses or device ID). Only share it if doing so will not put you or others at risk.
 </Warning>
 
-### Thông tin xác thực {/* #viewing-verification-information */}
+### Viewing verification information {/* #viewing-verification-information */}
 
 To see the verification information of a file, open the file's options menu (⋮), either from a folder or while viewing the file, and select **Verification information**. While viewing the file, it can also be opened by tapping the verification information button (🛡️) in the top bar. This option is only available for files that have verification information.
 
 
-### Exit and discard verification information {/* #saving-and-sharing-verification-information */}
+### Saving and sharing verification information {/* #saving-and-sharing-verification-information */}
 
 Verification information is stored as a CSV file, with one column per field. It can be opened with any spreadsheet app (like Excel, Google Sheets or LibreOffice). The CSV file has the same name as the original file (for example, `photo.jpg` → `photo.csv`).
 
@@ -349,17 +351,17 @@ Verification information is stored as a CSV file, with one column per field. It 
 
 **File** 📂
 
-| Field                     | What it means                                                                                       | Where it comes from                                                       |
-| ------------------------- | --------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
-| Tên tệp tin               | The name of the file.                                                                               | Tella                                                                     |
-| Size                      | The size of the file.                                                                               | Tella                                                                     |
-| Format                    | The format of the file (for example, JPEG or MP4).                                                  | Tella                                                                     |
-| Created                   | The date and time when the file was first created on the device.                                    | Tella                                                                     |
-| Last modified             | The date and time the file was last modified on the device.                                         | Tella                                                                     |
-| Resolution                | The exact number of pixels that make up the image or video, for example `1920 x 1080px`.            | Read by Tella from the file.                                              |
-| Folder                    | Where the file is located in the Tella directory, for example `All files &gt; Evidence &gt; March`. | Tella's folder structure.                                                 |
-| Hàm băm tệp               | A unique number generated from the content of the file (a SHA-256 hash).                            | Calculated by Tella from the original, unencrypted file when it is saved. |
-| Verification info created | The date and time when the verification information was created on the device.                      | Tella                                                                     |
+| Field                     | What it means                                                                                 | Where it comes from                                                       |
+| ------------------------- | --------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| Tên tệp tin               | The name of the file.                                                                         | Tella.                                                                    |
+| Size                      | The size of the file.                                                                         | Tella.                                                                    |
+| Format                    | The format of the file (for example, JPEG or MP4).                                            | Tella.                                                                    |
+| Created                   | The date and time when the file was first created on the device.                              | Tella.                                                                    |
+| Last modified             | The date and time the file was last modified on the device.                                   | Tella.                                                                    |
+| Resolution                | The exact number of pixels that make up the image or video, for example `1920 x 1080px`.      | Read by Tella from the file.                                              |
+| Folder                    | Where the file is located in the Tella directory, for example `All files > Evidence > March`. | Tella's folder structure.                                                 |
+| Hàm băm tệp               | A unique number generated from the content of the file (a SHA-256 hash).                      | Calculated by Tella from the original, unencrypted file when it is saved. |
+| Verification info created | The date and time when the verification information was created on the device.                | Tella.                                                                    |
 
 **Device** 📱
 
@@ -394,7 +396,7 @@ Permissions: requires precise location permission and location turned on. Withou
 | -------------------- | ---------------------------------------------------------------------------------------------------------- | -------------------------- |
 | Nhà cung cấp vị trí  | How the location was obtained: GPS (satellites) or network (Wi-Fi and cell towers, usually less accurate). | Android location services. |
 | Latitude / Longitude | The coordinates of the device, in degrees.                                                                 | Android location services. |
-| Độ cao:              | The altitude of the device, in meters.                                                                     | Android location services. |
+| Độ cao               | The altitude of the device, in meters.                                                                     | Android location services. |
 | Accuracy             | The estimated accuracy of the location, in meters. The smaller the number, the more precise the location.  | Android location services. |
 | Speed                | Tốc độ di chuyển của thiết bị tính bằng mét trên giây.                                                     | Android location services. |
 | Location recorded at | The date and time the location was measured.                                                               | Android location services. |
@@ -413,7 +415,7 @@ On the Verification information screen, fields without a value show **Not Availa
 </Info>
 
 <Info title="Liên hệ với chúng tôi">
-:::info Contact us Nếu bạn cần trợ giúp để hiểu rõ hơn về Chế độ xác minh, vui lòng liên hệ với chúng tôi 😊 :::
+Nếu bạn cần trợ giúp để hiểu rõ hơn về Chế độ xác minh, vui lòng [liên hệ với chúng tôi](/contact-us) 😊
 </Info>
 
 ## Kết nối với máy chủ {/* #connecting-to-servers */}
@@ -422,16 +424,16 @@ Người dùng có thể thu thập dữ liệu trực tiếp trong Tella, giữ
 
 Hiện tại các máy chủ có thể kết nối với Tella là:
 
-* [Tella Web](/odk)
-* [Bộ Công cụ Dữ liệu Mở (ODK)](/uwazi)
-* [Uwazi](/tella-web)
-* Google Drive
+* [Open Data Kit (ODK)](/odk)
+* [Uwazi](/uwazi)
+* [Tella Web](/tella-web)
+* [Google Drive](/g-drive)
 * [Nextcloud](/nextcloud)
 * [Dropbox](/dropbox)
 
 You can [read more about servers and how organizations have been using this feature here](/for-organizations).
 
-<Tip title="Video Hướng dẫn">
+<Tip title="Video tutorial 🎥">
 Learn more about [Connecting to Servers](/video-tutorials#server-connections) in our video tutorials.
 </Tip>
 
@@ -455,11 +457,11 @@ If any of the selected files has [verification information](#verification-mode),
 Tella will share the files unencrypted and the history of exchanged files might be visible on the app you used. We recommend using disappearing messages or deleting the messages after the other person receives them when using messaging apps (for example WhatsApp or Signal).
 </Danger>
 
-## [Máy ảnh (hình ảnh và video)]{1} {/* #camera-photos-and-videos */}
+## Máy ảnh (hình ảnh và video) {/* #camera-photos-and-videos */}
 
 Tella cung cấp một camera tích hợp để bạn có thể chụp ảnh và quay video. Tất cả phương tiện được thu thập trong Tella sẽ không thể truy cập bên ngoài, vì tất cả các tệp sẽ được mã hóa ngay khi chúng được ghi lại. Các tệp chỉ có thể truy cập bên trong Tella, sử dụng mật khẩu để mở ứng dụng. Hình ảnh và video sẽ không xuất hiện trong Thư viện của điện thoại. Trong Tella, hình ảnh và video sẽ có tên mặc định, nhưng người dùng có thể đổi tên chúng bằng nút Đổi tên. Các tệp tin cũng có thể được sắp xếp trong các thư mục. 🎤 🎧
 
-The camera offers the possibility to change the [resolution of videos](/features#select-video-resolution) before recording in order to save space: the lower the resolution, the less space the video takes, but also the lower the quality of the video. 🎥 💾
+Camera cho phép thay đổi [độ phân giải của video](/features#select-video-resolution) trước khi quay để tiết kiệm dung lượng: độ phân giải càng thấp thì video sẽ chiếm ít dung lượng hơn, nhưng chất lượng video cũng thấp hơn. 🎥 💾
 
 The camera also offers the following options:
 - **Flash**: choose between on, off, or auto.
@@ -473,21 +475,21 @@ Bạn có thể dễ dàng chọn độ phân giải video mong muốn trên Tel
 - Độ phân giải cao nhất
 - Độ phân giải cao (1080p)
 - Độ phân giải trung bình (720p)
-- Độ phân giải thấp (420p)
+- Độ phân giải thấp (480p)
 
 Độ phân giải video đề cập đến số lượng pixel trong mỗi khung hình của video. Độ phân giải cao hơn, chẳng hạn như 1080p hoặc 720p, mang lại video sắc nét và chi tiết hơn. Tuy nhiên, hãy nhớ rằng video có độ phân giải cao hơn cũng có kích thước tệp lớn hơn, điều này yêu cầu nhiều dung lượng lưu trữ trên thiết bị của bạn.
 
 Điều quan trọng cần lưu ý là việc chọn độ phân giải video hiện chỉ được hỗ trợ trên thiết bị Android.
 
 
-## Audio Recorder {/* #audio-recorder */}
+## Ghi Âm {/* #audio-recorder */}
 
 Tella có tích hợp sẵn một máy ghi âm. Tất cả âm thanh được ghi lại trong Tella sẽ không thể try cập từ bên ngoài, vì tất cả các tệp sẽ được mã hóa ngay khi được ghi.Các tệp âm thanh chỉ có thể được truy cập bên trong Tella, sử dụng mã khóa để mở ứng dụng. Các bản ghi sẽ không xuất hiện trong ứng dụng Ghi Âm của điện thoại hoặc hệ thống tệp. Trong Tella, các tệp âm thanh sẽ có tên mặc định, nhưng người dùng có thể đổi tên chúng bằng nút Đổi tên. Các bản ghi âm cũng có thể được tổ chức trong các thư mục.🎤 🎧
 
 Máy ghi âm cho phép người dùng tạm dừng và tiếp tục ghi âm khi cần thiết, giữ tất cả thông tin trong cùng một tệp. Người dùng có thể thấy mức dung lượng khả dụng trong khi ghi âm, đảm bảo họ sẽ không bị hết dung lượng giữa chừng trong quá trình ghi. 📈 💾
 
 
-## [Thu thập dữ liệu ngoại tuyến]{1} {/* #offline-data-collection */}
+## Thu thập dữ liệu ngoại tuyến {/* #offline-data-collection */}
 
 Sau khi Tella được cài đặt và thiết lập trên điện thoại, nó không cần kết nối internet để thu thập dữ liệu. 📲 Kết nối Internet chỉ cần thiết khi chia sẻ tệp tin qua các ứng dụng hoặc Kết nối khác. 🌐 Nếu người dùng kết nối máy chủ, sau khi tải biểu mẫu hoặc mẫu xuống điện thoại, tất cả dữ liệu được thu thập sẽ được lưu trữ trên thanh hộp thư đi và họ có thể tải dữ liệu lên máy chủ sau khi kết nối Internet. 📩
 
