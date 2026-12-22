@@ -14,21 +14,21 @@ import {Note, Danger, Info} from '@site/src/components/Admonitions';
 
 Ngoài việc bảo vệ dữ liệu trong ứng dụng, người dùng cũng có thể kết nối với máy chủ để sao lưu dữ liệu một cách an toàn. Thông thường, đây là máy chủ do các tổ chức quản lý, nơi họ có thể tập trung dữ liệu do các tình nguyện viên hoặc nhà hoạt động thu thập trên thực địa. Những cá nhân này sử dụng Tella trên điện thoại của họ để thu thập thông tin và sau đó gửi đến tổ chức của họ.
 
-Theo các lần triển khai Tella trước, nơi người dùng tại thực địa đã thu thập dữ liệu và gửi về máy chủ của tổ chức, đã có từ 1 đến 2,000 người dùng. 📲 📡. Bạn có thể đọc các câu chuyện của người dùng [tại đây](/user-stories), hoặc bạn có thể liên hệ với chúng tôi để chúng tôi giúp bạn tìm cách tốt nhất để sử dụng Tella cho tổ chức của bạn.
+Theo các lần triển khai Tella trước, nơi người dùng tại thực địa đã thu thập dữ liệu và gửi về máy chủ của tổ chức, đã có từ 1 đến 2,000 người dùng. Bạn có thể đọc các câu chuyện của người dùng [tại đây](/user-stories), hoặc bạn có thể [liên hệ với chúng tôi](/contact-us) để chúng tôi giúp bạn tìm cách tốt nhất để sử dụng Tella cho tổ chức của bạn.
 
 Hiện tại, Tella có thể kết nối với các loại máy chủ sau:
 
-* [Bộ Công cụ Dữ liệu Mở (ODK)](/odk)
-* [Tella Web](/uwazi)
-* [Bộ Công cụ Dữ liệu mở (ODK)](/tella-web)
-* Google Drive
+* [Open Data Kit (ODK)](/odk)
+* [Uwazi](/uwazi)
+* [Tella Web](/tella-web)
+* [Google Drive](/g-drive)
 * [Nextcloud](/nextcloud)
 * [Dropbox](/dropbox)
 
 Chúng được gọi là [Kết nối](/features#connecting-to-servers) trong Tella.
 
 <Danger>
-:::danger For now, any files you submit to a connection might stored unencrypted on that server or drive (that depends on the server configuration). This means that anyone with permission to access the content of that server or drive may be able to view those files. While the connection used to submit files is secured via HTTPS, the files themselves must be decrypted to be accessed outside of the Tella vault.
+For now, any file you submit to a connection may be stored unencrypted on that server or drive (this depends on the configuration of the server or drive and is unrelated to Tella). This means that anyone with permission to access the content of that server or drive may be able to view those files. While the connection used to submit files is secured via HTTPS, the files themselves must be decrypted to be accessed outside of the Tella vault.
 
 We strongly recommend reviewing and understanding the permission model of each connection you use, in order to determine which option is safest and most appropriate for your specific use case.
 </Danger>
@@ -36,7 +36,7 @@ We strongly recommend reviewing and understanding the permission model of each c
 
 
 
-## Selecting the right type of server {/* #selecting-the-right-type-of-server */}
+## Lựa chọn loại máy chủ phù hợp {/* #selecting-the-right-type-of-server */}
 
 Sau đây là biểu đồ cơ bản, không đầy đủ để xác định xem loại nào trong ba loại máy chủ phù hợp nhất với các nhu cầu khác nhau. Đây là điểm bắt đầu tốt, nhưng bạn cũng có thể xem [video này](/video-tutorials#connections-full-video) để tìm hiểu chi tiết về từng loại máy chủ. Nếu bạn cần trợ giúp trong việc lựa chọn hoặc muốn yêu cầu một Kết Nối mới (tích hợp với loại máy chủ mới), [hãy liên hệ với chúng tôi!](/contact-us)
 
@@ -91,15 +91,15 @@ Các tổ chức sử dụng Uwazi như một cơ sở dữ liệu có thể k�
 
 
 
-### Bộ Công cụ Dữ liệu mở (ODK) {/* #open-data-kit-odk */}
+### Open Data Kit (ODK) {/* #open-data-kit-odk */}
 
 [Bộ Công cụ Dữ liệu Mở (ODK)](https://getodk.org/) là một tiêu chuẩn mở được sử dụng để thu thập dữ liệu và tạo biểu mẫu tùy chỉnh. Để kết nối với máy chủ ODK, trước tiên bạn cần tạo các biểu mẫu với những loại câu hỏi khác nhau (văn bản, ngày tháng, vị trí địa lý, phương tiện, v.v.) bằng cách sử dụng bất kỳ công cụ nào tương thích với ODK.
 
-Trên trang [Kết nối với máy chủ Bộ Công cụ Dữ liệu Mở](/odk), chúng tôi có giải thích cách tạo tài khoản, cách tìm thông tin về việc tạo biểu mẫu và cách kết nối với máy chủ từ Tella. Nếu bạn đang xem xét việc sử dụng Bộ Công cụ Dữ liệu Mở hoặc bạn cần sự trợ giúp để [triển khai](/video-tutorials#open-data-kit) phiên bản của mình, xin [liên hệ với chúng tôi](/faq#deploying-tella).
+On our [Open Data Kit server connection page](/odk) we explain how to create an account, where to find information about creating forms and how to connect to the server from Tella. You can also watch a demonstration of the ODK connection [here](/video-tutorials#open-data-kit). If you are considering using Open Data Kit or you need help to [deploy](/faq#deploying-tella) your instance, please [contact us](/contact-us).
 
 
 <Note>
-:::info Kết nối ODK không có sẵn cho Tella iOS. :::
+Kết nối ODK [không có sẵn cho Tella iOS](/features).
 </Note>
 
 <Button label="Continue reading about the Open Data Kit connection " link="/odk"/>
@@ -124,7 +124,7 @@ Users can sign-in directly to their Nextcloud account from within Tella and uplo
 
 As for all Connections in Tella, users can use most of the Nextcloud connection offline through the Draft, Outbox and Submit Later tabs.
 
-<Button label="Continue reading about the Nextcloud connection " link="Nextcloud"/>
+<Button label="Continue reading about the Nextcloud connection " link="/nextcloud"/>
 
 
 ### Dropbox {/* #dropbox */}
@@ -132,7 +132,7 @@ Users can sign-in directly to their Dropbox account from within Tella and upload
 
 As for all Connections in Tella, users can use most of the Dropbox connection offline through the Draft, Outbox and Submit Later tabs.
 
-<Button label="Continue reading about the Dropbox connection " link="Dropbox"/>
+<Button label="Continue reading about the Dropbox connection " link="/dropbox"/>
 
 <Note>
 The Dropbox connection is not available in Tella Android FOSS, because it uses closed-sourced libraries.
