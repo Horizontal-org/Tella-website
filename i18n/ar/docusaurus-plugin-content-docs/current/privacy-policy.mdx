@@ -3,6 +3,7 @@ id: privacy-policy
 title: سياسة الخصوصية
 description: سياسة الخصوصية لـ Tella
 slug: /privacy
+sidebar_position: 7
 ---
 
 import {Note, Info} from '@site/src/components/Admonitions';
@@ -10,7 +11,7 @@ import {Note, Info} from '@site/src/components/Admonitions';
 # ‫Tella - سياسة الخصوصية
 
 <Note>
-Last updated on 25 February 2025.
+Last updated on 5 October 2026.
 </Note>
 
 <Info>
@@ -73,13 +74,15 @@ You can read details about Tella's technical details and security audits on our 
 
 عندما تصل التطبيق وتستخدمه أثناء تفعيل وضع التحقق، يجمع Tella معلومات معينة تلقائيا.
 
-يجمع Tella معلومات مرتبطة بالملفات التي تنشئها من خلاله أو المعلومات التي تستوردها نحو التطبيق. قد يشمل ذلك مثلا، اسم الملف ومسار الملف على الجهاز وتاريخ ووقت آخر تعديل للملف وتاريخ ووقت توليد البيانات الوصفية وقيمة تلبيد الملف. تُعرَف هذه البيانات في الاصطلاح العام باسم "بيانات الملف الوصفية".
+Tella collects information associated with the files you create through, or import into, the App. This may include, for example, file name, the folder where the file is stored in the App, date and time the file was created and last modified in the App, and hash value of the file. Collectively, this data is known as “File Metadata”.
 
-يجمع Tella أيضا معلومات حول جهازك المحمول واتصالك بالانترنت، بما في ذلك الشركة المصنعة للجهاز ومعداته ومُعرِّفه وأبعاد الشاشة واللغة والموقع وحالة الاتصال وتوقيت الشبكة ونوع بيانات المحمول وعنوان MAC للشبكة اللاسلكية وبيانات بروتوكول الانترنت. تُعرَف هذه البيانات في الاصطلاح العام باسم "بيانات الجهاز الوصفية".
+Tella also collects information about your mobile device and internet connection, including device manufacturer, hardware, device ID (a unique identifier of the device provided by the operating system, which remains the same if the App is reinstalled), screen size, language, locale, connection status, network type, mobile data type, wireless network MAC address, and internet protocol (IP) addresses. Collectively, this data is known as “Device Metadata.”
 
-يجمع Tella أيضا معلومات تساعد على تحديد موقع الجهاز عند التقاط الملف. يشمل ذلك الموقع (بما في ذلك خطوط العرض والطول والدقة والارتفاع) ومزود الموقع وسرعة الموقع وأبراج الشبكة الخلوية التي يتصل بها جهازك. تُعرَف هذه البيانات في الاصطلاح العام باسم "بيانات الموقع الوصفية".
+Tella also collects information that helps identify the location and environment of the device when a file was captured. This includes location (including latitude, longitude, accuracy, altitude, and the time of the location reading), location provider, location speed, cell towers detected by your device, names of the Wi-Fi networks detected near your device, and, when available on the device, ambient light and temperature. Collectively, this data is known as “Location Metadata”.
 
-يتم جمع البيانات الوصفية للملف والجهاز والموقع فقط إذا اخترت ذلك من خلال تفعيل وضع التحقق أو استيراد بيانات EXIF الوصفية في إعدادات التطبيق. إذا كنت لا ترغب في أن يجمع Tella هذه المعلومات، لا تُفعِّل وضع التحقق ولا استيراد بيانات EXIF الوصفية.
+File, device and location metadata are stored encrypted in the App on your device and are not sent to the Company. They are only shared with others if you choose to do so, for example by sharing or exporting a file together with its verification information, or by sending it to a Deploying Organization (see Information you send through the App).
+
+File, device and location metadata are only collected if you opt-in by turning on Verification Mode or Preserve metadata when importing (EXIF metadata) in your App settings. If you do not want Tella to collect this information, do not activate Verification Mode nor Preserve metadata when importing.
 
 
 ### تكنولوجيات جمع المعلومات {/* #information-collection-technologies */}
@@ -93,6 +96,7 @@ You can read details about Tella's technical details and security audits on our 
 -   البوصلة الدوَّامة للجهاز.
 -   مستشعر الضوء للجهاز.
 -   مقياس الضغط الجوي للجهاز.
+-   Device temperature sensor.
 
 ## 4. المعلومات التي ترسلها عبر التطبيق {/* #4-information-you-send-through-the-app */}
 
@@ -141,10 +145,10 @@ A fully Free and Open Source version of Tella for Android that doesn't contain a
 Through the settings menu of Tella Android you can opt-out of:
 
 -   تقارير الأخطاء وتحليلات الاستخدام الافتراضية
--   جمع البيانات الوصفية إما كليا أو جزئيا عن طريق تعطيل "وضع التحقق" في إعدادات تطبيقك.
 
 Through the settings menu of Tella Android and Tella FOSS, you can opt-in to:
 - مشاركة تحليلات الاستخدام باستخدام نظامنا الذي يحفاظ على الخصوصية [Divvi Up](/security-and-privacy#analytics).
+- Metadata collection by enabling “Verification Mode” in your app settings. You can limit what is collected by not granting Tella access to your device's location, including approximate location (without it, location, cell tower and Wi-Fi information are not collected).
 
 ## 7. الوصول إلى معلوماتك الشخصية وتصحيحها {/* #7-accessing-and-correcting-your-personal-information */}
 

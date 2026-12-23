@@ -3,7 +3,9 @@ id: features
 title:  Tella အင်္ဂါရပ်များ
 description: Tella အင်္ဂါရပ်များကို အသေးစိတ် ဖော်ပြချက်။ 
 slug: /features
+sidebar_position: 1
 ---
+
 import FeaturesTable from '.././_features-table.mdx';
 import ConnectionsTable from '.././_connections-table.mdx';
 import {Note, Tip, Warning, Danger, Info} from '@site/src/components/Admonitions';
@@ -76,7 +78,7 @@ You can [continue reading about Server Connections and how organizations use Tel
 
 
 
-## Lock timeout configuration {/* #lock-timeout-configuration */}
+## လော့ခ်ကျရန် ကြာချိန် သတ်မှတ်ပေးခြင်း {/* #lock-timeout-configuration */}
 
 ပုံသေအားဖြင့် Tella သည် အသုံးပြုသူက အက်ပ်မှထွက်တိုင်း သို့မဟုတ် သင့်ဖုန်းမျက်နှာပြင် ပိတ်သွားတိုင်း ချက်ချင်း လော့ခ်ချပါမည်။ ဤဆက်တင်ကို ပြောင်းလိုပါက အသုံးပြုသူသည်
 
@@ -89,7 +91,7 @@ You can [continue reading about Server Connections and how organizations use Tel
 </Info>
 
 <Info>
-When the camera or the audio recorder are open, Tella won’t lock
+ကင်မရာ သို့မဟုတ် အသံဖမ်းစက်ကို ဖွင့်ထားစဉ် Tella လော့ခ်ကျမည် မဟုတ်ပါ
 </Info>
 
 <Tip title="Video tutorial 🎥">
@@ -136,17 +138,17 @@ While this security setting prevents brute force unlocking attempts to enter Tel
 ## မီဒီယာကို တည်းဖြတ်မည် {/* #edit-media */}
 ကျွနု်ပ်တို့သည် Tella အတွင်း မီဒီယာဖိုင်များကို တိုက်ရိုက် တည်းဖြတ်နိုင်မှုကို ထည့်ပေးရန် လုပ်ဆောင်ဆဲ ဖြစ်သည်။ မကြာမီ အသုံးပြုသူများသည် မိမိတို့၏ ဖိုင်များကို တည်းဖြတ်နိုင်ရန်အတွက် Tella ပြင်ပသို့ တင်ပို့ရန် လိုအပ်တော့မည်မဟုတ်ပါ။ Tella Android နှင့် Tella iOS တွင် ဓာတ်ပုံတည်းဖြတ်နိုင်ခြင်း (တိဖြတ်ခြင်းနှင့် လှည့်ခြင်း) ဖြင့် အစပြုထားသည်။
 
-| **Media Type** | **အင်္ဂါရပ်** | **Tella Android** | **Tella iOS** | Tella FOSS |
-| -------------- | ------------- | ----------------- | ------------- | ---------- |
-| ပုံရိပ်        | Crop          | ✔️                | ✔️            | ✔️         |
-| ပုံရိပ်        | လှည့်မည်      | ✔️                | ✔️            | ✔️         |
-| ပုံရိပ်        | Flip          | ✔️                | မရသေး         | ✔️         |
-| ပုံရိပ်        | Auto-zoom     | ✔️                | မရသေး         | ✔️         |
-| ဗီဒီယို        | Trim          | မရသေး             | ✔️            | မရသေး      |
-| ဗီဒီယို        | လှည့်မည်      | မရသေး             | ✔️            | မရသေး      |
-| အသံ            | Trim          | မရသေး             | ✔️            | မရသေး      |
+| **Media Type** | **အင်္ဂါရပ်** | **Tella Android** | **Tella iOS** | **Tella FOSS** |
+| -------------- | ------------- | ----------------- | ------------- | -------------- |
+| ပုံရိပ်        | Crop          | ✔️                | ✔️            | ✔️             |
+| ပုံရိပ်        | လှည့်မည်      | ✔️                | ✔️            | ✔️             |
+| ပုံရိပ်        | Flip          | ✔️                | မရသေး         | ✔️             |
+| ပုံရိပ်        | Auto-zoom     | ✔️                | ✔️            | ✔️             |
+| ဗီဒီယို        | Trim          | မရသေး             | ✔️            | မရသေး          |
+| ဗီဒီယို        | လှည့်မည်      | မရသေး             | ✔️            | မရသေး          |
+| အသံ            | Trim          | မရသေး             | ✔️            | မရသေး          |
 
-အသုံးပြုသူများသည် **ရုပ်ပုံများ** ဖိုင်တွဲ မှ **နောက်ထပ်** > **တည်းဖြတ်ရန်** ဖိုင်တွဲသို့ သွားခြင်းဖြင့် သို့မဟုတ် Tella တွင်ရှိသော ပုံအား ကြည့်ရှုနေစဉ် ညာဘက်အပေါ်ရှိ **တည်းဖြတ်ရန်** ခလုတ်ကို နှိပ်ခြင်းဖြင့် ဓာတ်ပုံကို တည်းဖြတ်နိုင်ပါသည်။ ပုံတည်းဖြတ်ခြင်း မျက်နှာပြင်တွင် အသုံးပြုသူများသည် ရုပ်ပုံကို နာရီလက်တံပြောင်းပြန်လှည့်ရန် မျက်နှာပြင် အောက်ခြေရှိ **လှည့်မည်** ခလုတ်ကို အသုံးပြုနိုင်သလို ရုပ်ပုံကို ဖြတ်တောက်ရန် သင့်လက်ချောင်းများကို ချုံ့၊ချဲ့၍ အဖြူရောင်ကင်းဗတ်စကို ရွှေ့ နိုင်သည်။ တည်းဖြတ်မှုများ ပြီးသောအခါ အသုံးပြုသူများသည် တည်းဖြတ်မျက်နှာပြင်၏ ညာဘက်အပေါ်ရှိ လိမ္မော်ရောင်စစ်ဆေးမှုကို နှိပ်နိုင်သည်။
+အသုံးပြုသူများသည် **ရုပ်ပုံများ** ဖိုင်တွဲ မှ **နောက်ထပ်** > **တည်းဖြတ်ရန်** ဖိုင်တွဲသို့ သွားခြင်းဖြင့် သို့မဟုတ် Tella တွင်ရှိသော ပုံအား ကြည့်ရှုနေစဉ် ညာဘက်အပေါ်ရှိ **တည်းဖြတ်ရန်** ခလုတ်ကို နှိပ်ခြင်းဖြင့် ဓာတ်ပုံကို တည်းဖြတ်နိုင်ပါသည်။
 - **Rotate**: Use the Rotate button at the bottom of the screen to rotate the image counter-clock wise.
 - **Crop**: Drap the corners of the white canvas to crop the picture.
 - **Auto-zoom**: The image will automatically zoom in and out depending on the selected canvas, to avoid loosing image quality.
@@ -175,11 +177,11 @@ Tella တွင် သိမ်းဆည်းထားသော ဖိုင်
 စက်ပစ္စည်းကို ကွန်ပျူတာတွင် ပလပ်ထိုးထားပြီး စက်ပစ္စည်းရှိ ဒေတာအားလုံးကို ခွဲခြမ်းစိတ်ဖြာရန် ဖြည်ထားလျှင်ပင် Tella ရှိ အကြောင်းအရာနှင့် ဒေတာအားလုံးသည် ဖတ်ရှုနားလည်ရန် မဖြစ်နိုင်သည့်အပြင် အသုံးဝင်မည်မဟုတ်ပါ။ ကုဒ်ဖြည်ရန် တစ်ခုတည်းသော နည်းလမ်းမှာ မှန်ကန်သော သော့ကို ထည့်သွင်းခြင်းဖြစ်ပြီး Tella တွင် သိမ်းဆည်းထားသည့် အကြောင်းအရာများကို အက်ပ်ကို သော့ဖွင့်ခြင်းဖြင့်သာ ဖတ်ရှုနိုင်မည်ဖြစ်သည်။
 
 <Danger>
-If the user’s lock is too weak, an adversary may be able to guess it and open the app on the phone; or the data could be extracted and a computer could brute-force the encryption key and decrypt the data.
+အသုံးပြုသူ၏ သော့ခလောက်သည် အလွန်အားနည်းပါက ရန်သူက ၎င်းကို ခန့်မှန်းနိုင်ပြီး ဖုန်းတွင် အက်ပ်ကိုဖွင့်နိုင်မည်ဖြစ်သည်။ သို့မဟုတ် ဒေတာကို ဖြည်ယူနိုင်ပြီး ကွန်ပျူတာဖြင့် ထပ်ခါထပ်ခါ ခန့်မှန်းစကားဝှက်များကို ဖြည့်သွင်းစမ်းသပ်ကာ စကားဝှက် ဖော်ပေးနိုင်သည်။
 </Danger>
 
 <Danger>
-If the user forgets their lock, there is no way of gaining access to the app and retrieving its content
+အသုံးပြုသူသည် မိမိ၏ သော့ခလောက်ကို မေ့သွားပါက အက်ပ်သို့ ဝင်ရောက်ခွင့်နှင့် ၎င်း၏အကြောင်းအရာကို ပြန်လည်ရယူရန် နည်းလမ်းမရှိပါ။
 </Danger>
 
 <Tip title="video tutorial 🎥">
@@ -197,14 +199,15 @@ Tella သည် အသုံးပြုသူများအား ကွန်
 Tella တွင် အသုံးပြုသူများသည်-
 
 * ဓာတ်ပုံ 📷၊ ဗီဒီယို 🎥၊ အသံဖိုင်များ 🎧 နှင့် စာရွက်စာတမ်းများ 📝 အပါအဝင် မည်သည့်ဖိုင်ကိုမဆို သိမ်းဆည်းနိုင်သည်။
-* ဖိုင်တွဲများနှင့် ဖိုင်တွဲအခွဲများ ဖန်တီးနိုင်သည်။
-    - Create folders and subfolders.
-    - Move files into folders and from one folder to another.
-* ဖိုင်များကို ဖိုင်တွဲများထဲသို့ ရွှေ့ပြီး ဖိုင်တွဲတစ်ခုမှ အခြားတစ်ခုသို့ ရွှေ့နိုင်သည်။
+* In the All Files folder:
+    - ဖိုင်တွဲများနှင့် ဖိုင်တွဲအခွဲများ ဖန်တီးနိုင်သည်။
+    - ဖိုင်များကို ဖိုင်တွဲများထဲသို့ ရွှေ့ပြီး ဖိုင်တွဲတစ်ခုမှ အခြားတစ်ခုသို့ ရွှေ့နိုင်သည်။
 * ဖိုင်များကို ၎င်းတို့၏ စက်ပစ္စည်းသို့ ထုတ်ယူနိုင်သည်။ Tella ပြင်ပရှိ ၎င်းတို့၏ စက်ပစ္စည်းတွင် သိမ်းဆည်းပြီးသည်နှင့် ဖိုင်များကို ကုဒ်ဝှက်ခြင်းမပြုတော့ဘဲ စက်ပစ္စည်းကို ရှာဖွေနေသူတိုင်း ဝင်ရောက်ကြည့်ရှုနိုင်မည်ဖြစ်သည်။
+* Save the [verification information](#saving-and-sharing-verification-information) of a file as a CSV file, stored in the same folder as the original file.
+* Import files from their device. Files are automatically encrypted when imported into Tella.
 
 <Danger>
-Importing files from the device file system into Tella makes a copy of the files into Tella. Tella will ask if you want to keep or delete the original file from your phone when importing. If you choose to keep the original file, they will be present on the device, outside of Tella and unencrypted. 🔒
+စက်ပစ္စည်း ဖိုင်စနစ်မှ ဖိုင်များကို Tella သို့ တင်သွင်းခြင်းဖြင့် Tella တွင် ဖိုင်မိတ္တူ ဖန်တီးပေးပါမည်။ တင်သွင်းသောအခါ သင့်ဖုန်းမှ မူရင်းဖိုင်ကို သိမ်းဆည်းလိုခြင်း သို့မဟုတ် ဖျက်လိုခြင်း ရှိ၊ မရှိ Tella က မေးမြန်းပါမည်။ မူရင်းဖိုင်ကို သိမ်းဆည်းရန် သင်ရွေးချယ်ပါက ၎င်းတို့သည် Tella ပြင်ပတွင်ရှိပြီး ကုဒ်ဝှက်မထားဘဲ စက်ပစ္စည်းပေါ်တွင် ရှိနေမည်ဖြစ်သည်။ 🔒
 </Danger>
 
 ## တုံ့ပြန်ချက် {/* #feedback */}
@@ -242,11 +245,28 @@ Learn more about [Collecting Evidence](video-tutorials#collecting-evidence) and 
 
 **ဆက်တင်များ** > **လုံခြုံရေး** တွင် Tella သို့ ဓာတ်ပုံများနှင့် ဗီဒီယိုများကို တင်သွင်းသည့်အခါ ဖိုင်၏ မက်တာဒေတာကို ထိန်းသိမ်းရန် သို့မဟုတ် ဖျက်ရန် အသုံးပြုသူများတွင် ရွေးချယ်ခွင့်ရှိသည်။ ဖိုင်များ၏ EXIF ​​မက်တာဒေတာတွင် ဖိုင်ကိုဖန်တီးခဲ့သည့် အချိန်၊ ကင်မရာဆက်တင်များ သို့မဟုတ် စက်ပစ္စည်း၏ တည်နေရာအကြောင်း အချက်အလက်များ ပါဝင်နိုင်ပါသည်။
 
+On iOS, this setting also applies to photos and videos taken with the Tella camera: their location is only saved if Preserve metadata is turned on.
+
 ## ကိုယ်ရေးလုံခြုံမှုကို ထိန်းသိမ်းထားသော အချက်အလက်ခွဲခြမ်းစိတ်ဖြာခြင်း (ရွေးချယ်ရန်) {/* #privacy-preserving-analytics */}
 Android အသုံးပြုသူများသည် Tella ကို ပိုမိုကောင်းမွန်စေရန်အတွက် ခွဲခြမ်းစိတ်ဖြာမှုများကို မျှဝေပေးရန် ရွေးချယ်နိုင်သည်။ အချက်အလက်အားလုံးကို အမည်မဖော်ဘဲ စုပေါင်းမည်ဖြစ်ပြီး အသုံးပြုသူတစ်ဦးစီနှင့် လုံးဝ ဆက်စပ်နိုင်မည် မဟုတ်ပါ။ ကျွနု်ပ်တို့ အသုံးပြုသော စနစ်နှင့် ကျွနု်တို့ စုစည်းရယူသော ကိန်းဂဏန်းများအကြောင်း နည်းပညာဆိုင်ရာ အချက်အလက်များ သိရှိလိုပါက [လုံခြုံရေးနှင့် ကိုယ်ရေးလုံခြုံမှု စာမျက်နှာ၏ ခွဲခြမ်းစိတ်ဖြာချက်များ အပိုင်း](/security-and-privacy#analytics) ကို ဝင်ကြည့်ပါ။
 
 ## Tella တွင် ဖိုင်များကို ဖွင့်ပါ {/* #open-files-in-tella */}
-ရုပ်ပုံများ၊ ဗီဒီယိုများ၊ PDF များနှင့် အသံများကို Tella တွင် ရုပ်ပုံအဖြစ် မြင်နိုင်သည်။ 📱📄
+Any type of file can be imported into Tella and stored encrypted. The following file types can also be opened inside Tella: 📱📄
+
+| Type      | Android                                  | iOS                                                              |
+| --------- | ---------------------------------------- | ---------------------------------------------------------------- |
+| Images    | JPG, PNG, GIF, BMP, WEBP                 | JPG, PNG, GIF, HEIC                                              |
+| Videos    | MP4, MOV, M4V, 3GP, MKV, WEBM, AVI, MPEG | MP4, MOV                                                         |
+| အသံ       | MP3, M4A, AAC, WAV, AMR, FLAC, OGG       | MP3, M4A, WAV                                                    |
+| Documents | PDF                                      | PDF, Word, Excel, PowerPoint, Pages, Numbers, Keynote, text, CSV |
+
+<Info>
+On iOS, Tella uses the viewers built into iOS, so other formats supported by iOS may also open. Whether a video or audio file plays can also depend on how it was encoded and on the device.
+</Info>
+
+<Warning>
+For file types that cannot be opened in Tella, your device may automatically prompt you to open the files in a third-party app. Opening it with a third-party app may save the file outside of Tella's encrypted container and undermine Tella's protection of the file.
+</Warning>
 
 ## အသွင်ပြောင်းခြင်း {/* #camouflage */}
 
@@ -258,7 +278,7 @@ Tella Android တွင် Tella ကို နည်းလမ်းနှစ်�
 ယခုချိန်တွင် Apple App Store ရှိ ကန့်သတ်ချက်များကြောင့် Tella Android တွင် ရရှိနိုင်သည့် အသွင်ပြောင်းထားသော အင်္ဂါရပ်များကို iOS အတွက် ပံ့ပိုးမထားပါ။
 
 <Danger>
-The name "Tella" and its icon will remain visible in the Android settings. This means that camouflage will not protect against an individual _actively_ looking for Tella on the phone or conducting an in-depth analysis of the device. 🔒👀
+"Tella" အမည်နှင့် ၎င်း၏အိုင်ကွန်ကို Android ဆက်တင်များတွင် မြင်တွေ့နေရပါမည်။ ဆိုလိုသည်မှာ တစ်စုံတစ်ဦးက ဖုန်းပေါ်တွင် Tella ကို _စေ့စေ့စပ်စပ်_ ရှာဖွေခြင်း သို့မဟုတ် စက်ပစ္စည်း၏ အတွင်းကျကျ ပိုင်းခြားစိတ်ဖြာခြင်းတို့ လုပ်ဆောင်ပါက အသွင်ပြောင်းခြင်းက ကာကွယ်ပေးမည် မဟုတ်ပါ။ 🔒👀
 </Danger>
 
 <Info>
@@ -287,12 +307,12 @@ Learn more about [Camouflaging Tella](/video-tutorials#camouflaging-tella) in ou
 
 သုံးစွဲသူများသည် အမြန်ဖျက်ရန် ခလုတ်ကို နှိပ်ရုံဖြင့် Tella အတွင်းရှိ ထိရှလွယ်သော ဒေတာများကို စက္ကန့်အနည်းငယ်အတွင်း ဖယ်ရှားနိုင်စေပါသည်။ အရေးပေါ်အခြေအနေများတွင် Tella မှ အချက်အလက်များကို အမြန်ဖျက်ရန်အတွက် အသုံးပြုသူသည် ပင်မစခရင်တွင် လျှောခလုတ်တစ်ခုဖွင့်ရန် ရွေးချယ်နိုင်သည့် **ဆက်တင်များ** > **လုံခြုံရေး** > **အမြန်ဖျက်ရန်** တွင် အမြန်ဖျက်ရန်ကို သတ်မှတ်ထားနိုင်သည်။ ဖွင့်ထားပါက ဤအင်္ဂါရပ်ကို အသုံးပြုသည့်အခါ ဖျက်ပစ်မည့်ဒေတာကို အသုံးပြုသူက အတိအကျ ရွေးချယ်နိုင်သည်။ ရရှိနိုင်သော ရွေးချယ်မှုများမှာ -
 
-* အခန်းကို ဖျက်ပါ- Tella တွင် သိမ်းဆည်းထားသော ဖိုင်အားလုံးကို ဖျက်ပေးသည် 🗑️
-* မူကြမ်းနှင့် တင်သွင်းပြီးသော ဖောင်များကို ဖျက်ပါ- ချိတ်ဆက်ထားသော Open Data Kit (ODK) ဆာဗာအားလုံးမှ မူကြမ်းများနှင့် တင်သွင်းပြီးသော ဖောင်များကို ဖျက်ပေးသည် 📝
-* ဆာဗာဆက်တင်များကို ဖျက်ပါ- ဆာဗာချိတ်ဆက်မှုအားလုံး၊ ၎င်းတို့နှင့် ဆက်စပ်နေသော ဖောင်များ သို့မဟုတ် ပုံစံပြားများ အားလုံးကို ဖျက်ပေးသည် 📋
+* Delete files: Deletes all files stored in Tella 🗑️ . This is the default option.
+* Delete Connections: Deletes all your connections, and all data asociated with them (including drafts, outbox and submitted reports). [Visit the For Organizations page](/for-organizations) to discover the available server connections 📝
+* Delete Tella: Deletes the app and all the data it contains. It triggers a message asking if the user wants to uninstall Tella as well ❌.
 
 <Info title="Tella ကိုဖျက်ပါ">
-The Delete Tella option might not be available on some Android phones due to technical limitations. We are working on a fix for this issue. For iOS it is not possible to programmatically delete an app, so the Delete Tella option is not available.
+နည်းပညာဆိုင်ရာ ကန့်သတ်ချက်များကြောင့် Android ဖုန်းအချို့တွင် Tella ကို ဖျက်ပါ ရွေးချယ်မှုကို မရနိုင်ပါ။ ဤပြဿနာကို ဖြေရှင်းရန် ကျွန်ုပ်တို့ လုပ်ဆောင်နေပါသည်။ iOS တွင် အက်ပ်တစ်ခုကို ပရိုဂရမ်ဖြင့် ဖျက်၍ မရပါ။
 </Info>
 
 <Warning>
@@ -307,43 +327,96 @@ iOS တွင် အက်ပ်တစ်ခုကို အသုံးပြ�
 
 ## အတည်ပြုမုဒ် {/* #verification-mode */}
 
-Tella ဆက်တင်များတွင် သုံးစွဲသူများသည် "အတည်ပြုမုဒ်" ကို ဖွင့်နိုင်ပါသည် ✅
+When activated, every time a user takes a photo or a video, or records audio, Tella automatically captures verification information (file metadata). This verification information can be used to corroborate evidence, cross-check with other facts known about the event or about the area where it was captured.
 
-၎င်းမုဒ်ကို ဖွင့်ထားချိန်တွင် အသုံးပြုသူတစ်ဦးက ဓာတ်ပုံ သို့မဟုတ် ဗီဒီယို ရိုက်သည့်အခါတိုင်း သို့မဟုတ် အသံဖမ်းသည့်အခါတိုင်း Tella သည် အတည်ပြုခြင်းဆိုင်ရာ အချက်အလက်များ (ဖိုင်မက်တာဒေတာ) ကို အလိုအလျောက် ဖမ်းယူပါသည်။ ဤအတည်ပြုခြင်းဆိုင်ရာ အချက်အလက်ကို ဖမ်းယူရိုက်ကူးခဲ့သည့် ဖြစ်ရပ် သို့မဟုတ် တည်နေရာအကြောင်း သိရှိထားသည့် အခြားအချက်အလက်များနှင့် အပြန်အလှန် စစ်ဆေးရန် ပူးပေါင်း သက်သေအထောက်အထားများအဖြစ် အသုံးပြုနိုင်သည်။ ဖိုင်ကို စက်တွင် သိမ်းဆည်းသည့်အခါ သို့မဟုတ် ပြင်ပအဖွဲ့အစည်းအက်ပ်များမှတစ်ဆင့် မျှဝေသည့်အခါ အတည်ပြုခြင်းဆိုင်ရာ အချက်အလက်များကို သီးခြားဖိုင်တစ်ခုအဖြစ် ထည့်သွင်းဖော်ပြပါမည်။ ဖိုင်ဖော်မတ်သည် .CSV ဖြစ်ပြီး ကော်လံများအလိုက် မက်တာဒေတာ အချက်အလက်များ ပါဝင်သည်။ ဤဖိုင်ကို (Excel၊ Google Spreadsheets သို့မဟုတ် Open Office ကဲ့သို့) စာရင်းဇယား အက်ပ်တစ်ခုခုဖြင့် ဖွင့်နိုင်သည်။
+To turn it on, go to **Settings ⚙️ > General > Verification mode**. Tella will ask for permission to access the device's location. Verification information is only collected for files captured with Tella's camera and audio recorder while verification mode is on. It is not collected for files imported from the device.
 
-<Info title="ကျွန်တော်တို့ကို ဆက်သွယ်ပါ">
-If you need help to better understand Verification Mode, feel free to contact us 😊
+<Warning>
+Verification information can identify the user and their device (for example their location, IP addresses or device ID). Only share it if doing so will not put you or others at risk.
+</Warning>
+
+### Viewing verification information {/* #viewing-verification-information */}
+
+To see the verification information of a file, open the file's options menu (⋮), either from a folder or while viewing the file, and select **Verification information**. While viewing the file, it can also be opened by tapping the verification information button (🛡️) in the top bar. This option is only available for files that have verification information.
+
+
+### Saving and sharing verification information {/* #saving-and-sharing-verification-information */}
+
+Verification information is stored as a CSV file, with one column per field. It can be opened with any spreadsheet app (like Excel, Google Sheets or LibreOffice). The CSV file has the same name as the original file (for example, `photo.jpg` → `photo.csv`).
+
+- **Save it inside Tella**: on the Verification information screen, tap **Save as CSV**. The CSV is saved, encrypted, in the same folder as the original file, and can be attached to reports and connections like any other file. The CSV stays linked to the original file: if the original file is deleted, its CSV is deleted too.
+- **Share it or export it to the device**: when sharing or exporting files that have verification information, Tella asks whether to include it. Choose **Share files + verification information** to include the CSV, or **Share files only** to leave it out. When exporting to the device with verification information, Tella also saves the CSV inside Tella, if it wasn't saved before.
+
+### What information is collected {/* #what-information-is-collected */}
+
+**File** 📂
+
+| Field                     | What it means                                                                                 | Where it comes from                                                       |
+| ------------------------- | --------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| ဖိုင်နာမည်                | The name of the file.                                                                         | Tella.                                                                    |
+| Size                      | The size of the file.                                                                         | Tella.                                                                    |
+| Format                    | The format of the file (for example, JPEG or MP4).                                            | Tella.                                                                    |
+| Created                   | The date and time when the file was first created on the device.                              | Tella.                                                                    |
+| Last modified             | The date and time the file was last modified on the device.                                   | Tella.                                                                    |
+| Resolution                | The exact number of pixels that make up the image or video, for example `1920 x 1080px`.      | Read by Tella from the file.                                              |
+| Folder                    | Where the file is located in the Tella directory, for example `All files > Evidence > March`. | Tella's folder structure.                                                 |
+| ဖိုင် hash                | A unique number generated from the content of the file (a SHA-256 hash).                      | Calculated by Tella from the original, unencrypted file when it is saved. |
+| Verification info created | The date and time when the verification information was created on the device.                | Tella.                                                                    |
+
+**Device** 📱
+
+| Field                 | What it means                                                                                                                                              | Where it comes from                                                                                                         |
+| --------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| ထုတ်လုပ်သူ            | စက်ထုတ်လုပ်သူ အမည်။                                                                                                                                        | Android system information.                                                                                                 |
+| Model                 | The exact model of the device, including the manufacturer's name.                                                                                          | Android system information.                                                                                                 |
+| စက် ID                | A unique identifier of the device. It stays the same if Tella is deleted and reinstalled, and it is different for Tella and Tella FOSS on the same device. | Provided by Android (Android ID).                                                                                           |
+| မျက်နှာပြင် အရွယ်အစား | The size of the screen's diagonal, in inches.                                                                                                              | Calculated from the screen's resolution and pixel density, so it may differ slightly from the manufacturer's specification. |
+| Wi-Fi MAC address     | A unique identifier for the device's Wi-Fi connector.                                                                                                      | Android. On recent Android versions apps can no longer access this value, so this field can be empty.                       |
+| ဘာသာစကား              | The language used by Tella: the language selected in Tella's settings or, if none was selected, the language of the device.                                | Tella and Android language settings.                                                                                        |
+| Region                | The country or region the device is set to, as a country code.                                                                                             | Android region settings.                                                                                                    |
+
+**Network** 📶
+
+Permissions: Cell info requires location permission (precise or approximate). Wi-Fi info requires precise location permission and location turned on. Without them, these fields are not available.
+
+| Field                       | What it means                                                                                                                                                                                          | Where it comes from               |
+| --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------- |
+| Connection status           | Whether the device was connected to the internet.                                                                                                                                                      | Android connectivity information. |
+| Connected to                | Whether the device was connected through Wi-Fi or a cellular network (mobile data).                                                                                                                    | Android connectivity information. |
+| Mobile network type         | If the device was connected through mobile data, the type of mobile network (for example, LTE or 3G).                                                                                                  | Android telephony information.    |
+| IPv4 address / IPv6 address | The IP addresses assigned to the device's network connections. These are usually local addresses (for example, assigned by the Wi-Fi router or a VPN), not the public IP address seen on the internet. | The device's network interfaces.  |
+| Nearby cell towers          | The identifiers (country code, network code and cell ID) of the cell towers detected by the device.                                                                                                    | Android telephony information.    |
+| Nearby Wi-Fi networks       | The names of the Wi-Fi networks detected near the device.                                                                                                                                              | A Wi-Fi scan made by Tella.       |
+
+**Location** 📍
+
+Permissions: requires precise location permission and location turned on. Without them, these fields are not available.
+
+| Field                 | What it means                                                                                              | Where it comes from        |
+| --------------------- | ---------------------------------------------------------------------------------------------------------- | -------------------------- |
+| တည်နေရာ ထောက်ပံ့ပေးသူ | How the location was obtained: GPS (satellites) or network (Wi-Fi and cell towers, usually less accurate). | Android location services. |
+| Latitude / Longitude  | The coordinates of the device, in degrees.                                                                 | Android location services. |
+| အမြင့်                | The altitude of the device, in meters.                                                                     | Android location services. |
+| Accuracy              | The estimated accuracy of the location, in meters. The smaller the number, the more precise the location.  | Android location services. |
+| Speed                 | စက်ပစ္စည်းသည် တစ်စက္ကန့်လျှင် မီတာဖြင့် သွားလာနိုင်သော အမြန်နှုန်း။                                        | Android location services. |
+| Location recorded at  | The date and time the location was measured.                                                               | Android location services. |
+
+**Environment** 🌡️
+
+| Field               | What it means                                                               | Where it comes from              |
+| ------------------- | --------------------------------------------------------------------------- | -------------------------------- |
+| Ambient temperature | The temperature around the device.                                          | The device's temperature sensor. |
+| Light level         | The amount of light around the device detected by its light sensor, in lux. | The device's light sensor.       |
+
+<Info>
+Some fields may not be available depending on the device, the permissions that you have chosen to give Tella, the device settings and the location circumstances. For example, the location may not be available indoors, and many devices don't have a temperature sensor.
+
+On the Verification information screen, fields without a value show **Not Available**. In the CSV, they are left empty, and if there is no location, cell or Wi-Fi information, those columns are not included.
 </Info>
 
-Tella မှ ဖမ်းယူထားသော မက်တာဒေတာအပိုင်းတစ်ခုစီ၏ စာရင်းကို အောက်တွင် ဖော်ပြထားသည်-
-
-**ဖိုင်အကြောင်း အချက်အလက်**
-
-* ဖိုင်လမ်းကြောင်း- Tella လမ်းညွှန်တွင် ဖိုင်တည်ရှိခဲ့သည့် နေရာ 📂
-* ဖိုင်ဟက်ရှ်- ဖိုင်ကို ခွဲခြားသတ်မှတ်ရန် သီးခြားနံပါတ်တစ်ခု 🔍
-* ဖိုင် မွမ်းမံချိန်- စက်ပစ္စည်းပေါ်တွင် ဖိုင်ကို နောက်ဆုံးမွမ်းမံခဲ့သည့် နေ့စွဲနှင့် အချိန် 📅
-
-**စက်ပစ္စည်းအကြောင်း အချက်အလက်**
-
-* ထုတ်လုပ်သူ- စက်ပစ္စည်း ထုတ်လုပ်သူအမည် 📱
-* ဟာ့ဒ်ဝဲ- စက်ပစ္စည်း၏ မော်ဒယ်အတိအကျ 💻
-* စက်ပစ္စည်း ID- Android စက်ပစ္စည်းကို ဖော်ပြသည့် သီးခြားနံပါတ်တစ်ခု 🆔
-* စခရင် အရွယ်အစား- စက်ပစ္စည်း၏ စခရင် အရွယ်အစား အတိအကျ 📏
-* ဘာသာစကား- စက်ပစ္စည်း၏ လည်ပတ်မှုစနစ်တွင် သတ်မှတ်ထားသော ဘာသာစကား 🌐
-* တည်နေရာ- စက်ပစ္စည်းတွင် သတ်မှတ်ထားသော ပထဝီဝင်ဒေသ 🌍
-* ချိတ်ဆက်မှုအခြေအနေ- စက်ပစ္စည်းကို အင်တာနက် ချိတ်ဆက်ထားခြင်း သို့မဟုတ် အင်တာနက် ချိတ်ဆက်မှု ပြတ်တောက်နေခြင်း ရှိ၊ မရှိ 📶
-* ကွန်ရက်အမျိုးအစား- စက်ပစ္စည်းကို အင်တာနက် ချိတ်ဆက်ထားလျှင် ချိတ်ဆက်ထားသည့် ကွန်ရက်သည် WiFi ကွန်ရက် သို့မဟုတ် ဆယ်လူလာကွန်ရက်ဖြစ်ကြောင်း ခွဲခြားသတ်မှတ်ပေးပါသည် 📲
-* Wi-Fi MAC- စက်ပစ္စည်း၏ Wi-Fi ချိတ်ဆက်ကိရိယာအတွက် သီးသန့်အမှတ်အသားတစ်ခု 🔍
-* IPv4- စက်ပစ္စည်း၏ အင်တာနက်ချိတ်ဆက်မှုကို ခွဲခြားသတ်မှတ်သည့် သီးခြားလိပ်စာတစ်ခု🔗
-* IPv6- စက်ပစ္စည်း၏ အင်တာနက်ချိတ်ဆက်မှုကို ခွဲခြားသတ်မှတ်ပေးသည့် လက်တလော အမှတ်အသားတစ်ခု 🔗
-
-**ဖိုင် ဖန်တီးခဲ့သည့် ပတ်ဝန်းကျင်အကြောင်း အချက်အလက်**
-
-* တည်နေရာ- လတ္တီတွဒ်နှင့် လောင်ဂျီတွဒ် တည်နေရာအမှတ်များ၊ အမြင့်ပေ မီတာ၊ မီတာဖြင့် တိုင်းတာခြင်း၏ တိကျမှုနှင့် အချိန်တို့အပါအဝင် စက်၏ တည်နေရာအတိအကျ။ 🌍
-* တည်နေရာပံ့ပိုးသူ- စက်ပစ္စည်းတည်နေရာကို သတ်မှတ်ပုံ 📍
-* တည်နေရာအမြန်နှုန်း- စက်ပစ္စည်းရွေ့လျားနေသည့် အမြန်နှုန်း 🚀
-* ဆယ်လူလာအချက်အလက်- စက်နှင့်ချိတ်ဆက်ထားသည့် ဆဲလ်တာဝါတိုင်အားလုံး၏ ခွဲခြားသတ်မှတ်နံပါတ်များ 📡
-* ဝိုင်ဖိုင် အချက်အလက်- စက်၏ အနီးတစ်ဝိုက်ရှိ ဝိုင်ဖိုင်ကွန်ရက်အားလုံး၏ အမည် 🔍
+<Info title="ကျွန်တော်တို့ကို ဆက်သွယ်ပါ">
+အတည်ပြုမုဒ်ကို ပိုမိုကောင်းမွန်စွာ နားလည်ရန် အကူအညီ လိုအပ်ပါက [ကျွန်ုပ်တို့ထံ လွတ်လပ်စွာ ဆက်သွယ်နိုင်ပါသည်](/contact-us) 😊
+</Info>
 
 ## ဆာဗာများသို့ ချိတ်ဆက်ခြင်း {/* #connecting-to-servers */}
 
@@ -351,9 +424,9 @@ Tella မှ ဖမ်းယူထားသော မက်တာဒေတာအ
 
 လက်ရှိတွင် Tella သို့ ချိတ်ဆက်နိုင်သော ဆာဗာများမှာ-
 
-* [Tella ဝဘ်](/odk)
-* [Open Data Kit (ODK)](/uwazi)
-* [Uwazi](/tella-web)
+* [Open Data Kit (ODK)](/odk)
+* [Uwazi](/uwazi)
+* [Tella ဝဘ်](/tella-web)
 * [Google Drive](/g-drive)
 * [Nextcloud](/nextcloud)
 * [Dropbox](/dropbox)
@@ -378,18 +451,24 @@ This feature is available on Tella Android, Tella iOS, and Tella Desktop.
 ## Share button {/* #share-button */}
 To share information with other apps, users can select the file or files they want to share and press the Share button. Tella will prompt the list of available apps on the phone and users can choose the app they want to share the file(s) with.
 
+If any of the selected files has [verification information](#verification-mode), Tella asks whether to include it as a CSV file or to share only the files.
+
 <Danger>
 Tella will share the files unencrypted and the history of exchanged files might be visible on the app you used. We recommend using disappearing messages or deleting the messages after the other person receives them when using messaging apps (for example WhatsApp or Signal).
 </Danger>
 
-## Camera (photos and videos) {/* #camera-photos-and-videos */}
+## ကင်မရာ (ဓာတ်ပုံများနှင့် ဗီဒီယိုများ) {/* #camera-photos-and-videos */}
 
 Tella သည် ဓာတ်ပုံနှင့် ဗီဒီယိုများ ရိုက်ကူးနိုင်သည့် ကင်မရာကို အသင့် ထည့်သွင်းပေးထားသည်။ စတင်ရိုက်ကူးချိန်မှစ၍ ဖိုင်အားလုံးကို ကုဒ်ဝှက်ထားခြင်းကြောင့် Tella အတွင်းရှိ စုဆောင်းထားသော မီဒီယာအားလုံးကို ပြင်ပမှ ဝင်ရောက်ကြည့်ရှုနိုင်မည် မဟုတ်ပါ။ သော့အသုံးပြု၍ အက်ပ်ကို ဖွင့်ပြီးမှသာ Tella အတွင်းရှိ ဖိုင်များကို ဝင်ရောက်ကြည့်ရှုနိုင်ပါမည်။ ဓာတ်ပုံနှင့် ဗီဒီယိုများသည် ဖုန်း၏ ပုံပြခန်းတွင် ပေါ်မည်မဟုတ်ပါ။ Tella တွင် ဓာတ်ပုံနှင့် ဗီဒီယိုများသည် မူရင်းအမည် ရှိမည်ဖြစ်သော်လည်း အသုံးပြုသူများသည် အမည်ပြောင်းခလုတ်ကို အသုံးပြု၍ ၎င်းတို့ကို အမည်ပြောင်းနိုင်ပါသည်။ ဖိုင်များကို ဖိုင်တွဲများဖြင့်လည်း စနစ်တကျ စီစဉ်သတ်မှတ်နိုင်သည်။ 📷
 
-နေရာယူမှု သက်သာစေရန် ကင်မရာသည် မရိုက်ကူးမီ ဗီဒီယိုများ၏ ကြည်လင်ပြတ်သားမှုကို ပြောင်းခွင့်ပေးပါသည် - ကြည်လင်ပြတ်သားမှု နည်းပါးလေ၊ ဗီဒီယိုအတွက် နေရာယူမှု နည်းပါးလေဖြစ် သော်လည်း ဗီဒီယို၏ အရည်အသွေးလည်း လျော့ကျလေဖြစ်သည်။ 🎥 💾
+နေရာယူမှု သက်သာစေရန် ကင်မရာသည် မရိုက်ကူးမီ [ဗီဒီယိုများ၏ ကြည်လင်ပြတ်သားမှု](/features#select-video-resolution)ကို ပြောင်းခွင့်ပေးပါသည် - ကြည်လင်ပြတ်သားမှု နည်းပါးလေ၊ ဗီဒီယိုအတွက် နေရာယူမှု နည်းပါးလေဖြစ် သော်လည်း ဗီဒီယို၏ အရည်အသွေးလည်း လျော့ကျလေဖြစ်သည်။ 🎥 💾
 
-ကျွန်ုပ်တို့သည် အပြည့်အဝ ပွင့်လင်းရင်းမြစ် CameraX ရင်းမြစ်သိုလှောင်မှုကို အသုံးပြုသည့် [Tella-FOSS](/faq#is-tella-available-on-f-droid) တွင် ကင်မရာ၏ အင်္ဂါရပ်အချို့ ဖြစ်သော (ချုံ့ချဲ့ခြင်း၊ ကင်မရာ အလှည့်အပြောင်း၊ ဖလက်ရှ်မီး၊ ဇယားကွက် ခွင့်ပြုမှုများ၊ဗီဒီယို ကြည်လင်ပြတ်သားမှုကို ပြောင်းလဲခြင်း) တို့ မပါဝင်ပါ။
-
+The camera also offers the following options:
+- **Flash**: choose between on, off, or auto.
+- **Grid**: shows a grid overlay to help frame and align photos and videos.
+- **Aspect**: choose the photo aspect ratio: 3:4, 9:16, 1:1 or Full.
+- **Zoom**: pinch to zoom in or out before taking a photo or recording a video. You can also use the zoom presets (.5x, 1x and 2x, depending on the device's lenses) or the zoom dial, with at least 5x zoom on supported devices. The zoom level is kept when switching between photo and video.
+- **Switch camera**: switch between the front and back cameras.
 
 ## ဗီဒီယို ကြည်လင်ပြတ်သားမှုကို ရွေးပါ {/* #select-video-resolution */}
 ဗွီဒီယိုရိုက်ကူးသည့် စခရင်သို့ သွားပြီး ဆက်တင်များ ခလုတ်ကို နှိပ်ခြင်းဖြင့် Tella ပေါ်ရှိ သင်အလိုရှိသော ဗီဒီယိုကြည်လင်ပြတ်သားမှုကို အလွယ်တကူ ရွေးချယ်နိုင်သည်။ ရရှိနိုင်သော ရွေးချယ်မှုများတွင် -

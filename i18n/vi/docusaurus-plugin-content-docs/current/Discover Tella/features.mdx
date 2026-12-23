@@ -3,7 +3,9 @@ id: features
 title: Các tính năng của Tella
 description: Mô tả chi tiết về các tính năng của Tella.
 slug: /features
+sidebar_position: 1
 ---
+
 import FeaturesTable from '.././_features-table.mdx';
 import ConnectionsTable from '.././_connections-table.mdx';
 import {Note, Tip, Warning, Danger, Info} from '@site/src/components/Admonitions';
@@ -47,7 +49,7 @@ If the user hard exit Tella (for example by using [Quick Exit](#quick-exit) or m
 If [verification mode](/features#verification-mode) is turned on, background encryption is automatically disabled to make sure that all file metadata is captured at the same time as the photo, video, or audio file is saved.
 </Info>
 
-## Backups (to another Tella or to a server) {/* #backup-files */}
+## Backup files {/* #backup-files */}
 Tella stores all the information locally in your phone. If you delete your files (for example using [quick delete](/features#quick-delete) or if you uninstall Tella), your files cannot be restored unless you have backed them up outside of your Tella Vault.
 
 We offer several alternatives to backup files, so you can safely delete files from Tella and import those back in, but the backup process is manual, for the moment. Please [contact us](/contact-us) if you have questions.
@@ -76,7 +78,7 @@ You can [continue reading about Server Connections and how organizations use Tel
 
 
 
-## Lock timeout configuration {/* #lock-timeout-configuration */}
+## Cài đặt thời gian tự động khóa {/* #lock-timeout-configuration */}
 
 Theo cài đặt mặc định, Tella sẽ khóa ngay lập tức mỗi khi người dùng thoát khỏi ứng dụng hoặc khi màn hình điện thoại tắt. Nếu muốn thay đổi cài đặt này, người dùng có thể thực hiện bằng cách vào
 
@@ -85,11 +87,11 @@ Cài đặt ⚙️ > Bảo mật > Tự động khóa.
 Các tùy chọn có sẵn là 1 phút, 5 phút, 30 phút và 1 tiếng. ⏱️
 
 <Info>
-Hãy sử dụng tính năng này một cách cẩn thận vì nếu Tella được mở khóa, thì dữ liệu sẽ không được bảo vệ và bất kỳ ai cũng có thể xem tất cả thông tin bên trong Tella. 
+Hãy sử dụng tính năng này một cách cẩn thận vì nếu Tella được mở khóa, thì dữ liệu sẽ không được bảo vệ và bất kỳ ai cũng có thể xem tất cả thông tin bên trong Tella.
 </Info>
 
 <Info>
-When the camera or the audio recorder are open, Tella won’t lock
+Khi camera hoặc máy ghi âm được mở, Tella sẽ không khóa
 </Info>
 
 <Tip title="Video tutorial 🎥">
@@ -136,15 +138,15 @@ While this security setting prevents brute force unlocking attempts to enter Tel
 ## Chỉnh sửa Phương tiện {/* #edit-media */}
 We are in the process of adding the ability to edit media files directly within Tella's encrypted container, so users don't longer need to export their files outside Tella for editing those.
 
-| **Media Type** | **Tính năng** | **Tella Android** | **Tella iOS** | Tella FOSS |
-| -------------- | ------------- | ----------------- | ------------- | ---------- |
-| Hình ảnh       | Crop          | ✔️                | ✔️            | ✔️         |
-| Hình ảnh       | Xoay          | ✔️                | ✔️            | ✔️         |
-| Hình ảnh       | Flip          | ✔️                | Chưa có       | ✔️         |
-| Hình ảnh       | Auto-zoom     | ✔️                | Chưa có       | ✔️         |
-| Video          | Trim          | Chưa có           | ✔️            | Chưa có    |
-| Video          | Xoay          | Chưa có           | ✔️            | Chưa có    |
-| Âm thanh       | Trim          | Chưa có           | ✔️            | Chưa có    |
+| **Media Type** | **Tính năng** | **Tella Android** | **Tella iOS** | **Tella FOSS** |
+| -------------- | ------------- | ----------------- | ------------- | -------------- |
+| Hình ảnh       | Crop          | ✔️                | ✔️            | ✔️             |
+| Hình ảnh       | Xoay          | ✔️                | ✔️            | ✔️             |
+| Hình ảnh       | Flip          | ✔️                | Chưa có       | ✔️             |
+| Hình ảnh       | Auto-zoom     | ✔️                | ✔️            | ✔️             |
+| Video          | Trim          | Chưa có           | ✔️            | Chưa có        |
+| Video          | Xoay          | Chưa có           | ✔️            | Chưa có        |
+| Âm thanh       | Trim          | Chưa có           | ✔️            | Chưa có        |
 
 Users can edit a picture by going to **More** > **Edit** from the **Images** folder or by tapping the **Edit** button on the top right while viewing image you have on Tella.
 - **Rotate**: Use the Rotate button at the bottom of the screen to rotate the image counter-clock wise.
@@ -175,11 +177,11 @@ Khi cài đặt ứng dụng, người dùng sẽ quyết định phương pháp
 Ngay cả khi thiết bị được cắm vào máy tính và tất cả dữ liệu của thiết bị được trích xuất để phân tích, tất cả nội dung và dữ liệu của Tella sẽ trông như những ký tự vô nghĩa và vô dụng. Việc mở khóa ứng dụng bằng cách nhập đúng mật khẩu là cách duy nhất để giải mã và đọc nội dung được lưu trữ trong Tella.
 
 <Danger>
-If the user’s lock is too weak, an adversary may be able to guess it and open the app on the phone; or the data could be extracted and a computer could brute-force the encryption key and decrypt the data.
+Nếu mật khẩu của người dùng quá yếu, kẻ xâm nhập có thể đoán được nó và mở ứng dụng trên điện thoại; hoặc dữ liệu có thể được trích xuất và một máy tính có thể cưỡng phá được khóa mã hóa và giải mã dữ liệu.
 </Danger>
 
 <Danger>
-If the user forgets their lock, there is no way of gaining access to the app and retrieving its content
+Nếu người dùng quên mật khẩu của mình thì không có cách nào để truy cập vào ứng dụng và lấy lại nội dung của nó
 </Danger>
 
 <Tip title="video tutorial 🎥">
@@ -197,14 +199,15 @@ Tella cho phép người dùng quản lý các tập tin và thư mục theo cá
 Trong Tella, người dùng có thể:
 
 * Lưu trữ bất kỳ tệp tin nào, bao gồm cả ảnh 📷, video 🎥, bản ghi âm 🎧, và tài liệu 📝.
-* Tạo thư mục và thư mục con.
-    - Create folders and subfolders.
-    - Move files into folders and from one folder to another.
-* Di chuyển tệp tin vào các thư mục và từ thư mục này sang thư mục khác.
+* In the All Files folder:
+    - Tạo thư mục và thư mục con.
+    - Di chuyển tệp tin vào các thư mục và từ thư mục này sang thư mục khác.
 * Xuất tập tin sang thiết bị. Sau khi được lưu trữ bên ngoài Tella, các tệp tin sẽ không còn được mã hóa và có thể bị bất kỳ ai tìm kiếm trên thiết bị truy cập được.
+* Save the [verification information](#saving-and-sharing-verification-information) of a file as a CSV file, stored in the same folder as the original file.
+* Import files from their device. Files are automatically encrypted when imported into Tella.
 
 <Danger>
-Importing files from the device file system into Tella makes a copy of the files into Tella. Tella will ask if you want to keep or delete the original file from your phone when importing. If you choose to keep the original file, they will be present on the device, outside of Tella and unencrypted. 🔒
+Việc nhập tài liệu từ hệ thống dữ liệu của thiết bị vào Tella sẽ tạo một bản sao của tệp tin đó vào Tella. Tella sẽ hỏi bạn muốn giữ hay xóa tệp tin gốc khỏi điện thoại khi nhập. Nếu bạn chọn giữ lại tệp tin gốc, chúng sẽ tồn tại trên thiết bị, nằm bên ngoài Tella và không được mã hóa. 🔒
 </Danger>
 
 ## Góp ý {/* #feedback */}
@@ -242,11 +245,28 @@ Learn more about [Collecting Evidence](video-tutorials#collecting-evidence) and 
 
 Trong **Cài đặt** > **Bảo mật**, người dùng có thể lựa chọn Bảo toàn hoặc xóa siêu dữ liệu của tệp tin khi nhập Ảnh và Video vào Tella. Siêu dữ liệu EXIF ​​của các tệp có thể bao gồm dữ liệu về thời điểm tạo tệp, cài đặt Máy ảnh hoặc vị trí của thiết bị.
 
+On iOS, this setting also applies to photos and videos taken with the Tella camera: their location is only saved if Preserve metadata is turned on.
+
 ## Privacy preserving analytics (opt-in) {/* #privacy-preserving-analytics */}
 Android users can opt-in to share analytics to improve Tella. All information is anonymous, agregated and can never be linked to individual users. For technical information about what system do we use and what metrics to we collect, visit the [Analytics section of the Security and Privacy page](/security-and-privacy#analytics).
 
 ## Mở tập tin trong Tella {/* #open-files-in-tella */}
-Hình ảnh, video, PDF và âm thanh có thể được hiển thị bên trong Tella. 📱📄
+Any type of file can be imported into Tella and stored encrypted. The following file types can also be opened inside Tella: 📱📄
+
+| Type      | Android                                  | iOS                                                              |
+| --------- | ---------------------------------------- | ---------------------------------------------------------------- |
+| Images    | JPG, PNG, GIF, BMP, WEBP                 | JPG, PNG, GIF, HEIC                                              |
+| Videos    | MP4, MOV, M4V, 3GP, MKV, WEBM, AVI, MPEG | MP4, MOV                                                         |
+| Âm thanh  | MP3, M4A, AAC, WAV, AMR, FLAC, OGG       | MP3, M4A, WAV                                                    |
+| Documents | PDF                                      | PDF, Word, Excel, PowerPoint, Pages, Numbers, Keynote, text, CSV |
+
+<Info>
+On iOS, Tella uses the viewers built into iOS, so other formats supported by iOS may also open. Whether a video or audio file plays can also depend on how it was encoded and on the device.
+</Info>
+
+<Warning>
+For file types that cannot be opened in Tella, your device may automatically prompt you to open the files in a third-party app. Opening it with a third-party app may save the file outside of Tella's encrypted container and undermine Tella's protection of the file.
+</Warning>
 
 ## Ngụy trang {/* #camouflage */}
 
@@ -258,7 +278,7 @@ Trên Tella Android, có thể ngụy trang Tella theo hai cách:
 Ở thời điểm hiện tại, Tella trên hệ điều hành iOS không hỗ trợ những tính năng ngụy trang có sẵn như trên Android vì còn sự hạn chế trên kho ứng dụng của Apple.
 
 <Danger>
-The name "Tella" and its icon will remain visible in the Android settings. This means that camouflage will not protect against an individual _actively_ looking for Tella on the phone or conducting an in-depth analysis of the device. 🔒👀
+Tên "Tella" và biểu tượng của nó sẽ vẫn hiển thị trong cài đặt Android. Điều này có nghĩa là việc ngụy trang sẽ không bảo vệ bạn khỏi một cá nhân _có chủ đích_ tìm kiếm Tella trên điện thoại hoặc tiến hành kiểm tra kỹ lưỡng thiết bị của bạn. 🔒👀
 </Danger>
 
 <Info>
@@ -287,12 +307,12 @@ Cấu hình này có thể được tìm thấy trong **Cài đặt** > **Cài �
 
 Nút Xóa Nhanh cho phép người dùng xóa dữ liệu nhạy cảm trong Tella chỉ trong tích tắc. Chức năng này có thể thiết lập ở phần**Cài đặt** > **Bảo mật** > **Xóa nhanh**, nơi người dùng có thể chọn bật nút trượt trên màn hình chính để xóa nhanh thông tin khỏi Tella trong những tình huống khẩn cấp. Nếu được kích hoạt, người dùng có thể chọn chính xác những gì sẽ bị xóa khi tính năng này được sử dụng. Các tùy chọn có sẵn là:
 
-* Xóa kho lưu trữ: Xóa toàn bộ dữ liệu lưu bên trong Tella 🗑️
-* Xóa bản nháp và biểu mẫu đã gửi: Xóa các bản nháp và biểu mẫu đã gửi trong tất cả các máy chủ được kết nối với Bộ Công cụ Dữ liệu mở (ODK) 📝
-* Xóa cài đặt máy chủ: Xóa tất cả các kết nối máy chủ và tất cả các biểu mẫu hoặc mẫu liên quan đến chúng 📋
+* Delete files: Deletes all files stored in Tella 🗑️ . This is the default option.
+* Delete Connections: Deletes all your connections, and all data asociated with them (including drafts, outbox and submitted reports). [Visit the For Organizations page](/for-organizations) to discover the available server connections 📝
+* Delete Tella: Deletes the app and all the data it contains. It triggers a message asking if the user wants to uninstall Tella as well ❌.
 
 <Info title="Xóa Tella">
-The Delete Tella option might not be available on some Android phones due to technical limitations. We are working on a fix for this issue. For iOS it is not possible to programmatically delete an app, so the Delete Tella option is not available.
+Tùy chọn Xóa Tella có thể không khả dụng trên một số điện thoại Android do hạn chế về mặt kỹ thuật. Chúng tôi đang tìm cách khắc phục sự cố này. Còn đối với iOS, không thể xóa ứng dụng bằng các lệnh lập trình.
 </Info>
 
 <Warning>
@@ -307,43 +327,96 @@ Trên iOS, bạn không thể tắt ứng dụng từ bên trong chính ứng d�
 
 ## Chế độ xác thực {/* #verification-mode */}
 
-Trong cài đặt Tella, người dùng có thể kich hoạt "Chế độ Xác thực" ✅
+When activated, every time a user takes a photo or a video, or records audio, Tella automatically captures verification information (file metadata). This verification information can be used to corroborate evidence, cross-check with other facts known about the event or about the area where it was captured.
 
-Khi được kích hoạt, mỗi khi người dùng chụp ảnh, quay video hay ghi âm, Tella sẽ tự động ghi lại thông tin xác minh (siêu dữ liệu của tệp). Thông tin này có thể được sử dụng để xác thực bằng chứng, kiểm tra chéo với các dữ kiện khác về sự kiện hoặc về khu vực nơi tệp được tạo ra. Thông tin xác minh sẽ được lưu dưới dạng tệp tin riêng khi bạn lưu vào thiết bị hoặc khi chia sẻ qua các ứng dụng của bên thứ ba. Định dạng tệp là .CSV, với thông tin siêu dữ liệu được sắp xếp theo cột. Bạn có thể mở tệp này bằng bất kỳ ứng dụng bảng tính nào (như Excel, Bảng tính Google hoặc OpenOffice).
+To turn it on, go to **Settings ⚙️ > General > Verification mode**. Tella will ask for permission to access the device's location. Verification information is only collected for files captured with Tella's camera and audio recorder while verification mode is on. It is not collected for files imported from the device.
 
-<Info title="Liên hệ với chúng tôi">
-If you need help to better understand Verification Mode, feel free to contact us 😊
+<Warning>
+Verification information can identify the user and their device (for example their location, IP addresses or device ID). Only share it if doing so will not put you or others at risk.
+</Warning>
+
+### Viewing verification information {/* #viewing-verification-information */}
+
+To see the verification information of a file, open the file's options menu (⋮), either from a folder or while viewing the file, and select **Verification information**. While viewing the file, it can also be opened by tapping the verification information button (🛡️) in the top bar. This option is only available for files that have verification information.
+
+
+### Saving and sharing verification information {/* #saving-and-sharing-verification-information */}
+
+Verification information is stored as a CSV file, with one column per field. It can be opened with any spreadsheet app (like Excel, Google Sheets or LibreOffice). The CSV file has the same name as the original file (for example, `photo.jpg` → `photo.csv`).
+
+- **Save it inside Tella**: on the Verification information screen, tap **Save as CSV**. The CSV is saved, encrypted, in the same folder as the original file, and can be attached to reports and connections like any other file. The CSV stays linked to the original file: if the original file is deleted, its CSV is deleted too.
+- **Share it or export it to the device**: when sharing or exporting files that have verification information, Tella asks whether to include it. Choose **Share files + verification information** to include the CSV, or **Share files only** to leave it out. When exporting to the device with verification information, Tella also saves the CSV inside Tella, if it wasn't saved before.
+
+### What information is collected {/* #what-information-is-collected */}
+
+**File** 📂
+
+| Field                     | What it means                                                                                 | Where it comes from                                                       |
+| ------------------------- | --------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------- |
+| Tên tệp tin               | The name of the file.                                                                         | Tella.                                                                    |
+| Size                      | The size of the file.                                                                         | Tella.                                                                    |
+| Format                    | The format of the file (for example, JPEG or MP4).                                            | Tella.                                                                    |
+| Created                   | The date and time when the file was first created on the device.                              | Tella.                                                                    |
+| Last modified             | The date and time the file was last modified on the device.                                   | Tella.                                                                    |
+| Resolution                | The exact number of pixels that make up the image or video, for example `1920 x 1080px`.      | Read by Tella from the file.                                              |
+| Folder                    | Where the file is located in the Tella directory, for example `All files > Evidence > March`. | Tella's folder structure.                                                 |
+| Hàm băm tệp               | A unique number generated from the content of the file (a SHA-256 hash).                      | Calculated by Tella from the original, unencrypted file when it is saved. |
+| Verification info created | The date and time when the verification information was created on the device.                | Tella.                                                                    |
+
+**Device** 📱
+
+| Field               | What it means                                                                                                                                              | Where it comes from                                                                                                         |
+| ------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| Nhà sản xuất        | Tên của nhà sản xuất thiết bị.                                                                                                                             | Android system information.                                                                                                 |
+| Model               | The exact model of the device, including the manufacturer's name.                                                                                          | Android system information.                                                                                                 |
+| ID thiết bị         | A unique identifier of the device. It stays the same if Tella is deleted and reinstalled, and it is different for Tella and Tella FOSS on the same device. | Provided by Android (Android ID).                                                                                           |
+| Kích thước màn hình | The size of the screen's diagonal, in inches.                                                                                                              | Calculated from the screen's resolution and pixel density, so it may differ slightly from the manufacturer's specification. |
+| Wi-Fi MAC address   | A unique identifier for the device's Wi-Fi connector.                                                                                                      | Android. On recent Android versions apps can no longer access this value, so this field can be empty.                       |
+| Ngôn ngữ            | The language used by Tella: the language selected in Tella's settings or, if none was selected, the language of the device.                                | Tella and Android language settings.                                                                                        |
+| Region              | The country or region the device is set to, as a country code.                                                                                             | Android region settings.                                                                                                    |
+
+**Network** 📶
+
+Permissions: Cell info requires location permission (precise or approximate). Wi-Fi info requires precise location permission and location turned on. Without them, these fields are not available.
+
+| Field                       | What it means                                                                                                                                                                                          | Where it comes from               |
+| --------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------- |
+| Connection status           | Whether the device was connected to the internet.                                                                                                                                                      | Android connectivity information. |
+| Connected to                | Whether the device was connected through Wi-Fi or a cellular network (mobile data).                                                                                                                    | Android connectivity information. |
+| Mobile network type         | If the device was connected through mobile data, the type of mobile network (for example, LTE or 3G).                                                                                                  | Android telephony information.    |
+| IPv4 address / IPv6 address | The IP addresses assigned to the device's network connections. These are usually local addresses (for example, assigned by the Wi-Fi router or a VPN), not the public IP address seen on the internet. | The device's network interfaces.  |
+| Nearby cell towers          | The identifiers (country code, network code and cell ID) of the cell towers detected by the device.                                                                                                    | Android telephony information.    |
+| Nearby Wi-Fi networks       | The names of the Wi-Fi networks detected near the device.                                                                                                                                              | A Wi-Fi scan made by Tella.       |
+
+**Location** 📍
+
+Permissions: requires precise location permission and location turned on. Without them, these fields are not available.
+
+| Field                | What it means                                                                                              | Where it comes from        |
+| -------------------- | ---------------------------------------------------------------------------------------------------------- | -------------------------- |
+| Nhà cung cấp vị trí  | How the location was obtained: GPS (satellites) or network (Wi-Fi and cell towers, usually less accurate). | Android location services. |
+| Latitude / Longitude | The coordinates of the device, in degrees.                                                                 | Android location services. |
+| Độ cao               | The altitude of the device, in meters.                                                                     | Android location services. |
+| Accuracy             | The estimated accuracy of the location, in meters. The smaller the number, the more precise the location.  | Android location services. |
+| Speed                | Tốc độ di chuyển của thiết bị tính bằng mét trên giây.                                                     | Android location services. |
+| Location recorded at | The date and time the location was measured.                                                               | Android location services. |
+
+**Environment** 🌡️
+
+| Field               | What it means                                                               | Where it comes from              |
+| ------------------- | --------------------------------------------------------------------------- | -------------------------------- |
+| Ambient temperature | The temperature around the device.                                          | The device's temperature sensor. |
+| Light level         | The amount of light around the device detected by its light sensor, in lux. | The device's light sensor.       |
+
+<Info>
+Some fields may not be available depending on the device, the permissions that you have chosen to give Tella, the device settings and the location circumstances. For example, the location may not be available indoors, and many devices don't have a temperature sensor.
+
+On the Verification information screen, fields without a value show **Not Available**. In the CSV, they are left empty, and if there is no location, cell or Wi-Fi information, those columns are not included.
 </Info>
 
-Dưới đây là danh sách các thông tin siêu dữ liệu được Tella thu thập:
-
-**Thông tin về tệp tin**
-
-* Đường dẫn tệp: vị trị của tệp trong thư mục Tella 📂
-* Tệp hàm băm: một số duy nhất để xác định tệp 🔍
-* Thời điểm chỉnh sửa tệp: ngày và giờ tệp được chỉnh sửa lần cuối trên thiết bị 📅
-
-**Thông tin về thiết bị**
-
-* Nhà sản xuất: tên của nhà sản xuất thiết bị 📱
-* Ổ cứng: mẫu mã chính xác của thiết bị 💻
-* ID thiết bị: một số duy nhất để nhận diện thiết bị Android 🆔
-* Kích thước màn hình: kích thước chính xác của màn hình thiết bị 📏
-* Ngôn ngữ: ngôn ngữ được thiết lập cho hệ điều hành của thiết bị. 🌐
-* Vị trí: vùng khu vực địa lý mà thiết bị được cài đặt 🌍
-* Trạng thái kết nối: Liệu thiết bị có được kết nối hay không kết nối với internet 📶
-* Loại mạng: nếu thiết bị được kết nối với internet, xác định xem đó là mạng WiFi hay mạng di động 📲
-* Wi-Fi MAC: một định danh duy nhất cho đầu nối Wi-Fi của thiết bị 🔍
-* IPv4: một địa chỉ duy nhất nhận dạng kết nối internet của thiết bị 🔗
-* IPv6: một định danh mới hơn cho kết nối internet của thiết bị 🔗
-
-**Thông tin về môi trường nơi nơi tệp tin được thu thập**
-
-* Vị trí: vị trí chính xác của thiết bị, bao gồm tọa độ vĩ độ và kinh độ, độ cao tính bằng mét, độ chính xác của phép đo tính bằng mét và thời gian 🌍
-* Nhà cung cấp vị trí: cách xác định vị trí của thiết bị 📍
-* Tốc độ vị trí: tốc độ mà thiết bị đang di chuyển 🚀
-* Thông tin trạm phát sóng: số nhận dạng của tất cả các cột sóng mà thiết bị được kết nối 📡
-* Thông tin WiFi: tên của tất cả các mạng WiFi xung quanh thiết bị 🔍
+<Info title="Liên hệ với chúng tôi">
+Nếu bạn cần trợ giúp để hiểu rõ hơn về Chế độ xác minh, vui lòng [liên hệ với chúng tôi](/contact-us) 😊
+</Info>
 
 ## Kết nối với máy chủ {/* #connecting-to-servers */}
 
@@ -351,9 +424,9 @@ Người dùng có thể thu thập dữ liệu trực tiếp trong Tella, giữ
 
 Hiện tại các máy chủ có thể kết nối với Tella là:
 
-* [Tella Web](/odk)
-* [Bộ Công cụ Dữ liệu Mở (ODK)](/uwazi)
-* [Uwazi](/tella-web)
+* [Open Data Kit (ODK)](/odk)
+* [Uwazi](/uwazi)
+* [Tella Web](/tella-web)
 * [Google Drive](/g-drive)
 * [Nextcloud](/nextcloud)
 * [Dropbox](/dropbox)
@@ -378,25 +451,31 @@ This feature is available on Tella Android, Tella iOS, and Tella Desktop.
 ## Share button {/* #share-button */}
 To share information with other apps, users can select the file or files they want to share and press the Share button. Tella will prompt the list of available apps on the phone and users can choose the app they want to share the file(s) with.
 
+If any of the selected files has [verification information](#verification-mode), Tella asks whether to include it as a CSV file or to share only the files.
+
 <Danger>
 Tella will share the files unencrypted and the history of exchanged files might be visible on the app you used. We recommend using disappearing messages or deleting the messages after the other person receives them when using messaging apps (for example WhatsApp or Signal).
 </Danger>
 
-## Máy ảnh (hình ảnh and video) {/* #camera-photos-and-videos */}
+## Máy ảnh (hình ảnh và video) {/* #camera-photos-and-videos */}
 
 Tella cung cấp một camera tích hợp để bạn có thể chụp ảnh và quay video. Tất cả phương tiện được thu thập trong Tella sẽ không thể truy cập bên ngoài, vì tất cả các tệp sẽ được mã hóa ngay khi chúng được ghi lại. Các tệp chỉ có thể truy cập bên trong Tella, sử dụng mật khẩu để mở ứng dụng. Hình ảnh và video sẽ không xuất hiện trong Thư viện của điện thoại. Trong Tella, hình ảnh và video sẽ có tên mặc định, nhưng người dùng có thể đổi tên chúng bằng nút Đổi tên. Các tệp tin cũng có thể được sắp xếp trong các thư mục. 🎤 🎧
 
-Camera cho phép thay đổi độ phân giải của video trước khi quay để tiết kiệm dung lượng: độ phân giải càng thấp thì video sẽ chiếm ít dung lượng hơn, nhưng chất lượng video cũng thấp hơn. 🎥 💾
+Camera cho phép thay đổi [độ phân giải của video](/features#select-video-resolution) trước khi quay để tiết kiệm dung lượng: độ phân giải càng thấp thì video sẽ chiếm ít dung lượng hơn, nhưng chất lượng video cũng thấp hơn. 🎥 💾
 
-Trong [Tella-FOSS](/faq#is-tella-available-on-f-droid), nơi chúng tôi sử dụng thư viện CameraX mã nguồn mở hoàn toàn, một số tính năng của Máy ảnh (thu phóng, lật camera, bật đèn flash, bật lưới, thay đổi độ phân giải video) không khả dụng.
-
+The camera also offers the following options:
+- **Flash**: choose between on, off, or auto.
+- **Grid**: shows a grid overlay to help frame and align photos and videos.
+- **Aspect**: choose the photo aspect ratio: 3:4, 9:16, 1:1 or Full.
+- **Zoom**: pinch to zoom in or out before taking a photo or recording a video. You can also use the zoom presets (.5x, 1x and 2x, depending on the device's lenses) or the zoom dial, with at least 5x zoom on supported devices. The zoom level is kept when switching between photo and video.
+- **Switch camera**: switch between the front and back cameras.
 
 ## Chọn độ phân giải video {/* #select-video-resolution */}
 Bạn có thể dễ dàng chọn độ phân giải video mong muốn trên Tella bằng cách truy cập màn hình quay video và nhấn vào nút Cài đặt. Các lựa chọn có sẵn bao gồm:
 - Độ phân giải cao nhất
 - Độ phân giải cao (1080p)
 - Độ phân giải trung bình (720p)
-- Độ phân giải thấp (420p)
+- Độ phân giải thấp (480p)
 
 Độ phân giải video đề cập đến số lượng pixel trong mỗi khung hình của video. Độ phân giải cao hơn, chẳng hạn như 1080p hoặc 720p, mang lại video sắc nét và chi tiết hơn. Tuy nhiên, hãy nhớ rằng video có độ phân giải cao hơn cũng có kích thước tệp lớn hơn, điều này yêu cầu nhiều dung lượng lưu trữ trên thiết bị của bạn.
 

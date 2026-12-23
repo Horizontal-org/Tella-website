@@ -16,7 +16,7 @@ Similarly to other server connections (like [Tella Web](/tella-web), [Uwazi](/uw
 
 1. Permitir aos usuários coletar dados diretamente de dentro do contêiner criptografado do Tella.
 2. Ensuring that data is sent directly from Tella to Google Drive, without needing to install the Google Drive app on the device or sending the data through a third-party app.
-3. Allowing users to back up their data on a remote location, to lower the risk that data is discovered on their mobile device.
+3. Permitir aos usuários realizar backup de seus dados em um servidor remoto, para diminuir o risco de os dados serem descobertos em seus dispositivos móveis.
 4. Assegurar que as organizações possam preservar informações importantes, mesmo no caso de apreensão ou destruição de dispositivo, e possam organizá-las para uso em processos de pesquisa, advocacia pública ou processos de responsabilização.
 
 The Google Drive connection is a an option to collect photos, videos and audios from users in the ground, when there is no technical capacity to install a self-hosted server(like [Tella Web server](/tella-web)) and there is no risk on using a commercial tool like Google.
@@ -24,7 +24,7 @@ The Google Drive connection is a an option to collect photos, videos and audios 
 Submissions to Google Drive take the form of "reports" which include a title, a text description, and files like photos, videos and audio recordings.
 
 <Note>
-Users can sign-in directly to their Google account from within Tella and upload files to a folder in their Drive account. Each "report" uploaded will create a new folder in the user's Google Drive.
+The Google Drive connection is not available in Tella Android FOSS, because it uses closed-sourced libraries.
 </Note>
 
 <Note>
@@ -52,7 +52,7 @@ If you need help figuring out if Google Drive is best for your use-case, [read o
 
 In order to connect to a Google Drive:
 
-* Navegue para: ** Configurações ⚙️** > **Conexões** > **+**
+* Navegue para: **Configurações ⚙️** > **Conexões** > **+**
 * Select "Google Drive" from the list of available server types.
 * Login to your Google account using the Google login flow on the web view.
 * Grant Tella permissions to modify your Google Drive (we need this permission to be able to upload files to your drive and create folders in your behalf).
@@ -69,8 +69,8 @@ For now, it is not possible to sign in to multiple Google accounts at the same t
 ## Submit to Google Drive {/* #submit-to-google-drive */}
 
 * Once connected, a "Google Drive" card will appear in the "Connections" section of the homescreen. Tap on this card to start submitting to Google Drive.
-* The main Google Drive screen allows navigation between the Drafts, Outbox, and Submitted tabs.
-* Tap the "New report" button at the bottom of the screen to create a new report to Google Drive.
+* A tela principal do Google Drive permite a navegação entre as abas Rascunhos, Caixa de Saída e Submetidos.
+* Toque no botão "Novo relatório" na parte inferior da tela para criar um novo relatório no Google Drive.
     * On the "New report" screen you can fill in the report's details, including title, description, and optional attachments of photos, videos and audio recordings.
 * Use o botão "Salvar rascunho" 💾 (na parte superior direita da tela) para salvar o relatório sem deixar a tela de "Novo relatório".
     * Para ser capaz de salvar como um rascunho, você precisa ao menos inserir o título do relatório.
@@ -112,7 +112,7 @@ Deleting a report in the middle of submission will cancel the upload of the file
 
 #### Caixa de Saída {/* #outbox */}
 
-A Caixa de Saída contém relatórios salvos para submissão. Reports in the Outbox are ready to be submitted once the device reconnects to the internet or when the user chooses to manually send them.
+The Outbox tab contains reports that are finalized and have been saved for later submission. Reports in the Outbox are ready to be submitted once the device reconnects to the internet or when the user chooses to manually send them.
 
 Reports in the Outbox tab cannot be edited.
 
@@ -135,7 +135,7 @@ If you need a fully offline way to share files with others, consider exploring [
 - Na aba Submetidos, você pode visualizar e revisar os relatórios submetidos.
 
 <Info>
-If the internet connection is interrupted, reports will go to the outbox tab and you will need to manually resume the submission.
+Caso a conexão com a internet seja interrompida, os relatórios irão para a aba caixa de saída e você precisará retomar a submissão manualmente.
 </Info>
 
 

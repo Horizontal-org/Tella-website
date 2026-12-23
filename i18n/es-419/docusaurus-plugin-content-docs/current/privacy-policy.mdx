@@ -10,7 +10,7 @@ import {Note, Info} from '@site/src/components/Admonitions';
 # Tella - Política de Privacidad
 
 <Note>
-Last updated on 25 February 2025.
+Last updated on 5 October 2026.
 </Note>
 
 <Info>
@@ -77,9 +77,11 @@ Tella recopila información asociada con los archivos que tu creas a través de,
 
 Tella también recopila información sobre tu dispositivo móvil y conexión a internet, incluyendo fabricante del dispositivo, hardware, ID del dispositivo, tamaño de la pantalla, idioma, configuración regional, estado de la conexión, hora de la red, tipo de datos móviles, dirección MAC de la red inalámbrica, y datos de protocolo de internet. Conjuntamente, estos datos se conocen como "Metadatos de Dispositivo".
 
-Tella también recopila información que ayuda a identificar la ubicación del dispositivo cuando se captura un archivo. Esto incluye la ubicación (incluyendo latitud, longitud, precisión y altitud), proveedor de ubicación, velocidad de ubicación, y torres de telefonía celular a las que está conectado su dispositivo. Conjuntamente, estos datos se conocen como "Metadatos de Ubicación".
+Tella also collects information that helps identify the location and environment of the device when a file was captured. This includes location (including latitude, longitude, accuracy, altitude, and the time of the location reading), location provider, location speed, cell towers detected by your device, names of the Wi-Fi networks detected near your device, and, when available on the device, ambient light and temperature. Collectively, this data is known as “Location Metadata”.
 
-Los metadatos de archivo, dispositivo y ubicación solo son recopilados si optas por activar el Modo Verificación o Importar Metadatos EXIF en las configuraciones de tu App. Si no quieres que Tella recopile esta información, no actives el Modo Verificación ni Importar Metadatos EXIF.
+File, device and location metadata are stored encrypted in the App on your device and are not sent to the Company. They are only shared with others if you choose to do so, for example by sharing or exporting a file together with its verification information, or by sending it to a Deploying Organization (see Information you send through the App).
+
+File, device and location metadata are only collected if you opt-in by turning on Verification Mode or Preserve metadata when importing (EXIF metadata) in your App settings. If you do not want Tella to collect this information, do not activate Verification Mode nor Preserve metadata when importing.
 
 
 ### Tecnologías de Recopilación de Información {/* #information-collection-technologies */}
@@ -93,6 +95,7 @@ Las tecnologías que utilizamos para la recopilación automática de informació
 -   Giroscopio del dispositivo.
 -   Sensor de luz del dispositivo.
 -   Barómetro del dispositivo.
+-   Device temperature sensor.
 
 ## 4. Información que envías a través de la App {/* #4-information-you-send-through-the-app */}
 
@@ -116,7 +119,7 @@ Estas terceras partes pueden utilizar tecnologías de seguimiento para recopilar
 
 No controlamos las tecnologías de seguimiento de estas terceras partes o cómo pueden ser utilizadas. Si tienes alguna pregunta sobre un anuncio u otro contenido dirigido, debes contactar directamente con la/el proveedor(a) responsable.
 
-Si no quieres descargar la App a través de la tienda Google Play, puede [descargar un APK directamente en este enlace (https://web.tresorit.com/l/JgMjK#FV9IoIZdDxwAUPqtupJzsQ).
+Si no quieres descargar la App a través de la tienda Google Play, puede [descargar un APK directamente en este enlace](https://web.tresorit.com/l/JgMjK#FV9IoIZdDxwAUPqtupJzsQ).
 
 Una versión completamente Gratuita y de Código Abierto (Open Source) que no contiene ninguna biblioteca o dependencia de código cerrado o biblioteca privativa, y que está libre de cualquier rastreador se puede encontrar en [F-droid](https://f-droid.org/en/packages/org.hzontal.tellaFOSS/).
 
@@ -141,10 +144,10 @@ Podemos divulgar información personal y datos que recopilemos o que tu proporci
 A través del menú de configuración de la App, puedes inhabilitar:
 
 -   Informe de errores y analíticas de uso por defecto.
--   La recopilación de metadatos ya sea completa o parcial al deshabilitar el "Modo de Verificación" en las configuraciones de tu app.
 
 A través del menú de configuración de la App, puedes habilitar:
 - Compartir analíticas de uso utilizando nuestro sistema de preservación de la privacidad [Divvi Up](/security-and-privacy#analytics).
+- Metadata collection by enabling “Verification Mode” in your app settings. You can limit what is collected by not granting Tella access to your device's location, including approximate location (without it, location, cell tower and Wi-Fi information are not collected).
 
 ## 7. Accediendo y Corrigiendo Tu Información Personal {/* #7-accessing-and-correcting-your-personal-information */}
 

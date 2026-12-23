@@ -13,7 +13,7 @@ L'[Open Data Kit (ODK)](https://getodk.org/) est un standard ouvert utilisé pou
 
 Un serveur Open Data Kit permet aux organisations de regrouper, dans un référentiel central, les données collectées par leurs membres ou partenaires. Les utilisateurs et utilisatrices de Tella se connectent à l'instance ODK qui est propre à leur organisation, remplissent les formulaires autant de fois qu'ils le souhaitent (même s'ils n'ont pas de connexion internet) et chargent les données. En fonction des alternatives choisies, les organisations peuvent télécharger ou analyser les données à partir du serveur en question.
 
-De la même manière que toute autre connexion au serveur (comme [Tella Web](/tella-web) ou [Uwazi](/g-drive)), la connexion au serveur ODK améliore la sécurité des données collectées sur Tella en :
+Similarly to any other server connection (like [Tella Web](/tella-web), [Google Drive](/g-drive), [Dropbox](/dropbox), [Nextcloud](/nextcloud) or [Uwazi](/uwazi)), connecting to the ODK server enhances the security of data collected on Tella by:
 
 1. Permettant aux utilisateurs et utilisatrices de collecter des données directement dans le conteneur crypté de Tella.
 2. Garantissant que les données sont envoyées directement de Tella au serveur ODK, sans recours à un outil ou une application tiers.
@@ -35,7 +35,7 @@ Pour les organisations de la société civile et les défenseurs des droits de l
 We are work closely with the Kobotoolbox team. If you are interested in using the Tella-KoboToolbox connection and would like some support or to discuss the best hosting plan for your use case, please [contact us](/contact-us).
 </Tip>
 
-Il existe d'autres applications compatibles avec ODK, comme [Ona](https://ona.io/home/) ou [ODK Cloud](https://https://getodk.org/index.html). Tella est compatible avec toutes ces applications. Si vous avez besoin d'aide, [contactez-nous](contact-us) pour que nous vous aidions à sélectionner le serveur le mieux adapté à vos besoins.
+There are other ODK-compliant apps available, like [Ona](https://ona.io/home/) or [ODK Cloud](https://https://getodk.org/index.html). Tella works with any of these.
 
 
 ### Quand utiliser ODK {/* #when-to-use-odk */}
@@ -57,13 +57,13 @@ KoboToolbox propose un guide détaillé sur comment créer votre projet et ajout
 Dans cette documentation, nous nous concentrons sur la façon de collecter des données à l'aide de Tella. Il existe des applications mobiles alternatives qui peuvent être utilisées pour collecter des données sur ODK, notamment Android ODK Collect. Nous vous proposons une comparaison de ces alternatives [ici](/faq#how-is-tella-different-from-other-documentation-apps).
 
 <Info>
-The ODK connection is not available for Tella iOS.
+La connexion ODK n'est pas disponible pour Tella iOS.
 </Info>
 
 ### Connect to an ODK Server {/* #connect-to-an-odk-server */}
 Après avoir créé et déployé un formulaire à l'aide de n'importe quel serveur compatible ODK, dans Tella, allez dans **Paramètres** > **Connexions** > **+** > **Open Data Kit (ODK)**. Remplissez les champs suivants:
 - **Nom du serveur**: un nom descriptif pour votre serveur dans Tella. Le nom que vous sélectionnez n'est visible que dans l'application et n'a aucun impact sur la connexion ODK.
-- **URL du serveur** : l'URL de votre serveur. Par exemple, `kc.kobotoolbox.org` si vous utilisez le serveur public KoboToolbox.
+- **Server URL**: Your server URL. For example, `kc.kobotoolbox.org` if you are using the KoboToolbox public server. If your server requires user authentication, tap the **Advanced** button and enter your **Username** and **Password**. Your server's administrator should provide all this information to you.
 
 ### Remplir les formulaires {/* #fill-forms */}
 

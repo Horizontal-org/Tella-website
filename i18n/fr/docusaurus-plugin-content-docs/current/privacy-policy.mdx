@@ -11,7 +11,7 @@ import {Note, Info} from '@site/src/components/Admonitions';
 # Tella - Politique de confidentialité
 
 <Note>
-Last updated on 25 February 2025.
+Last updated on 5 October 2026.
 </Note>
 
 <Info>
@@ -74,13 +74,15 @@ Lorsque vous téléchargez ou utilisez cette application, il est possible que de
 
 Lorsque vous accédez à l'application et l'utilisez alors que le mode de vérification est activé, Tella recueille automatiquement certaines informations.
 
-Tella collecte des informations associées aux fichiers que vous créez via ou importez dans l'application. Cela peut inclure, par exemple, le nom du fichier, le chemin du fichier sur l'appareil, la date et l'heure de la dernière modification du fichier, la date et l'heure auxquelles les métadonnées ont été générées et la valeur de hachage du fichier. Collectivement, ces données sont connues sous le nom de “métadonnées de fichier”.
+Tella collects information associated with the files you create through, or import into, the App. This may include, for example, file name, the folder where the file is stored in the App, date and time the file was created and last modified in the App, and hash value of the file. Collectively, this data is known as “File Metadata”.
 
-Tella collecte également des informations sur votre appareil mobile et votre connexion Internet, comme le fabricant de l'appareil, le matériel, l'ID de l'appareil, la taille de l'écran, la langue, les paramètres régionaux, l'état de la connexion, l'heure du réseau, le type de données mobiles, l'adresse MAC du réseau sans fil et les données du protocole Internet. Collectivement, ces données sont connues sous le nom de “métadonnées de l'appareil”.
+Tella also collects information about your mobile device and internet connection, including device manufacturer, hardware, device ID (a unique identifier of the device provided by the operating system, which remains the same if the App is reinstalled), screen size, language, locale, connection status, network type, mobile data type, wireless network MAC address, and internet protocol (IP) addresses. Collectively, this data is known as “Device Metadata.”
 
-Tella collecte également des informations permettant d'identifier l'emplacement de l'appareil lorsqu'un fichier a été capturé. Cela inclut l'emplacement (y compris la latitude, la longitude, la précision et l'altitude), le fournisseur de localisation, la vitesse de localisation et les tours de téléphonie cellulaire auxquelles votre appareil est connecté. Collectivement, ces données sont connues sous le nom de “métadonnées de localisation”.
+Tella also collects information that helps identify the location and environment of the device when a file was captured. This includes location (including latitude, longitude, accuracy, altitude, and the time of the location reading), location provider, location speed, cell towers detected by your device, names of the Wi-Fi networks detected near your device, and, when available on the device, ambient light and temperature. Collectively, this data is known as “Location Metadata”.
 
-Les métadonnées des fichiers, des appareils et des emplacements ne sont collectées que si vous acceptez cette collecte en activant le mode de vérification ou l'importation de métadonnées EXIF ​​dans les paramètres de votre application. Si vous ne souhaitez pas que Tella collecte ces informations, n'activez pas le mode de vérification ni l'importation de métadonnées EXIF.
+File, device and location metadata are stored encrypted in the App on your device and are not sent to the Company. They are only shared with others if you choose to do so, for example by sharing or exporting a file together with its verification information, or by sending it to a Deploying Organization (see Information you send through the App).
+
+File, device and location metadata are only collected if you opt-in by turning on Verification Mode or Preserve metadata when importing (EXIF metadata) in your App settings. If you do not want Tella to collect this information, do not activate Verification Mode nor Preserve metadata when importing.
 
 
 ### Technologies de collecte d'informations {/* #information-collection-technologies */}
@@ -94,6 +96,7 @@ Les technologies que nous utilisons pour la collecte automatique d'informations 
 -   Gyroscope de l'appareil.
 -   Capteur de lumière de l'appareil.
 -   Baromètre de l'appareil.
+-   Device temperature sensor.
 
 ## 4. Informations que vous envoyez via l'application {/* #4-information-you-send-through-the-app */}
 
@@ -142,10 +145,10 @@ Nous pouvons divulguer les informations personnelles et les données que nous co
 Depuis le menu des paramètres de Tella Android, vous pouvez vous désabonner de :
 
 -   Rapports de bogues et analyses d'utilisation par défaut.
--   Collecte de métadonnées en totalité ou en partie en désactivant le “Mode de vérification” dans les paramètres de votre application.
 
 Depuis le menu des paramètres de Tella Android et Tella FOSS, vous pouvez vous abonner à :
 - Partagez des analyses d'utilisation à l'aide de notre système de préservation de la confidentialité [Divvi Up](/security-and-privacy#analytics).
+- Metadata collection by enabling “Verification Mode” in your app settings. You can limit what is collected by not granting Tella access to your device's location, including approximate location (without it, location, cell tower and Wi-Fi information are not collected).
 
 ## 7. Accès et correction de vos informations personnelles {/* #7-accessing-and-correcting-your-personal-information */}
 
