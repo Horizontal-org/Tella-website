@@ -17,8 +17,8 @@ jobs:
     - run: "sudo apt install -y rmlint brotli"
     - run: "rmlint -c sh:hardlink build"
     - run: "./rmlint.sh -d"
-    - run: "find build/ -type f -name '*.html' -o -name '*.css' -o -name '*.js' -o -name '*.svg' -o -name '*.json' | xargs -n 1 gzip --best --keep"
-    - run: "find build/ -type f -name '*.html' -o -name '*.css' -o -name '*.js' -o -name '*.svg' -o -name '*.json' | xargs -n 1 brotli -9 --keep"
+    - run: "find build/ -type f -name '*.html' -o -name '*.css' -o -name '*.js' -o -name '*.svg' -o -name '*.json' | xargs -I {} gzip --best --keep --force '{}'"
+    - run: "find build/ -type f -name '*.html' -o -name '*.css' -o -name '*.js' -o -name '*.svg' -o -name '*.json' | xargs -I {} brotli -9 --keep '{}'"
     - uses: "burnett01/rsync-deployments@v9"
       with:
         switches: "-av --delete-after -H"
