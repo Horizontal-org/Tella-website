@@ -1,3 +1,5 @@
+[![Translation status](https://hosted.weblate.org/widget/tella/website/svg-badge.svg)](https://hosted.weblate.org/engage/tella/)
+
 # About the Tella website and documentation 
 
 This repository is the home of all Tella documentation: including videos, step-by-step guides, turorials and detailed description of Tella's features. This website is built using [Docusaurus](https://docusaurus.io/).
@@ -34,8 +36,7 @@ Whether you're a developer, a designer, a security expert, or just someone who w
 
 - **Code contribution:** If you're a developer, you can contribute code to Tella. Check out our GitHub repositories for [Android](https://github.com/Horizontal-org/Tella-Android), [iOS](https://github.com/Horizontal-org/Tella-iOS) and [Tella Web](https://github.com/Horizontal-org/tellaweb) to see what we're working on and how you can help.
 - **Bug reports and feature requests:** If you use Tella and find a bug, or if you have an idea for a new feature, you can let us [here](https://tella.app/contact-us).
-- **Translations:** Tella is available in many languages, but we're always looking for help translating the app into more languages. If you're fluent in a language other than English, we'd love your help! You can also contribute in translating this documentation. More guidance on how to do it [here](https://tella.app/translating-tella).
-- **Translate this documentation:** All Tella translations, including this site, are managed on Weblate, hosted by Localization Lab. To contribute, [create an account](https://localizationlab.weblate.cloud/accounts/register/) on Localization Lab's Weblate and join the [Tella project](https://localizationlab.weblate.cloud/projects/tella-new/). The translated files live under `i18n/` and come from Weblate through pull requests, so they should not be edited by hand in this repository.
+- **Translations:** Tella, including this documentation, is translated by users and supporters on [Weblate](https://hosted.weblate.org/engage/tella/). If you'd like to help make Tella available in your language, you can join and start translating there — no coding required. More guidance on how to do it [here](https://tella.app/translating-tella). If you need any help, please [contact us!](https://tella.app/contact-us)
 
 ## This repository {#this-repository}
 
@@ -70,3 +71,5 @@ $ NODE_ENV=production PRODUCTION_URL='http://localhost' yarn write-translations 
 ```
 
 This regenerates the JSON translation files under `i18n/<locale>/`. `NODE_ENV=production` matters: some strings (for example the PWA reload popup) only exist in production builds and are skipped otherwise.
+
+The translated files under `i18n/` come from Weblate through pull requests, so they should not be edited by hand in this repository.
